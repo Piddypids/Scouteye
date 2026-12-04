@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScoutEye//Week Ahead//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ScoutEye week ahead
+BEGIN:VEVENT
+UID:595eb3bc0e178e6a@scouteye.onrender.com
+DTSTAMP:20261204T233327Z
+SUMMARY:Investment in intangible assets in the UK: 2024 (ONS)
+DESCRIPTION:UK time: Friday 4 December 2026\, 09:30 UK.\nWhy it matters: It
+  is a scheduled Office for National Statistics release.\nGeneral market in
+ formation only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps://
+ www.ons.gov.uk/releasecalendar
+DTSTART:20261204T093000Z
+DTEND:20261204T100000Z
+URL:https://www.ons.gov.uk/releasecalendar
+END:VEVENT
+END:VCALENDAR

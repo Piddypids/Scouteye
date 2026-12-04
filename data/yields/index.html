@@ -1,0 +1,373 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en-GB" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="feedsloth-verification" content="feedsloth-f3eswc35wsx5gepbeqzj">
+  
+  <title>Yield curve · ScoutEye</title>
+  <meta name="description" content="The latest US Treasury daily par yield curve, end of day. Information only.">
+  
+  <link rel="canonical" href="https://piddypids.github.io/Scouteye/data/yields/">
+  <meta property="og:title" content="Yield curve · ScoutEye">
+  <meta property="og:description" content="The latest US Treasury daily par yield curve, end of day. Information only.">
+  <meta property="og:url" content="https://piddypids.github.io/Scouteye/data/yields/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  
+  <meta name="twitter:card" content="summary">
+  
+  <meta name="twitter:title" content="Yield curve · ScoutEye">
+  <meta name="twitter:description" content="The latest US Treasury daily par yield curve, end of day. Information only.">
+  <link rel="alternate" type="application/atom+xml" title="ScoutEye weekday editions" href="https://piddypids.github.io/Scouteye/feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="ScoutEye weekday editions" href="https://piddypids.github.io/Scouteye/rss.xml">
+  <style>
+    [data-theme="dark"]{--bg:#1c1f26;--card:#272b33;--text:#f4f1ea;--soft:#c9c2b4;--line:#3a404a;--amber:#e2b15c}
+    [data-theme="light"]{--bg:#f4f1ea;--card:#ffffff;--text:#1c1915;--soft:#5a5146;--line:#ddd4c4;--amber:#8a4b08}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:"Segoe UI",system-ui,sans-serif;font-size:17px;line-height:1.55}
+    .shell,.wrap{width:100%;max-width:920px;margin:0 auto;padding:0 22px}
+    .top{border-bottom:1px solid var(--line);background:var(--card)}
+    .bar{display:flex;align-items:center;gap:12px;padding:14px 0}
+    .word{font-family:Georgia,"Iowan Old Style",Palatino,serif;font-size:22px;font-weight:700;letter-spacing:-0.02em}
+    .ticker-track{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(108px,1fr);overflow-x:auto}
+    .tick{display:flex;flex-direction:column;gap:2px;padding:10px 14px;border-right:1px solid var(--line)}
+    .tick-k{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+    .tick-v{font-variant-numeric:tabular-nums;font-size:15px;color:var(--text)}
+    .notice{font-size:14.5px;line-height:1.45;color:var(--text);padding:10px 0}
+    .three{margin:8px 0 18px;padding:28px;background:var(--card);border:1px solid var(--line);border-radius:16px}
+    .three h2{font-family:Georgia,"Iowan Old Style",Palatino,serif;font-size:2rem;line-height:1.15;margin:0 0 18px;color:var(--text)}
+    .points{list-style:none;margin:0;padding:0}
+    .points li{display:grid;grid-template-columns:36px 1fr;gap:12px;margin:0 0 16px}
+    .point-n{font-family:Georgia,serif;font-size:1.6rem;color:var(--amber)}
+    .point-h{margin:0;font-weight:700}
+    .point-d{margin:4px 0 0;color:var(--soft)}
+  </style>
+  <link rel="stylesheet" href="/Scouteye/static/style.css?v=1796427142">
+  <script>
+    try {
+      var savedTheme = localStorage.getItem("scouteye-theme");
+      if (savedTheme === "light" || savedTheme === "dark") {
+        document.documentElement.dataset.theme = savedTheme;
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="top">
+  <div class="shell wrap bar">
+    <a class="logo" href="/Scouteye/">
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M7 20c3.2-6.2 7.4-9 13-9s9.8 2.8 13 9c-3.2 6.2-7.4 9-13 9s-9.8-2.8-13-9z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="20" r="3.2" fill="currentColor"/></svg>
+      <span class="word">ScoutEye</span>
+    </a>
+    
+    <span class="pill"><span class="dot tone-amber"></span>US after-hours · After the cash close</span>
+    <span class="count" id="session-count"><span class="count-text">Next US open: Mon 14:30 UK · in 2d 14h</span></span>
+    
+    <span class="count release-count" id="release-count"><span class="count-text">Next release: FOMC · Wed 19:00 UK · in 4d 19h</span></span>
+    
+    <span class="sp"></span>
+    <nav aria-label="Sections">
+      <a href="/Scouteye/" >Briefing</a>
+      <a href="/Scouteye/week/" >Week</a>
+      <a href="/Scouteye/recap/" >Recap</a>
+      <a href="/Scouteye/fed/" >Fed</a>
+      <a href="/Scouteye/data/" aria-current="page">Data</a>
+      <a href="/Scouteye/glossary/" >Glossary</a>
+      <a href="/Scouteye/explain/" >Explainers</a>
+      <a href="/Scouteye/archive/" >Archive</a>
+      <a href="/Scouteye/about/" >About</a>
+    </nav>
+    <button class="btn theme" id="theme" type="button" aria-pressed="false" aria-label="Switch light or dark">Light or dark</button>
+    
+    <a class="coffee" href="https://paypal.me/Pidwell">☕ <span>Buy me a coffee</span></a>
+    
+  </div>
+  <script type="application/json" id="session-count-data">[{"at": "2026-12-07T09:30:00-05:00", "mode": "next_open", "uk": "Mon 14:30 UK", "until": "2026-12-07T05:00:00+00:00"}, {"at": "2026-12-07T09:30:00-05:00", "mode": "until_open", "uk": "Mon 14:30 UK", "until": "2026-12-07T14:30:00+00:00"}, {"at": "2026-12-07T16:00:00-05:00", "mode": "until_close", "uk": "Mon 21:00 UK", "until": "2026-12-07T21:00:00+00:00"}, {"at": "2026-12-08T09:30:00-05:00", "mode": "next_open", "uk": "Tue 14:30 UK", "until": "2026-12-08T05:00:00+00:00"}, {"at": "2026-12-08T09:30:00-05:00", "mode": "until_open", "uk": "Tue 14:30 UK", "until": "2026-12-08T14:30:00+00:00"}, {"at": "2026-12-08T16:00:00-05:00", "mode": "until_close", "uk": "Tue 21:00 UK", "until": "2026-12-08T21:00:00+00:00"}, {"at": "2026-12-09T09:30:00-05:00", "mode": "next_open", "uk": "Wed 14:30 UK", "until": "2026-12-09T05:00:00+00:00"}, {"at": "2026-12-09T09:30:00-05:00", "mode": "until_open", "uk": "Wed 14:30 UK", "until": "2026-12-09T14:30:00+00:00"}, {"at": "2026-12-09T16:00:00-05:00", "mode": "until_close", "uk": "Wed 21:00 UK", "until": "2026-12-09T21:00:00+00:00"}, {"at": "2026-12-10T09:30:00-05:00", "mode": "next_open", "uk": "Thu 14:30 UK", "until": "2026-12-10T05:00:00+00:00"}, {"at": "2026-12-10T09:30:00-05:00", "mode": "until_open", "uk": "Thu 14:30 UK", "until": "2026-12-10T14:30:00+00:00"}, {"at": "2026-12-10T16:00:00-05:00", "mode": "until_close", "uk": "Thu 21:00 UK", "until": "2026-12-10T21:00:00+00:00"}, {"at": "2026-12-11T09:30:00-05:00", "mode": "next_open", "uk": "Fri 14:30 UK", "until": "2026-12-11T05:00:00+00:00"}, {"at": "2026-12-11T09:30:00-05:00", "mode": "until_open", "uk": "Fri 14:30 UK", "until": "2026-12-11T14:30:00+00:00"}, {"at": "2026-12-11T16:00:00-05:00", "mode": "until_close", "uk": "Fri 21:00 UK", "until": "2026-12-11T21:00:00+00:00"}, {"at": "2026-12-14T09:30:00-05:00", "mode": "next_open", "uk": "Mon 14:30 UK", "until": "2026-12-14T05:00:00+00:00"}, {"at": "2026-12-14T09:30:00-05:00", "mode": "until_open", "uk": "Mon 14:30 UK", "until": "2026-12-14T14:30:00+00:00"}, {"at": "2026-12-14T16:00:00-05:00", "mode": "until_close", "uk": "Mon 21:00 UK", "until": "2026-12-14T21:00:00+00:00"}, {"at": "2026-12-15T09:30:00-05:00", "mode": "next_open", "uk": "Tue 14:30 UK", "until": "2026-12-15T05:00:00+00:00"}, {"at": "2026-12-15T09:30:00-05:00", "mode": "until_open", "uk": "Tue 14:30 UK", "until": "2026-12-15T14:30:00+00:00"}, {"at": "2026-12-15T16:00:00-05:00", "mode": "until_close", "uk": "Tue 21:00 UK", "until": "2026-12-15T21:00:00+00:00"}, {"at": "2026-12-16T09:30:00-05:00", "mode": "next_open", "uk": "Wed 14:30 UK", "until": "2026-12-16T05:00:00+00:00"}, {"at": "2026-12-16T09:30:00-05:00", "mode": "until_open", "uk": "Wed 14:30 UK", "until": "2026-12-16T14:30:00+00:00"}, {"at": "2026-12-16T16:00:00-05:00", "mode": "until_close", "uk": "Wed 21:00 UK", "until": "2026-12-16T21:00:00+00:00"}, {"at": "2026-12-17T09:30:00-05:00", "mode": "next_open", "uk": "Thu 14:30 UK", "until": "2026-12-17T05:00:00+00:00"}, {"at": "2026-12-17T09:30:00-05:00", "mode": "until_open", "uk": "Thu 14:30 UK", "until": "2026-12-17T14:30:00+00:00"}, {"at": "2026-12-17T16:00:00-05:00", "mode": "until_close", "uk": "Thu 21:00 UK", "until": "2026-12-17T21:00:00+00:00"}, {"at": "2026-12-18T09:30:00-05:00", "mode": "next_open", "uk": "Fri 14:30 UK", "until": "2026-12-18T05:00:00+00:00"}, {"at": "2026-12-18T09:30:00-05:00", "mode": "until_open", "uk": "Fri 14:30 UK", "until": "2026-12-18T14:30:00+00:00"}, {"at": "2026-12-18T16:00:00-05:00", "mode": "until_close", "uk": "Fri 21:00 UK", "until": "2026-12-18T21:00:00+00:00"}, {"at": "2026-12-21T09:30:00-05:00", "mode": "next_open", "uk": "Mon 14:30 UK", "until": "2026-12-18T23:32:00+00:00"}]</script>
+  
+  <script type="application/json" id="pill-data">[{"detail": "After the cash close", "tone": "amber", "until": "2026-12-05T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2026-12-05T05:00:00+00:00", "word": "US market closed"}, {"detail": "Weekend", "tone": "red", "until": "2026-12-07T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2026-12-07T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2026-12-07T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2026-12-07T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2026-12-08T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2026-12-08T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2026-12-08T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2026-12-08T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2026-12-08T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2026-12-09T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2026-12-09T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2026-12-09T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2026-12-09T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2026-12-09T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2026-12-10T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2026-12-10T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2026-12-10T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2026-12-10T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2026-12-10T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2026-12-11T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2026-12-11T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2026-12-11T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2026-12-11T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2026-12-11T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2026-12-12T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2026-12-12T05:00:00+00:00", "word": "US market closed"}, {"detail": "Weekend", "tone": "red", "until": "2026-12-14T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2026-12-14T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2026-12-14T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2026-12-14T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2026-12-15T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2026-12-15T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2026-12-15T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2026-12-15T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2026-12-15T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2026-12-16T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2026-12-16T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2026-12-16T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2026-12-16T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2026-12-16T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2026-12-17T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2026-12-17T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2026-12-17T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2026-12-17T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2026-12-17T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2026-12-18T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2026-12-18T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2026-12-18T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2026-12-18T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2026-12-18T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2026-12-18T23:32:00+00:00", "word": "US after-hours"}]</script>
+  
+  
+  <script type="application/json" id="release-count-data">{"at": "2026-12-09T19:00:00+00:00", "name": "FOMC", "phrase": "Next release: FOMC \u00b7 Wed 19:00 UK \u00b7 in\u00a04d\u00a019h", "remain": "4d 19h", "uk": "Wed 19:00 UK"}</script>
+  
+</header>
+
+  
+  
+
+
+<div class="ticker" role="region" aria-label="Saved official figures">
+  <div class="shell">
+    <div class="ticker-track">
+      <span class="tick"><span class="tick-k">Edition</span><span class="tick-v">2026-12-04</span></span>
+      
+      <span class="tick"><span class="tick-k">US 2Y</span><span class="tick-v">4.86%</span></span>
+      
+      <span class="tick"><span class="tick-k">US 10Y</span><span class="tick-v">5.08%</span></span>
+      
+      <span class="tick"><span class="tick-k">US 30Y</span><span class="tick-v">5.42%</span></span>
+      
+      <span class="tick"><span class="tick-k">EUR USD</span><span class="tick-v">1.0827</span></span>
+      
+      <span class="tick"><span class="tick-k">EUR GBP</span><span class="tick-v">0.83400</span></span>
+      
+      <span class="tick"><span class="tick-k">Bank Rate</span><span class="tick-v">4%</span></span>
+      
+      <span class="tick"><span class="tick-k">US CPI m/m</span><span class="tick-v">0.4%</span></span>
+      
+      <span class="tick"><span class="tick-k">US jobless rate</span><span class="tick-v">4.0%</span></span>
+      
+      <span class="tick"><span class="tick-k">UK CPI 12-month rate</span><span class="tick-v">3.6%</span></span>
+      
+      <span class="tick"><span class="tick-k">London</span><span class="tick-v" id="uk-clock">23:33 UK</span></span>
+      <span class="tick"><span class="tick-k">New York</span><span class="tick-v" id="ny-clock">18:33 ET</span></span>
+    </div>
+  </div>
+</div>
+
+<main class="shell wrap" id="content">
+  <h1>Yield curve</h1>
+  <div class="notice">
+    <strong>Information only, not advice.</strong>
+    ScoutEye gives general market information and commentary only. It is not investment advice or a recommendation to buy or sell anything. It does not take your personal situation into account. ScoutEye is not authorised by the FCA. Investments can go down as well as up.
+  </div>
+<h2>Data</h2>
+<p>Official figures and filing lists. Each line is a published number or a filing, with the source linked under the table. Nothing here is a view on what a person should do. Words for the terms are in the <a href="/Scouteye/glossary/">glossary</a>.</p>
+<nav class="subnav" aria-label="Data sections">
+  <a href="/Scouteye/data/" >Overview</a>
+  
+  <a href="/Scouteye/data/yields/" aria-current="page">Yield curve</a>
+  
+  <a href="/Scouteye/data/insiders/" >Insider filings</a>
+  
+  <a href="/Scouteye/data/ipos/" >Registration statements</a>
+  
+  <a href="/Scouteye/data/auctions/" >Auctions</a>
+  
+  <a href="/Scouteye/data/energy/" >Petroleum and gas storage</a>
+  
+  <a href="/Scouteye/data/positions/" >Commitments of traders</a>
+  
+  <a href="/Scouteye/data/holidays/" >Market holidays</a>
+  
+  <a href="/Scouteye/data/decisions/" >Rate decision dates</a>
+  
+  <a href="/Scouteye/data/uk/" >UK economy</a>
+  
+  <a href="/Scouteye/data/us-jobs/" >US jobs and prices</a>
+  
+  <a href="/Scouteye/data/us-gdp/" >US GDP</a>
+  
+  <a href="/Scouteye/data/current-reports/" >Current reports</a>
+  
+  <a href="/Scouteye/data/speeches/" >Fed speeches</a>
+  
+  <a href="/Scouteye/data/retail-sales/" >Retail sales</a>
+  
+  <a href="/Scouteye/data/jobless-claims/" >Initial claims</a>
+  
+</nav>
+
+
+<h3>Yield curve</h3>
+<p>The latest US Treasury daily par yield curve, end of day.</p>
+
+
+<p class="meta">As of Thu 3 Dec. End-of-day par yield, not a live yield. <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&amp;field_tdr_date_value=2026">Treasury table for that year</a>.</p>
+
+<table>
+  <thead><tr><th>Maturity</th><th>Par yield, percent</th></tr></thead>
+  <tbody>
+    
+    <tr><td>1 Mo</td><td>4.29</td></tr>
+    
+    <tr><td>1.5 Month</td><td>4.30</td></tr>
+    
+    <tr><td>2 Mo</td><td>4.35</td></tr>
+    
+    <tr><td>3 Mo</td><td>4.34</td></tr>
+    
+    <tr><td>4 Mo</td><td>4.45</td></tr>
+    
+    <tr><td>6 Mo</td><td>4.52</td></tr>
+    
+    <tr><td>1 Yr</td><td>4.71</td></tr>
+    
+    <tr><td>2 Yr</td><td>4.86</td></tr>
+    
+    <tr><td>3 Yr</td><td>4.89</td></tr>
+    
+    <tr><td>5 Yr</td><td>4.92</td></tr>
+    
+    <tr><td>7 Yr</td><td>4.99</td></tr>
+    
+    <tr><td>10 Yr</td><td>5.08</td></tr>
+    
+    <tr><td>20 Yr</td><td>5.47</td></tr>
+    
+    <tr><td>30 Yr</td><td>5.42</td></tr>
+    
+  </tbody>
+</table>
+
+
+
+<h3>Source and terms</h3>
+<ul>
+  
+  <li>U.S. Department of the Treasury. US government work. The daily par yield curve is in the public domain under 17 U.S.C. § 105. Cite the Treasury. <a href="https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics">Source</a>. <a href="https://resources.data.gov/open-licenses/">Terms</a>.</li>
+  
+</ul>
+
+  <footer class="foot">
+    
+    <div class="card foot-coffee">
+      <span>Like ScoutEye? It's free and made by one person.</span>
+      <a class="coffee" href="https://paypal.me/Pidwell">☕ Buy me a coffee</a>
+    </div>
+    
+    
+    <p class="card"><strong>Holding disclosure.</strong> Richard holds no long-term positions in anything mentioned. His automated trading may hold short-term positions.</p>
+    
+    <p id="full-notice" class="disclaimer">ScoutEye gives general market information and commentary only. It is not investment advice or a recommendation to buy or sell anything. It does not take your personal situation into account. ScoutEye is not authorised by the FCA. Investments can go down as well as up.</p>
+    <p>Sources: US Treasury, Bureau of Labor Statistics, Bureau of Economic Analysis, Federal Reserve, SEC EDGAR, Bank of England, ECB and the Office for National Statistics. <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Contains public sector information licensed under the Open Government Licence v3.0</a>. Commentary written automatically by ScoutEye from these sources. General information, not advice.</p>
+    <p class="meta"><a href="/Scouteye/feed.xml">Atom feed</a> and <a href="/Scouteye/rss.xml">RSS</a> of saved weekday editions. No account. The links have no tracking.</p>
+    <p class="meta">Counts only. No cookie is set. <a href="/Scouteye/about/">About</a> says what is counted.</p>
+    <p class="fazier"><a href="https://fazier.com" target="_blank" rel="noopener"><img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light" width=120 alt="Fazier badge" /></a></p>
+  </footer>
+</main>
+<script src="/Scouteye/static/widgets.js?v=1796427142" defer></script>
+<script>
+  function tick() {
+    var uk = document.getElementById("uk-clock");
+    var ny = document.getElementById("ny-clock");
+    if (!uk || !ny) return;
+    try {
+      uk.textContent = new Date().toLocaleTimeString("en-GB", {timeZone: "Europe/London", hour: "2-digit", minute: "2-digit", hour12: false}) + " UK";
+      ny.textContent = new Date().toLocaleTimeString("en-GB", {timeZone: "America/New_York", hour: "2-digit", minute: "2-digit", hour12: false}) + " ET";
+    } catch (e) {}
+  }
+  tick();
+  setInterval(tick, 30000);
+  (function () {
+    var root = document.documentElement;
+    var button = document.getElementById("theme");
+    if (!button) return;
+    function markTheme() {
+      button.setAttribute("aria-pressed", root.dataset.theme === "light" ? "true" : "false");
+    }
+    markTheme();
+    button.addEventListener("click", function () {
+      var next = root.dataset.theme === "light" ? "dark" : "light";
+      root.dataset.theme = next;
+      try { localStorage.setItem("scouteye-theme", next); } catch (e) {}
+      markTheme();
+      window.location.reload();
+    });
+  })();
+  document.querySelectorAll("[data-copy]").forEach(function (button) {
+    button.addEventListener("click", function () {
+      var text = button.getAttribute("data-copy") || "";
+      var label = button.textContent;
+      function done() { button.textContent = "Copied"; }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(function () { button.textContent = label; });
+      }
+    });
+  });
+  (function () {
+    function pad(n) { return (n < 10 ? "0" : "") + n; }
+    function remain(ms) {
+      var mins = Math.floor(Math.max(0, ms) / 60000);
+      var hours = Math.floor(mins / 60);
+      var minutes = mins % 60;
+      if (hours >= 48) {
+        var days = Math.floor(hours / 24);
+        return days + "d " + (hours % 24) + "h";
+      }
+      return hours + "h " + pad(minutes) + "m";
+    }
+    function inTime(ms) {
+      return "in\u00a0" + remain(ms).replace(/ /g, "\u00a0");
+    }
+    function sessionPhrase(mode, uk, ms) {
+      var clock = inTime(ms);
+      if (mode === "until_close") return "US close " + clock;
+      if (mode === "until_open") return "US open " + clock;
+      return "Next US open: " + uk + " · " + clock;
+    }
+    function readJson(id) {
+      var node = document.getElementById(id);
+      if (!node) return null;
+      try { return JSON.parse(node.textContent || "null"); } catch (e) { return null; }
+    }
+    var session = document.getElementById("session-count");
+    var phases = readJson("session-count-data");
+    if (session && phases && phases.length) {
+      var sessionLabel = session.querySelector(".count-text");
+      function paintSession() {
+        if (!sessionLabel) return;
+        var now = Date.now();
+        var chosen = phases[phases.length - 1];
+        for (var i = 0; i < phases.length; i++) {
+          if (Date.parse(phases[i].until || phases[i].at) > now) { chosen = phases[i]; break; }
+        }
+        var text = sessionPhrase(chosen.mode, chosen.uk || "", Date.parse(chosen.at) - now);
+        if (sessionLabel.textContent !== text) sessionLabel.textContent = text;
+      }
+      paintSession();
+      setInterval(paintSession, 1000);
+    }
+    var pillNode = document.querySelector(".top .pill");
+    var pills = readJson("pill-data");
+    if (pillNode && pills && pills.length) {
+      function paintPill() {
+        var now = Date.now();
+        var chosen = pills[pills.length - 1];
+        for (var i = 0; i < pills.length; i++) {
+          if (Date.parse(pills[i].until) > now) { chosen = pills[i]; break; }
+        }
+        var dot = document.createElement("span");
+        dot.className = "dot tone-" + chosen.tone;
+        var text = chosen.word + (chosen.detail ? " \u00b7 " + chosen.detail : "");
+        if (pillNode.textContent !== text) {
+          pillNode.textContent = "";
+          pillNode.appendChild(dot);
+          pillNode.appendChild(document.createTextNode(text));
+        }
+      }
+      paintPill();
+      setInterval(paintPill, 30000);
+    }
+    var release = document.getElementById("release-count");
+    var releaseItem = readJson("release-count-data");
+    if (release && releaseItem && releaseItem.at) {
+      var releaseLabel = release.querySelector(".count-text");
+      function paintRelease() {
+        if (!releaseLabel) return;
+        var left = Date.parse(releaseItem.at) - Date.now();
+        var text = "Next release: " + releaseItem.name + " · " + releaseItem.uk;
+        if (left > 0) text += " · " + inTime(left);
+        if (releaseLabel.textContent !== text) releaseLabel.textContent = text;
+      }
+      paintRelease();
+      setInterval(paintRelease, 1000);
+    }
+  })();
+  document.querySelectorAll("[data-show-more]").forEach(function (button) {
+    button.addEventListener("click", function () {
+      var box = document.getElementById(button.getAttribute("aria-controls"));
+      if (!box) return;
+      var opening = box.hasAttribute("hidden");
+      if (opening) box.removeAttribute("hidden");
+      else box.setAttribute("hidden", "");
+      button.setAttribute("aria-expanded", opening ? "true" : "false");
+      button.textContent = opening ? "Show fewer" : button.getAttribute("data-label");
+    });
+  });
+</script>
+</body>
+</html>

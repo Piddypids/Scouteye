@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScoutEye//Week Ahead//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ScoutEye week ahead
+BEGIN:VEVENT
+UID:2f847bdc080decd0@scouteye.onrender.com
+DTSTAMP:20261204T233327Z
+SUMMARY:Job Openings and Labor Turnover Survey (BLS)
+DESCRIPTION:UK time: Tuesday 1 December 2026\, 15:00 UK.\nWhy it matters: I
+ t is the official US report on job openings and labour turnover.\nGeneral 
+ market information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\
+ nhttps://www.bls.gov/schedule/news_release/current_year.asp
+DTSTART:20261201T150000Z
+DTEND:20261201T153000Z
+URL:https://www.bls.gov/schedule/news_release/current_year.asp
+END:VEVENT
+END:VCALENDAR

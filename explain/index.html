@@ -1,0 +1,574 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en-GB" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="feedsloth-verification" content="feedsloth-f3eswc35wsx5gepbeqzj">
+  
+  <title>What the releases are · ScoutEye</title>
+  <meta name="description" content="Plain-English notes on the releases shown on ScoutEye. Information only.">
+  
+  <link rel="canonical" href="https://piddypids.github.io/Scouteye/explain/">
+  <meta property="og:title" content="What the releases are · ScoutEye">
+  <meta property="og:description" content="Plain-English notes on the releases shown on ScoutEye. Information only.">
+  <meta property="og:url" content="https://piddypids.github.io/Scouteye/explain/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  
+  <meta name="twitter:card" content="summary">
+  
+  <meta name="twitter:title" content="What the releases are · ScoutEye">
+  <meta name="twitter:description" content="Plain-English notes on the releases shown on ScoutEye. Information only.">
+  <link rel="alternate" type="application/atom+xml" title="ScoutEye weekday editions" href="https://piddypids.github.io/Scouteye/feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="ScoutEye weekday editions" href="https://piddypids.github.io/Scouteye/rss.xml">
+  <style>
+    [data-theme="dark"]{--bg:#1c1f26;--card:#272b33;--text:#f4f1ea;--soft:#c9c2b4;--line:#3a404a;--amber:#e2b15c}
+    [data-theme="light"]{--bg:#f4f1ea;--card:#ffffff;--text:#1c1915;--soft:#5a5146;--line:#ddd4c4;--amber:#8a4b08}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:"Segoe UI",system-ui,sans-serif;font-size:17px;line-height:1.55}
+    .shell,.wrap{width:100%;max-width:920px;margin:0 auto;padding:0 22px}
+    .top{border-bottom:1px solid var(--line);background:var(--card)}
+    .bar{display:flex;align-items:center;gap:12px;padding:14px 0}
+    .word{font-family:Georgia,"Iowan Old Style",Palatino,serif;font-size:22px;font-weight:700;letter-spacing:-0.02em}
+    .ticker-track{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(108px,1fr);overflow-x:auto}
+    .tick{display:flex;flex-direction:column;gap:2px;padding:10px 14px;border-right:1px solid var(--line)}
+    .tick-k{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+    .tick-v{font-variant-numeric:tabular-nums;font-size:15px;color:var(--text)}
+    .notice{font-size:14.5px;line-height:1.45;color:var(--text);padding:10px 0}
+    .three{margin:8px 0 18px;padding:28px;background:var(--card);border:1px solid var(--line);border-radius:16px}
+    .three h2{font-family:Georgia,"Iowan Old Style",Palatino,serif;font-size:2rem;line-height:1.15;margin:0 0 18px;color:var(--text)}
+    .points{list-style:none;margin:0;padding:0}
+    .points li{display:grid;grid-template-columns:36px 1fr;gap:12px;margin:0 0 16px}
+    .point-n{font-family:Georgia,serif;font-size:1.6rem;color:var(--amber)}
+    .point-h{margin:0;font-weight:700}
+    .point-d{margin:4px 0 0;color:var(--soft)}
+  </style>
+  <link rel="stylesheet" href="/Scouteye/static/style.css?v=1796427142">
+  <script>
+    try {
+      var savedTheme = localStorage.getItem("scouteye-theme");
+      if (savedTheme === "light" || savedTheme === "dark") {
+        document.documentElement.dataset.theme = savedTheme;
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="top">
+  <div class="shell wrap bar">
+    <a class="logo" href="/Scouteye/">
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M7 20c3.2-6.2 7.4-9 13-9s9.8 2.8 13 9c-3.2 6.2-7.4 9-13 9s-9.8-2.8-13-9z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="20" r="3.2" fill="currentColor"/></svg>
+      <span class="word">ScoutEye</span>
+    </a>
+    
+    <span class="pill"><span class="dot tone-amber"></span>US after-hours · After the cash close</span>
+    <span class="count" id="session-count"><span class="count-text">Next US open: Mon 14:30 UK · in 2d 14h</span></span>
+    
+    <span class="count release-count" id="release-count"><span class="count-text">Next release: FOMC · Wed 19:00 UK · in 4d 19h</span></span>
+    
+    <span class="sp"></span>
+    <nav aria-label="Sections">
+      <a href="/Scouteye/" >Briefing</a>
+      <a href="/Scouteye/week/" >Week</a>
+      <a href="/Scouteye/recap/" >Recap</a>
+      <a href="/Scouteye/fed/" >Fed</a>
+      <a href="/Scouteye/data/" >Data</a>
+      <a href="/Scouteye/glossary/" >Glossary</a>
+      <a href="/Scouteye/explain/" aria-current="page">Explainers</a>
+      <a href="/Scouteye/archive/" >Archive</a>
+      <a href="/Scouteye/about/" >About</a>
+    </nav>
+    <button class="btn theme" id="theme" type="button" aria-pressed="false" aria-label="Switch light or dark">Light or dark</button>
+    
+    <a class="coffee" href="https://paypal.me/Pidwell">☕ <span>Buy me a coffee</span></a>
+    
+  </div>
+  <script type="application/json" id="session-count-data">[{"at": "2026-12-07T09:30:00-05:00", "mode": "next_open", "uk": "Mon 14:30 UK", "until": "2026-12-07T05:00:00+00:00"}, {"at": "2026-12-07T09:30:00-05:00", "mode": "until_open", "uk": "Mon 14:30 UK", "until": "2026-12-07T14:30:00+00:00"}, {"at": "2026-12-07T16:00:00-05:00", "mode": "until_close", "uk": "Mon 21:00 UK", "until": "2026-12-07T21:00:00+00:00"}, {"at": "2026-12-08T09:30:00-05:00", "mode": "next_open", "uk": "Tue 14:30 UK", "until": "2026-12-08T05:00:00+00:00"}, {"at": "2026-12-08T09:30:00-05:00", "mode": "until_open", "uk": "Tue 14:30 UK", "until": "2026-12-08T14:30:00+00:00"}, {"at": "2026-12-08T16:00:00-05:00", "mode": "until_close", "uk": "Tue 21:00 UK", "until": "2026-12-08T21:00:00+00:00"}, {"at": "2026-12-09T09:30:00-05:00", "mode": "next_open", "uk": "Wed 14:30 UK", "until": "2026-12-09T05:00:00+00:00"}, {"at": "2026-12-09T09:30:00-05:00", "mode": "until_open", "uk": "Wed 14:30 UK", "until": "2026-12-09T14:30:00+00:00"}, {"at": "2026-12-09T16:00:00-05:00", "mode": "until_close", "uk": "Wed 21:00 UK", "until": "2026-12-09T21:00:00+00:00"}, {"at": "2026-12-10T09:30:00-05:00", "mode": "next_open", "uk": "Thu 14:30 UK", "until": "2026-12-10T05:00:00+00:00"}, {"at": "2026-12-10T09:30:00-05:00", "mode": "until_open", "uk": "Thu 14:30 UK", "until": "2026-12-10T14:30:00+00:00"}, {"at": "2026-12-10T16:00:00-05:00", "mode": "until_close", "uk": "Thu 21:00 UK", "until": "2026-12-10T21:00:00+00:00"}, {"at": "2026-12-11T09:30:00-05:00", "mode": "next_open", "uk": "Fri 14:30 UK", "until": "2026-12-11T05:00:00+00:00"}, {"at": "2026-12-11T09:30:00-05:00", "mode": "until_open", "uk": "Fri 14:30 UK", "until": "2026-12-11T14:30:00+00:00"}, {"at": "2026-12-11T16:00:00-05:00", "mode": "until_close", "uk": "Fri 21:00 UK", "until": "2026-12-11T21:00:00+00:00"}, {"at": "2026-12-14T09:30:00-05:00", "mode": "next_open", "uk": "Mon 14:30 UK", "until": "2026-12-14T05:00:00+00:00"}, {"at": "2026-12-14T09:30:00-05:00", "mode": "until_open", "uk": "Mon 14:30 UK", "until": "2026-12-14T14:30:00+00:00"}, {"at": "2026-12-14T16:00:00-05:00", "mode": "until_close", "uk": "Mon 21:00 UK", "until": "2026-12-14T21:00:00+00:00"}, {"at": "2026-12-15T09:30:00-05:00", "mode": "next_open", "uk": "Tue 14:30 UK", "until": "2026-12-15T05:00:00+00:00"}, {"at": "2026-12-15T09:30:00-05:00", "mode": "until_open", "uk": "Tue 14:30 UK", "until": "2026-12-15T14:30:00+00:00"}, {"at": "2026-12-15T16:00:00-05:00", "mode": "until_close", "uk": "Tue 21:00 UK", "until": "2026-12-15T21:00:00+00:00"}, {"at": "2026-12-16T09:30:00-05:00", "mode": "next_open", "uk": "Wed 14:30 UK", "until": "2026-12-16T05:00:00+00:00"}, {"at": "2026-12-16T09:30:00-05:00", "mode": "until_open", "uk": "Wed 14:30 UK", "until": "2026-12-16T14:30:00+00:00"}, {"at": "2026-12-16T16:00:00-05:00", "mode": "until_close", "uk": "Wed 21:00 UK", "until": "2026-12-16T21:00:00+00:00"}, {"at": "2026-12-17T09:30:00-05:00", "mode": "next_open", "uk": "Thu 14:30 UK", "until": "2026-12-17T05:00:00+00:00"}, {"at": "2026-12-17T09:30:00-05:00", "mode": "until_open", "uk": "Thu 14:30 UK", "until": "2026-12-17T14:30:00+00:00"}, {"at": "2026-12-17T16:00:00-05:00", "mode": "until_close", "uk": "Thu 21:00 UK", "until": "2026-12-17T21:00:00+00:00"}, {"at": "2026-12-18T09:30:00-05:00", "mode": "next_open", "uk": "Fri 14:30 UK", "until": "2026-12-18T05:00:00+00:00"}, {"at": "2026-12-18T09:30:00-05:00", "mode": "until_open", "uk": "Fri 14:30 UK", "until": "2026-12-18T14:30:00+00:00"}, {"at": "2026-12-18T16:00:00-05:00", "mode": "until_close", "uk": "Fri 21:00 UK", "until": "2026-12-18T21:00:00+00:00"}, {"at": "2026-12-21T09:30:00-05:00", "mode": "next_open", "uk": "Mon 14:30 UK", "until": "2026-12-18T23:32:00+00:00"}]</script>
+  
+  <script type="application/json" id="pill-data">[{"detail": "After the cash close", "tone": "amber", "until": "2026-12-05T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2026-12-05T05:00:00+00:00", "word": "US market closed"}, {"detail": "Weekend", "tone": "red", "until": "2026-12-07T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2026-12-07T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2026-12-07T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2026-12-07T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2026-12-08T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2026-12-08T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2026-12-08T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2026-12-08T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2026-12-08T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2026-12-09T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2026-12-09T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2026-12-09T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2026-12-09T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2026-12-09T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2026-12-10T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2026-12-10T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2026-12-10T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2026-12-10T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2026-12-10T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2026-12-11T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2026-12-11T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2026-12-11T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2026-12-11T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2026-12-11T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2026-12-12T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2026-12-12T05:00:00+00:00", "word": "US market closed"}, {"detail": "Weekend", "tone": "red", "until": "2026-12-14T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2026-12-14T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2026-12-14T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2026-12-14T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2026-12-15T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2026-12-15T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2026-12-15T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2026-12-15T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2026-12-15T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2026-12-16T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2026-12-16T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2026-12-16T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2026-12-16T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2026-12-16T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2026-12-17T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2026-12-17T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2026-12-17T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2026-12-17T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2026-12-17T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2026-12-18T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2026-12-18T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2026-12-18T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2026-12-18T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2026-12-18T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2026-12-18T23:32:00+00:00", "word": "US after-hours"}]</script>
+  
+  
+  <script type="application/json" id="release-count-data">{"at": "2026-12-09T19:00:00+00:00", "name": "FOMC", "phrase": "Next release: FOMC \u00b7 Wed 19:00 UK \u00b7 in\u00a04d\u00a019h", "remain": "4d 19h", "uk": "Wed 19:00 UK"}</script>
+  
+</header>
+
+  
+  
+
+
+<div class="ticker" role="region" aria-label="Saved official figures">
+  <div class="shell">
+    <div class="ticker-track">
+      <span class="tick"><span class="tick-k">Edition</span><span class="tick-v">2026-12-04</span></span>
+      
+      <span class="tick"><span class="tick-k">US 2Y</span><span class="tick-v">4.86%</span></span>
+      
+      <span class="tick"><span class="tick-k">US 10Y</span><span class="tick-v">5.08%</span></span>
+      
+      <span class="tick"><span class="tick-k">US 30Y</span><span class="tick-v">5.42%</span></span>
+      
+      <span class="tick"><span class="tick-k">EUR USD</span><span class="tick-v">1.0827</span></span>
+      
+      <span class="tick"><span class="tick-k">EUR GBP</span><span class="tick-v">0.83400</span></span>
+      
+      <span class="tick"><span class="tick-k">Bank Rate</span><span class="tick-v">4%</span></span>
+      
+      <span class="tick"><span class="tick-k">US CPI m/m</span><span class="tick-v">0.4%</span></span>
+      
+      <span class="tick"><span class="tick-k">US jobless rate</span><span class="tick-v">4.0%</span></span>
+      
+      <span class="tick"><span class="tick-k">UK CPI 12-month rate</span><span class="tick-v">3.6%</span></span>
+      
+      <span class="tick"><span class="tick-k">London</span><span class="tick-v" id="uk-clock">23:33 UK</span></span>
+      <span class="tick"><span class="tick-k">New York</span><span class="tick-v" id="ny-clock">18:33 ET</span></span>
+    </div>
+  </div>
+</div>
+
+<main class="shell wrap" id="content">
+  <h1>What the releases are</h1>
+  <div class="notice">
+    <strong>Information only, not advice.</strong>
+    ScoutEye gives general market information and commentary only. It is not investment advice or a recommendation to buy or sell anything. It does not take your personal situation into account. ScoutEye is not authorised by the FCA. Investments can go down as well as up.
+  </div>
+<h2>What the releases are</h2>
+<section class="commentary">
+  <p class="comment-label">Automated commentary written by ScoutEye from official sources.</p>
+  <p class="note">General information, not advice. See the notice above.</p>
+  <p>These notes are fixed and reviewed with the site. A calendar line, a key number, and a filing of this kind link to the note for that item. An 8-K item number has its own note further down.</p>
+</section>
+<div class="explain">
+
+<article id="cpi">
+  <h2>Consumer prices (CPI)</h2>
+  <p>The consumer price index is the Bureau of Labor Statistics measure of prices paid by urban consumers. People watch the release because it is one of the main published readings on US inflation for that month. ScoutEye repeats the change the BLS reported. It does not extend the figure into the next month.</p>
+</article>
+
+<article id="payrolls">
+  <h2>Employment Situation (payrolls and unemployment)</h2>
+  <p>The Employment Situation is the monthly Bureau of Labor Statistics report on payroll employment and the unemployment rate. People watch it because it is the main official reading on the US labour market for that month. Related BLS releases, such as job openings, are separate lines on the calendar when the BLS has dated them. The job-openings level, when it can be read, has its own note.</p>
+</article>
+
+<article id="jolts">
+  <h2>Job openings (JOLTS)</h2>
+  <p>Job openings on this page are the total nonfarm openings from the Job Openings and Labor Turnover Survey, published by the U.S. Bureau of Labor Statistics. When Table 1 can be read, the figure is the seasonally adjusted total for the latest month: positions open on the last business day of that month. The arrow compares that level with the previous month printed in the same table. A month the table does not print is left out. If the table cannot be read, the card uses the level stated in the news release and does not add a previous month. This is separate from the Employment Situation, which covers payrolls and the unemployment rate. ScoutEye repeats the published level. It does not extend the figure into the next month.</p>
+</article>
+
+<article id="fomc">
+  <h2>FOMC decision</h2>
+  <p>An FOMC meeting is the Federal Reserve&#39;s scheduled decision on the federal funds range. People watch the date because that is when the committee publishes the range it set and the statement that goes with it. The calendar names the meeting day. It is not a view on what the committee will decide.</p>
+</article>
+
+<article id="boe">
+  <h2>UK Bank Rate</h2>
+  <p>UK Bank Rate is the Bank of England&#39;s Official Bank Rate. The Monetary Policy Committee sets it. The figure on the key numbers is the rate the Bank published in its own series. On a decision day the Bank also prints its own wording: the rate was left where it was, raised, or lowered. ScoutEye repeats that published rate and that wording. It does not describe the next decision.</p>
+</article>
+
+<article id="ecb-other">
+  <h2>Other ECB Governing Council decisions</h2>
+  <p>The European Central Bank also posts decisions taken by the Governing Council in addition to decisions setting interest rates. Those are other decisions. They are not the monetary policy decision, which is published at 14:15 CET on a policy meeting day.</p>
+</article>
+
+<article id="ecb">
+  <h2>ECB policy decision</h2>
+  <p>A Governing Council decision is the outcome the European Central Bank posts for that meeting, including interest rates when the council sets them. People watch it for those published decisions. A speech the same day is a separate calendar line, not the decision.</p>
+</article>
+
+<article id="auction">
+  <h2>Treasury auction</h2>
+  <p>A Treasury auction is a sale of US government bills, notes, or bonds listed by TreasuryDirect. The clock on ScoutEye is the competitive close, converted from US Eastern Time to UK time. People watch the list for which instrument is offered and when the bidding closes. The auction result is a later official release, not this listing.</p>
+</article>
+
+<article id="gdp">
+  <h2>Economic output (GDP)</h2>
+  <p>Gross domestic product is the Bureau of Economic Analysis measure of US economic output. People watch the release for the growth rate the BEA published for that quarter, and for which estimate it is. The sentence on the briefing is that published rate.</p>
+</article>
+
+<article id="pmi">
+  <h2>Purchasing managers&#39; surveys</h2>
+  <p>A purchasing managers&#39; index is a survey of business conditions such as orders and output. ScoutEye mentions one only when an official calendar already stored in the edition names that release. People watch it as a timely survey. This site does not add a survey date or a figure that the saved sources did not print.</p>
+</article>
+
+<article id="personal-income">
+  <h2>Personal Income and Outlays</h2>
+  <p>Personal Income and Outlays is the monthly report from the Bureau of Economic Analysis. It covers personal income, personal outlays, which means what people spend, and price indexes for personal consumption expenditures. Those price indexes are called PCE prices. The Federal Reserve states its longer-run inflation goal as a 2 percent yearly change in the PCE price index. ScoutEye lists the release on the calendar. The 12-month change, when the BEA page can be read, is shown with the key numbers and has its own note. This note does not extend the release into the next month.</p>
+</article>
+
+<article id="pce">
+  <h2>PCE price index</h2>
+  <p>The PCE price index is the Bureau of Economic Analysis measure of prices for personal consumption expenditures in the United States. The figure on this page is the 12-month percent change the BEA prints for the latest month. It is the change stated on the BEA page, not a rate worked out from an index level. The Federal Reserve states its longer-run inflation goal as a 2 percent yearly change in this index. The arrow compares the latest 12-month change with the previous month&#39;s 12-month change on the same page. This is not the consumer price index. That is a Bureau of Labor Statistics series and has its own note.</p>
+</article>
+
+<article id="fed-funds-effective">
+  <h2>Federal funds effective rate</h2>
+  <p>The figure on this page is the range the Federal Open Market Committee publishes after a meeting. It is the range stated in the Federal Reserve&#39;s own release. It is not a forecast.</p>
+</article>
+
+<article id="treasury-10-year">
+  <h2>10-year Treasury par yield</h2>
+  <p>The 10-year Treasury par yield is one point on the daily par yield curve from the US Treasury. The Treasury reads that yield off the curve at 10 years, even when no bond has exactly 10 years left. The curve uses indicative closing bid prices for recently auctioned Treasury securities. The Federal Reserve Bank of New York collects those prices at about 15:30 New York time. ScoutEye shows the 10-year figure from the latest end-of-day curve in the saved edition. It is not a live price. A trend line, when there are two or more saved curves, uses those Treasury par yields. The Treasury table is the source for the par yield.</p>
+</article>
+
+<article id="yield-curve">
+  <h2>2-year and 10-year yield curve</h2>
+  <p>The yield curve on this page is the US Treasury&#39;s end-of-day par yields for a set of maturities, from one month out to 30 years. The comparison shown here is the 2-year yield and the 10-year yield. When the 10-year is higher, longer-term borrowing costs more than shorter-term, and this page calls that the usual pattern. When they are equal, the page says they are level. When the 2-year is higher, short-term borrowing costs more, and the page calls that upside down. The figures are the ones the Treasury published for that day. They are not a live price, and they are not a forecast.</p>
+</article>
+
+<article id="uk-cpi">
+  <h2>UK CPI</h2>
+  <p>UK CPI on this page is the 12-month inflation rate for all items, published by the Office for National Statistics. The series is D7G7, the CPI annual rate. It is the consumer prices index. It is not CPIH, which is a different index and includes housing costs for people who own their home. The figure is the rate the ONS published for that month. ScoutEye does not work out a rate of its own.</p>
+</article>
+
+<article id="uk-unemployment">
+  <h2>UK unemployment</h2>
+  <p>UK unemployment on this page is the Labour Force Survey rate for people aged 16 and over. The Office for National Statistics publishes it as series MGSX. The published rate is a three-month average. It is seasonally adjusted, which means the regular time-of-year pattern has been taken out. It is the share of the UK labour force who are unemployed. It is not the US unemployment rate, and it is not a count of benefit claims. The figure is the one the ONS published.</p>
+</article>
+
+<article id="uk-gdp">
+  <h2>UK GDP</h2>
+  <p>UK GDP on this page is a growth rate from the Office for National Statistics. The monthly series, ECYX, is the change in monthly gross value added compared with the previous month. The quarterly series, IHYQ, is the change in gross domestic product compared with the previous quarter. The page shows whichever of those two published rates has the later period. If the quarterly rate is the later one, the card says quarterly. ScoutEye does not calculate growth from an index. The ONS figure is the source.</p>
+</article>
+
+<article id="economy-weather">
+  <h2>Economy weather</h2>
+  <p>Economy weather is a score ScoutEye works out from figures already saved in the edition. It can use up to four readings. One is the 12-month change in US consumer prices. One is the US unemployment rate. One is the federal funds effective rate, or the middle of the published US range when that rate is missing. One is whether the 10-year Treasury par yield is above the 2-year. The score is a simple average of the parts that could be read, from 0 to 100. Higher means calmer on these readings. The page shows a score only when at least two parts can be read. A missing part is left out. It is not a forecast, and no official body publishes this score. The steps are printed beside the gauge.</p>
+</article>
+
+<article id="earnings-dates">
+  <h2>Results dates read from filings</h2>
+  <p>This list is taken from SEC EDGAR Form 8-K filings. A published line is an 8-K, or an amended 8-K, that includes Item 2.02 and was accepted from Monday through the edition date. The time is when EDGAR accepted the filing, shown in UK time, with a link to the filing index. A later date is added only when that filing&#39;s own text states a date for earnings, financial results, or results of operations. The date on the line is the date written in the filing, and the line cites that filing. A date that the filing does not state is left off. The filing is the source. This note does not describe a company, and it is not a view on what to do.</p>
+</article>
+
+<article id="form-8k">
+  <h2>Form 8-K and its item numbers</h2>
+  <p>An 8-K is a current report a company files with the SEC about an event the form covers. Each item number has a fixed meaning, listed under this heading. The filing is the source. The glossary does not judge the company, and it is not a calendar of reports still to come.</p>
+</article>
+
+<article id="form-4">
+  <h2>Form 4 insider filing</h2>
+  <p>A Form 4 is the SEC form a company insider files when their ownership of the company&#39;s shares changes. Officers, directors, and people who own more than 10 percent of a class of the company&#39;s shares use it. The SEC generally asks for the form before the end of the second business day after the change. ScoutEye shows the company or the person named on the filing, the time EDGAR accepted it, in UK time, and a link to the filing. The filing is the source. This note does not describe the person or the company, and it is not a view on what to do.</p>
+</article>
+
+<article id="other">
+  <h2>Other official releases</h2>
+  <p>Some calendar lines are not one of the types above. The title is the one that office printed, and the link goes to that office. People watch it because the office scheduled a release under that name. The release page is the source for any figure.</p>
+</article>
+
+<article id="item-1-01">
+  <h2>8-K item 1.01</h2>
+  <p>Item 1.01 on a Form 8-K means: material agreement. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-1-02">
+  <h2>8-K item 1.02</h2>
+  <p>Item 1.02 on a Form 8-K means: agreement ended. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-1-03">
+  <h2>8-K item 1.03</h2>
+  <p>Item 1.03 on a Form 8-K means: bankruptcy or receivership. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-1-04">
+  <h2>8-K item 1.04</h2>
+  <p>Item 1.04 on a Form 8-K means: mine safety. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-1-05">
+  <h2>8-K item 1.05</h2>
+  <p>Item 1.05 on a Form 8-K means: cybersecurity incident. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-2-01">
+  <h2>8-K item 2.01</h2>
+  <p>Item 2.01 on a Form 8-K means: asset purchase or sale. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-2-02">
+  <h2>What an 8-K Item 2.02 is</h2>
+  <p>Item 2.02 on a Form 8-K is the SEC item a company uses when it has published an announcement of results of operations or financial condition for a completed quarter or year. The filing gives the date of the announcement and includes that announcement as an exhibit. ScoutEye shows the company name, the time EDGAR accepted the filing, in UK time, and a link to the filing index. The filing is the source. This note does not describe a company, and it is not a view on what to do.</p>
+</article>
+
+<article id="item-2-03">
+  <h2>8-K item 2.03</h2>
+  <p>Item 2.03 on a Form 8-K means: new financial obligation. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-2-04">
+  <h2>8-K item 2.04</h2>
+  <p>Item 2.04 on a Form 8-K means: obligation accelerated. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-2-05">
+  <h2>8-K item 2.05</h2>
+  <p>Item 2.05 on a Form 8-K means: exit or disposal costs. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-2-06">
+  <h2>8-K item 2.06</h2>
+  <p>Item 2.06 on a Form 8-K means: impairment. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-3-01">
+  <h2>8-K item 3.01</h2>
+  <p>Item 3.01 on a Form 8-K means: delisting notice, failure to meet a listing rule, or a transfer of listing. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-3-02">
+  <h2>8-K item 3.02</h2>
+  <p>Item 3.02 on a Form 8-K means: unregistered equity sale. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-3-03">
+  <h2>8-K item 3.03</h2>
+  <p>Item 3.03 on a Form 8-K means: change to shareholder rights. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-4-01">
+  <h2>8-K item 4.01</h2>
+  <p>Item 4.01 on a Form 8-K means: change of accountant. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-4-02">
+  <h2>8-K item 4.02</h2>
+  <p>Item 4.02 on a Form 8-K means: past accounts not to be relied on. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-5-01">
+  <h2>8-K item 5.01</h2>
+  <p>Item 5.01 on a Form 8-K means: change in control. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-5-02">
+  <h2>8-K item 5.02</h2>
+  <p>Item 5.02 on a Form 8-K means: director/officer change. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-5-03">
+  <h2>8-K item 5.03</h2>
+  <p>Item 5.03 on a Form 8-K means: articles, bylaws, or fiscal year. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-5-04">
+  <h2>8-K item 5.04</h2>
+  <p>Item 5.04 on a Form 8-K means: benefit-plan trading suspension. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-5-05">
+  <h2>8-K item 5.05</h2>
+  <p>Item 5.05 on a Form 8-K means: code of ethics amendment or waiver. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-5-06">
+  <h2>8-K item 5.06</h2>
+  <p>Item 5.06 on a Form 8-K means: shell-company status. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-5-07">
+  <h2>8-K item 5.07</h2>
+  <p>Item 5.07 on a Form 8-K means: shareholder vote. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-5-08">
+  <h2>8-K item 5.08</h2>
+  <p>Item 5.08 on a Form 8-K means: shareholder director nominations. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-6-01">
+  <h2>8-K item 6.01</h2>
+  <p>Item 6.01 on a Form 8-K means: asset-backed informational and computational material. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-6-02">
+  <h2>8-K item 6.02</h2>
+  <p>Item 6.02 on a Form 8-K means: change of servicer or trustee. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-6-03">
+  <h2>8-K item 6.03</h2>
+  <p>Item 6.03 on a Form 8-K means: change in credit enhancement or other external support. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-6-04">
+  <h2>8-K item 6.04</h2>
+  <p>Item 6.04 on a Form 8-K means: failure to make a required distribution. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-6-05">
+  <h2>8-K item 6.05</h2>
+  <p>Item 6.05 on a Form 8-K means: Securities Act updating disclosure. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-6-06">
+  <h2>8-K item 6.06</h2>
+  <p>Item 6.06 on a Form 8-K means: static pool. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-7-01">
+  <h2>8-K item 7.01</h2>
+  <p>Item 7.01 on a Form 8-K means: Regulation FD disclosure. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-8-01">
+  <h2>8-K item 8.01</h2>
+  <p>Item 8.01 on a Form 8-K means: other event. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+<article id="item-9-01">
+  <h2>8-K item 9.01</h2>
+  <p>Item 9.01 on a Form 8-K means: financial statements and exhibits. The meaning is fixed for that item number. The filing itself is the source, and this note does not describe the company.</p>
+</article>
+
+</div>
+  <footer class="foot">
+    
+    <div class="card foot-coffee">
+      <span>Like ScoutEye? It's free and made by one person.</span>
+      <a class="coffee" href="https://paypal.me/Pidwell">☕ Buy me a coffee</a>
+    </div>
+    
+    
+    <p class="card"><strong>Holding disclosure.</strong> Richard holds no long-term positions in anything mentioned. His automated trading may hold short-term positions.</p>
+    
+    <p id="full-notice" class="disclaimer">ScoutEye gives general market information and commentary only. It is not investment advice or a recommendation to buy or sell anything. It does not take your personal situation into account. ScoutEye is not authorised by the FCA. Investments can go down as well as up.</p>
+    <p>Sources: US Treasury, Bureau of Labor Statistics, Bureau of Economic Analysis, Federal Reserve, SEC EDGAR, Bank of England, ECB and the Office for National Statistics. <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Contains public sector information licensed under the Open Government Licence v3.0</a>. Commentary written automatically by ScoutEye from these sources. General information, not advice.</p>
+    <p class="meta"><a href="/Scouteye/feed.xml">Atom feed</a> and <a href="/Scouteye/rss.xml">RSS</a> of saved weekday editions. No account. The links have no tracking.</p>
+    <p class="meta">Counts only. No cookie is set. <a href="/Scouteye/about/">About</a> says what is counted.</p>
+    <p class="fazier"><a href="https://fazier.com" target="_blank" rel="noopener"><img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light" width=120 alt="Fazier badge" /></a></p>
+  </footer>
+</main>
+<script src="/Scouteye/static/widgets.js?v=1796427142" defer></script>
+<script>
+  function tick() {
+    var uk = document.getElementById("uk-clock");
+    var ny = document.getElementById("ny-clock");
+    if (!uk || !ny) return;
+    try {
+      uk.textContent = new Date().toLocaleTimeString("en-GB", {timeZone: "Europe/London", hour: "2-digit", minute: "2-digit", hour12: false}) + " UK";
+      ny.textContent = new Date().toLocaleTimeString("en-GB", {timeZone: "America/New_York", hour: "2-digit", minute: "2-digit", hour12: false}) + " ET";
+    } catch (e) {}
+  }
+  tick();
+  setInterval(tick, 30000);
+  (function () {
+    var root = document.documentElement;
+    var button = document.getElementById("theme");
+    if (!button) return;
+    function markTheme() {
+      button.setAttribute("aria-pressed", root.dataset.theme === "light" ? "true" : "false");
+    }
+    markTheme();
+    button.addEventListener("click", function () {
+      var next = root.dataset.theme === "light" ? "dark" : "light";
+      root.dataset.theme = next;
+      try { localStorage.setItem("scouteye-theme", next); } catch (e) {}
+      markTheme();
+      window.location.reload();
+    });
+  })();
+  document.querySelectorAll("[data-copy]").forEach(function (button) {
+    button.addEventListener("click", function () {
+      var text = button.getAttribute("data-copy") || "";
+      var label = button.textContent;
+      function done() { button.textContent = "Copied"; }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(function () { button.textContent = label; });
+      }
+    });
+  });
+  (function () {
+    function pad(n) { return (n < 10 ? "0" : "") + n; }
+    function remain(ms) {
+      var mins = Math.floor(Math.max(0, ms) / 60000);
+      var hours = Math.floor(mins / 60);
+      var minutes = mins % 60;
+      if (hours >= 48) {
+        var days = Math.floor(hours / 24);
+        return days + "d " + (hours % 24) + "h";
+      }
+      return hours + "h " + pad(minutes) + "m";
+    }
+    function inTime(ms) {
+      return "in\u00a0" + remain(ms).replace(/ /g, "\u00a0");
+    }
+    function sessionPhrase(mode, uk, ms) {
+      var clock = inTime(ms);
+      if (mode === "until_close") return "US close " + clock;
+      if (mode === "until_open") return "US open " + clock;
+      return "Next US open: " + uk + " · " + clock;
+    }
+    function readJson(id) {
+      var node = document.getElementById(id);
+      if (!node) return null;
+      try { return JSON.parse(node.textContent || "null"); } catch (e) { return null; }
+    }
+    var session = document.getElementById("session-count");
+    var phases = readJson("session-count-data");
+    if (session && phases && phases.length) {
+      var sessionLabel = session.querySelector(".count-text");
+      function paintSession() {
+        if (!sessionLabel) return;
+        var now = Date.now();
+        var chosen = phases[phases.length - 1];
+        for (var i = 0; i < phases.length; i++) {
+          if (Date.parse(phases[i].until || phases[i].at) > now) { chosen = phases[i]; break; }
+        }
+        var text = sessionPhrase(chosen.mode, chosen.uk || "", Date.parse(chosen.at) - now);
+        if (sessionLabel.textContent !== text) sessionLabel.textContent = text;
+      }
+      paintSession();
+      setInterval(paintSession, 1000);
+    }
+    var pillNode = document.querySelector(".top .pill");
+    var pills = readJson("pill-data");
+    if (pillNode && pills && pills.length) {
+      function paintPill() {
+        var now = Date.now();
+        var chosen = pills[pills.length - 1];
+        for (var i = 0; i < pills.length; i++) {
+          if (Date.parse(pills[i].until) > now) { chosen = pills[i]; break; }
+        }
+        var dot = document.createElement("span");
+        dot.className = "dot tone-" + chosen.tone;
+        var text = chosen.word + (chosen.detail ? " \u00b7 " + chosen.detail : "");
+        if (pillNode.textContent !== text) {
+          pillNode.textContent = "";
+          pillNode.appendChild(dot);
+          pillNode.appendChild(document.createTextNode(text));
+        }
+      }
+      paintPill();
+      setInterval(paintPill, 30000);
+    }
+    var release = document.getElementById("release-count");
+    var releaseItem = readJson("release-count-data");
+    if (release && releaseItem && releaseItem.at) {
+      var releaseLabel = release.querySelector(".count-text");
+      function paintRelease() {
+        if (!releaseLabel) return;
+        var left = Date.parse(releaseItem.at) - Date.now();
+        var text = "Next release: " + releaseItem.name + " · " + releaseItem.uk;
+        if (left > 0) text += " · " + inTime(left);
+        if (releaseLabel.textContent !== text) releaseLabel.textContent = text;
+      }
+      paintRelease();
+      setInterval(paintRelease, 1000);
+    }
+  })();
+  document.querySelectorAll("[data-show-more]").forEach(function (button) {
+    button.addEventListener("click", function () {
+      var box = document.getElementById(button.getAttribute("aria-controls"));
+      if (!box) return;
+      var opening = box.hasAttribute("hidden");
+      if (opening) box.removeAttribute("hidden");
+      else box.setAttribute("hidden", "");
+      button.setAttribute("aria-expanded", opening ? "true" : "false");
+      button.textContent = opening ? "Show fewer" : button.getAttribute("data-label");
+    });
+  });
+</script>
+</body>
+</html>
