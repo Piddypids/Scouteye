@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:ScoutEye week ahead
 BEGIN:VEVENT
 UID:2f847bdc080decd0@scouteye.onrender.com
-DTSTAMP:20261204T234313Z
+DTSTAMP:20261205T073837Z
 SUMMARY:Job Openings and Labor Turnover Survey (BLS)
 DESCRIPTION:UK time: Tuesday 1 December 2026\, 15:00 UK.\nWhy it matters: I
  t is the official US report on job openings and labour turnover.\nGeneral 
@@ -18,7 +18,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:26af0242e49fd00b@scouteye.onrender.com
-DTSTAMP:20261204T234313Z
+DTSTAMP:20261205T073837Z
 SUMMARY:Deaths registered weekly in England and Wales\, provisional: week e
  nding 20 November 2026 (ONS)
 DESCRIPTION:UK time: Wednesday 2 December 2026\, 09:30 UK.\nWhy it matters:
@@ -31,7 +31,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:53d7252818253c6a@scouteye.onrender.com
-DTSTAMP:20261204T234313Z
+DTSTAMP:20261205T073837Z
 SUMMARY:Working and workless households in the UK: July to September 2026 (
  ONS)
 DESCRIPTION:UK time: Wednesday 2 December 2026\, 09:30 UK.\nWhy it matters:
@@ -44,7 +44,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:4e746be6f5dbf444@scouteye.onrender.com
-DTSTAMP:20261204T234313Z
+DTSTAMP:20261205T073837Z
 SUMMARY:County Employment and Wages (BLS)
 DESCRIPTION:UK time: Wednesday 2 December 2026\, 15:00 UK.\nWhy it matters:
   It is a scheduled release from the Bureau of Labor Statistics.\nGeneral m
@@ -56,7 +56,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:114b4f1cd0b4b41d@scouteye.onrender.com
-DTSTAMP:20261204T234313Z
+DTSTAMP:20261205T073837Z
 SUMMARY:Metropolitan Area Employment and Unemployment (Monthly) (BLS)
 DESCRIPTION:UK time: Wednesday 2 December 2026\, 15:00 UK.\nWhy it matters:
   It is a scheduled release from the Bureau of Labor Statistics.\nGeneral m
@@ -68,7 +68,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:6966a34331071251@scouteye.onrender.com
-DTSTAMP:20261204T234313Z
+DTSTAMP:20261205T073837Z
 SUMMARY:Business insights and impact on the UK economy: 3 December 2026 (ON
  S)
 DESCRIPTION:UK time: Thursday 3 December 2026\, 09:30 UK.\nWhy it matters: 
@@ -81,7 +81,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:d71a1aeeed7597c2@scouteye.onrender.com
-DTSTAMP:20261204T234313Z
+DTSTAMP:20261205T073837Z
 SUMMARY:Economic activity and social change in the UK\, real-time indicator
  s: 3 December 2026 (ONS)
 DESCRIPTION:UK time: Thursday 3 December 2026\, 09:30 UK.\nWhy it matters: 
@@ -94,7 +94,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:907832b23f0c4f84@scouteye.onrender.com
-DTSTAMP:20261204T234313Z
+DTSTAMP:20261205T073837Z
 SUMMARY:Effects of taxes and benefits on UK household income: financial yea
  r ending 2025 (ONS)
 DESCRIPTION:UK time: Thursday 3 December 2026\, 09:30 UK.\nWhy it matters: 
@@ -107,7 +107,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ab51d30547891044@scouteye.onrender.com
-DTSTAMP:20261204T234313Z
+DTSTAMP:20261205T073837Z
 SUMMARY:Experiences of NHS healthcare services in England: 03 December 2026
   (ONS)
 DESCRIPTION:UK time: Thursday 3 December 2026\, 09:30 UK.\nWhy it matters: 
@@ -120,7 +120,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:bbd7254f69b8d01e@scouteye.onrender.com
-DTSTAMP:20261204T234313Z
+DTSTAMP:20261205T073837Z
 SUMMARY:Official release
 DESCRIPTION:UK time: Friday 4 December 2026\, 08:15 UK.\nWhy it matters: It
   is a listed speech on that institution's calendar.\nGeneral market inform
@@ -133,7 +133,7 @@ URL:https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc12
 END:VEVENT
 BEGIN:VEVENT
 UID:c7b105f215ff5102@scouteye.onrender.com
-DTSTAMP:20261204T234313Z
+DTSTAMP:20261205T073837Z
 SUMMARY:Calculating smoothed seasonally adjusted estimates at ONS (ONS)
 DESCRIPTION:UK time: Friday 4 December 2026\, 09:30 UK.\nWhy it matters: It
   is a scheduled Office for National Statistics release.\nGeneral market in
@@ -145,7 +145,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:40d0dd8718a1c4f5@scouteye.onrender.com
-DTSTAMP:20261204T234313Z
+DTSTAMP:20261205T073837Z
 SUMMARY:Impact of weather on consumer and business spending\, UK: 2019 to 2
  025 (ONS)
 DESCRIPTION:UK time: Friday 4 December 2026\, 09:30 UK.\nWhy it matters: It
@@ -158,7 +158,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:595eb3bc0e178e6a@scouteye.onrender.com
-DTSTAMP:20261204T234313Z
+DTSTAMP:20261205T073837Z
 SUMMARY:Investment in intangible assets in the UK: 2024 (ONS)
 DESCRIPTION:UK time: Friday 4 December 2026\, 09:30 UK.\nWhy it matters: It
   is a scheduled Office for National Statistics release.\nGeneral market in
@@ -170,7 +170,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:10bcf34c3c82510e@scouteye.onrender.com
-DTSTAMP:20261204T234313Z
+DTSTAMP:20261205T073837Z
 SUMMARY:Profitability of UK companies: April to June 2026 (ONS)
 DESCRIPTION:UK time: Friday 4 December 2026\, 09:30 UK.\nWhy it matters: It
   is a scheduled Office for National Statistics release.\nGeneral market in
@@ -182,7 +182,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:beca2c90b121e804@scouteye.onrender.com
-DTSTAMP:20261204T234313Z
+DTSTAMP:20261205T073837Z
 SUMMARY:Nathanaël Benjamin reappointed to the Financial Policy Committee (
  BoE)
 DESCRIPTION:UK time: Friday 4 December 2026\, 12:00 UK.\nWhy it matters: It
@@ -197,7 +197,7 @@ URL:https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-r
 END:VEVENT
 BEGIN:VEVENT
 UID:a5d2c9ef663513dd@scouteye.onrender.com
-DTSTAMP:20261204T234313Z
+DTSTAMP:20261205T073837Z
 SUMMARY:Philip R. Lane: The next decade of the EU’s economic governance f
  ramework: the role of independent fiscal institutions (IFIs) (ECB)
 DESCRIPTION:UK time: Friday 4 December 2026\, 13:00 UK.\nWhy it matters: It
@@ -211,7 +211,7 @@ URL:https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5
 END:VEVENT
 BEGIN:VEVENT
 UID:b0c3bdf6de8fe4a7@scouteye.onrender.com
-DTSTAMP:20261204T234313Z
+DTSTAMP:20261205T073837Z
 SUMMARY:Employment Situation (BLS)
 DESCRIPTION:UK time: Friday 4 December 2026\, 13:30 UK.\nWhy it matters: It
   is the official monthly report on US payrolls and unemployment.\nGeneral 
