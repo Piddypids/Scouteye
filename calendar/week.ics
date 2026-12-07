@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:ScoutEye week ahead
 BEGIN:VEVENT
 UID:39ccdf861cccfff3@scouteye.onrender.com
-DTSTAMP:20261207T023139Z
+DTSTAMP:20261207T074731Z
 SUMMARY:Productivity and Costs (R) (BLS)
 DESCRIPTION:UK time: Tuesday 8 December 2026\, 13:30 UK.\nWhy it matters: I
  t is a scheduled release from the Bureau of Labor Statistics.\nGeneral mar
@@ -18,7 +18,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:1d16f1b661b60b2b@scouteye.onrender.com
-DTSTAMP:20261207T023139Z
+DTSTAMP:20261207T074731Z
 SUMMARY:U.S. International Trade in Goods and Services\, October 2026 (BEA)
 DESCRIPTION:UK time: Tuesday 8 December 2026\, 13:30 UK.\nWhy it matters: I
  t is the official US report on trade in goods and services.\nGeneral marke
@@ -30,7 +30,7 @@ URL:https://www.bea.gov/news/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:f77d5a6dd0480e17@scouteye.onrender.com
-DTSTAMP:20261207T023139Z
+DTSTAMP:20261207T074731Z
 SUMMARY:FOMC statement (8-9*) (Fed)
 DESCRIPTION:UK time: Wednesday 9 December 2026\, 19:00 UK.\nWhy it matters:
   It is the scheduled policy decision on the Federal Reserve calendar.\nGen
@@ -42,7 +42,7 @@ URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cf3a17e10b2423e5@scouteye.onrender.com
-DTSTAMP:20261207T023139Z
+DTSTAMP:20261207T074731Z
 SUMMARY:FOMC press conference (8-9*) (Fed)
 DESCRIPTION:UK time: Wednesday 9 December 2026\, 19:30 UK.\nWhy it matters:
   It is the scheduled press conference on the Federal Reserve calendar.\nGe
@@ -54,7 +54,7 @@ URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:c71c06889465c7ba@scouteye.onrender.com
-DTSTAMP:20261207T023139Z
+DTSTAMP:20261207T074731Z
 SUMMARY:Consumer Price Index (BLS)
 DESCRIPTION:UK time: Thursday 10 December 2026\, 13:30 UK.\nWhy it matters:
   It is the official US consumer price index.\nGeneral market information o
@@ -66,7 +66,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:3615c4e4c9a11c94@scouteye.onrender.com
-DTSTAMP:20261207T023139Z
+DTSTAMP:20261207T074731Z
 SUMMARY:Real Earnings (BLS)
 DESCRIPTION:UK time: Thursday 10 December 2026\, 13:30 UK.\nWhy it matters:
   It is the official US report on earnings and prices.\nGeneral market info
@@ -78,7 +78,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:dfcb501ff8fbca80@scouteye.onrender.com
-DTSTAMP:20261207T023139Z
+DTSTAMP:20261207T074731Z
 SUMMARY:Real Personal Consumption Expenditures by State and Real Personal I
  ncome by State\, 2025 (BEA)
 DESCRIPTION:UK time: Thursday 10 December 2026\, 13:30 UK.\nWhy it matters:
