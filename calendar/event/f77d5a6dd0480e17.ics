@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScoutEye//Week Ahead//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ScoutEye week ahead
+BEGIN:VEVENT
+UID:f77d5a6dd0480e17@scouteye.onrender.com
+DTSTAMP:20261207T023146Z
+SUMMARY:FOMC statement (8-9*) (Fed)
+DESCRIPTION:UK time: Wednesday 9 December 2026\, 19:00 UK.\nWhy it matters:
+  It is the scheduled policy decision on the Federal Reserve calendar.\nGen
+ eral market information only\, not advice.\nhttps://piddypids.github.io/Scouteye/
+ week\nhttps://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+DTSTART:20261209T190000Z
+DTEND:20261209T193000Z
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+END:VEVENT
+END:VCALENDAR

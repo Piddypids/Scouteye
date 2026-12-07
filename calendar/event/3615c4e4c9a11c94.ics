@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScoutEye//Week Ahead//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ScoutEye week ahead
+BEGIN:VEVENT
+UID:3615c4e4c9a11c94@scouteye.onrender.com
+DTSTAMP:20261207T023147Z
+SUMMARY:Real Earnings (BLS)
+DESCRIPTION:UK time: Thursday 10 December 2026\, 13:30 UK.\nWhy it matters:
+  It is the official US report on earnings and prices.\nGeneral market info
+ rmation only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps://ww
+ w.bls.gov/schedule/news_release/current_year.asp
+DTSTART:20261210T133000Z
+DTEND:20261210T140000Z
+URL:https://www.bls.gov/schedule/news_release/current_year.asp
+END:VEVENT
+END:VCALENDAR
