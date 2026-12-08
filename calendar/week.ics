@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:ScoutEye week ahead
 BEGIN:VEVENT
 UID:de5e57cb27d7e026@scouteye.onrender.com
-DTSTAMP:20261208T161532Z
+DTSTAMP:20261208T163042Z
 SUMMARY:FCA and Bank of England set out path to transform UK wholesale mark
  ets through tokenisation (BoE)
 DESCRIPTION:UK time: Monday 7 December 2026\, 08:30 UK.\nWhy it matters: It
@@ -21,7 +21,7 @@ URL:https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-engl
 END:VEVENT
 BEGIN:VEVENT
 UID:8056c560b73d85c6@scouteye.onrender.com
-DTSTAMP:20261208T161532Z
+DTSTAMP:20261208T163042Z
 SUMMARY:Review of historical gross fixed capital formation (GFCF)\, current
   and upcoming work: December 2026 (ONS)
 DESCRIPTION:UK time: Monday 7 December 2026\, 09:30 UK.\nWhy it matters: It
@@ -34,7 +34,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:272e81ad909dbddb@scouteye.onrender.com
-DTSTAMP:20261208T161532Z
+DTSTAMP:20261208T163042Z
 SUMMARY:UK natural capital accounts: 1998 to 2024 (ONS)
 DESCRIPTION:UK time: Monday 7 December 2026\, 09:30 UK.\nWhy it matters: It
   is a scheduled Office for National Statistics release.\nGeneral market in
@@ -46,7 +46,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:61faf5642c464601@scouteye.onrender.com
-DTSTAMP:20261208T161532Z
+DTSTAMP:20261208T163042Z
 SUMMARY:Philip R. Lane: Interview with Le Monde (ECB)
 DESCRIPTION:UK time: Tuesday 8 December 2026\, 07:30 UK.\nWhy it matters: I
  t is a listed speech on that institution's calendar.\nGeneral market infor
@@ -59,7 +59,7 @@ URL:https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e147
 END:VEVENT
 BEGIN:VEVENT
 UID:39ccdf861cccfff3@scouteye.onrender.com
-DTSTAMP:20261208T161532Z
+DTSTAMP:20261208T163042Z
 SUMMARY:Productivity and Costs (R) (BLS)
 DESCRIPTION:UK time: Tuesday 8 December 2026\, 13:30 UK.\nWhy it matters: I
  t is a scheduled release from the Bureau of Labor Statistics.\nGeneral mar
@@ -71,7 +71,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:f77d5a6dd0480e17@scouteye.onrender.com
-DTSTAMP:20261208T161532Z
+DTSTAMP:20261208T163042Z
 SUMMARY:FOMC statement (8-9*) (Fed)
 DESCRIPTION:UK time: Wednesday 9 December 2026\, 19:00 UK.\nWhy it matters:
   It is the scheduled policy decision on the Federal Reserve calendar.\nGen
@@ -83,7 +83,7 @@ URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cf3a17e10b2423e5@scouteye.onrender.com
-DTSTAMP:20261208T161532Z
+DTSTAMP:20261208T163042Z
 SUMMARY:FOMC press conference (8-9*) (Fed)
 DESCRIPTION:UK time: Wednesday 9 December 2026\, 19:30 UK.\nWhy it matters:
   It is the scheduled press conference on the Federal Reserve calendar.\nGe
@@ -95,7 +95,7 @@ URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:c71c06889465c7ba@scouteye.onrender.com
-DTSTAMP:20261208T161532Z
+DTSTAMP:20261208T163042Z
 SUMMARY:Consumer Price Index (BLS)
 DESCRIPTION:UK time: Thursday 10 December 2026\, 13:30 UK.\nWhy it matters:
   It is the official US consumer price index.\nGeneral market information o
@@ -107,7 +107,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:3615c4e4c9a11c94@scouteye.onrender.com
-DTSTAMP:20261208T161532Z
+DTSTAMP:20261208T163042Z
 SUMMARY:Real Earnings (BLS)
 DESCRIPTION:UK time: Thursday 10 December 2026\, 13:30 UK.\nWhy it matters:
   It is the official US report on earnings and prices.\nGeneral market info
@@ -119,7 +119,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:dfcb501ff8fbca80@scouteye.onrender.com
-DTSTAMP:20261208T161532Z
+DTSTAMP:20261208T163042Z
 SUMMARY:Real Personal Consumption Expenditures by State and Real Personal I
  ncome by State\, 2025 (BEA)
 DESCRIPTION:UK time: Thursday 10 December 2026\, 13:30 UK.\nWhy it matters:
