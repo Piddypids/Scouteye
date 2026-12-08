@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScoutEye//Week Ahead//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ScoutEye week ahead
+BEGIN:VEVENT
+UID:61faf5642c464601@scouteye.onrender.com
+DTSTAMP:20261208T075056Z
+SUMMARY:Philip R. Lane: Interview with Le Monde (ECB)
+DESCRIPTION:UK time: Tuesday 8 December 2026\, 07:30 UK.\nWhy it matters: I
+ t is a listed speech on that institution's calendar.\nGeneral market infor
+ mation only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps://www
+ .ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html
+DTSTART:20261208T073000Z
+DTEND:20261208T080000Z
+URL:https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e147
+ 8da05e.en.html
+END:VEVENT
+END:VCALENDAR
