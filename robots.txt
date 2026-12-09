@@ -4,5 +4,6 @@ Disallow: /api/
 Disallow: /suggest
 Disallow: /subscribe
 Disallow: /stats
+Disallow: /not-me
 
 Sitemap: https://piddypids.github.io/Scouteye/sitemap.xml
