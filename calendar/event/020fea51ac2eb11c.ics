@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScoutEye//Week Ahead//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ScoutEye week ahead
+BEGIN:VEVENT
+UID:020fea51ac2eb11c@scouteye.onrender.com
+DTSTAMP:20261210T075129Z
+SUMMARY:Frank Elderson: Interview with Milano Finanza (ECB)
+DESCRIPTION:UK time: Thursday 10 December 2026\, 07:00 UK.\nWhy it matters:
+  It is a listed speech on that institution's calendar.\nGeneral market inf
+ ormation only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps://w
+ ww.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.ht
+ ml
+DTSTART:20261210T070000Z
+DTEND:20261210T073000Z
+URL:https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~5844
+ 5ec832.en.html
+END:VEVENT
+END:VCALENDAR
