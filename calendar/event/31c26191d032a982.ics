@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScoutEye//Week Ahead//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ScoutEye week ahead
+BEGIN:VEVENT
+UID:31c26191d032a982@scouteye.onrender.com
+DTSTAMP:20261211T135649Z
+SUMMARY:New rules ensure safeguards for insurers’ use of funded reinsuran
+ ce (BoE)
+DESCRIPTION:UK time: Friday 11 December 2026\, 10:00 UK.\nWhy it matters: I
+ t is a Bank of England headline already saved with this edition.\nGeneral 
+ market information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\
+ nhttps://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeg
+ uards-for-insurers-use-of-funded-reinsurance
+DTSTART:20261211T100000Z
+DTEND:20261211T103000Z
+URL:https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-saf
+ eguards-for-insurers-use-of-funded-reinsurance
+END:VEVENT
+END:VCALENDAR
