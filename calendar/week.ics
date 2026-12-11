@@ -5,33 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:ScoutEye week ahead
 BEGIN:VEVENT
-UID:8056c560b73d85c6@scouteye.onrender.com
-DTSTAMP:20261211T032400Z
-SUMMARY:Review of historical gross fixed capital formation (GFCF)\, current
-  and upcoming work: December 2026 (ONS)
-DESCRIPTION:UK time: Monday 7 December 2026\, 09:30 UK.\nWhy it matters: It
-  is a scheduled Office for National Statistics release.\nGeneral market in
- formation only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps://
- www.ons.gov.uk/releasecalendar
-DTSTART:20261207T093000Z
-DTEND:20261207T100000Z
-URL:https://www.ons.gov.uk/releasecalendar
-END:VEVENT
-BEGIN:VEVENT
-UID:272e81ad909dbddb@scouteye.onrender.com
-DTSTAMP:20261211T032400Z
-SUMMARY:UK natural capital accounts: 1998 to 2024 (ONS)
-DESCRIPTION:UK time: Monday 7 December 2026\, 09:30 UK.\nWhy it matters: It
-  is a scheduled Office for National Statistics release.\nGeneral market in
- formation only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps://
- www.ons.gov.uk/releasecalendar
-DTSTART:20261207T093000Z
-DTEND:20261207T100000Z
-URL:https://www.ons.gov.uk/releasecalendar
-END:VEVENT
-BEGIN:VEVENT
 UID:39ccdf861cccfff3@scouteye.onrender.com
-DTSTAMP:20261211T032400Z
+DTSTAMP:20261211T074829Z
 SUMMARY:Productivity and Costs (R) (BLS)
 DESCRIPTION:UK time: Tuesday 8 December 2026\, 13:30 UK.\nWhy it matters: I
  t is a scheduled release from the Bureau of Labor Statistics.\nGeneral mar
@@ -42,73 +17,8 @@ DTEND:20261208T140000Z
 URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
-UID:c596233220fae974@scouteye.onrender.com
-DTSTAMP:20261211T032400Z
-SUMMARY:Deaths registered weekly in England and Wales\, provisional: week e
- nding 27 November 2026 (ONS)
-DESCRIPTION:UK time: Wednesday 9 December 2026\, 09:30 UK.\nWhy it matters:
-  It is a scheduled Office for National Statistics release.\nGeneral market
-  information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps
- ://www.ons.gov.uk/releasecalendar
-DTSTART:20261209T093000Z
-DTEND:20261209T100000Z
-URL:https://www.ons.gov.uk/releasecalendar
-END:VEVENT
-BEGIN:VEVENT
-UID:9ea1eeb24b7f9224@scouteye.onrender.com
-DTSTAMP:20261211T032400Z
-SUMMARY:Drug misuse in England and Wales: year ending March 2026 (ONS)
-DESCRIPTION:UK time: Wednesday 9 December 2026\, 09:30 UK.\nWhy it matters:
-  It is a scheduled Office for National Statistics release.\nGeneral market
-  information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps
- ://www.ons.gov.uk/releasecalendar
-DTSTART:20261209T093000Z
-DTEND:20261209T100000Z
-URL:https://www.ons.gov.uk/releasecalendar
-END:VEVENT
-BEGIN:VEVENT
-UID:5b16a4990b8f52e6@scouteye.onrender.com
-DTSTAMP:20261211T032400Z
-SUMMARY:The UK Tourism Satellite Account (UK-TSA): 2024 (ONS)
-DESCRIPTION:UK time: Wednesday 9 December 2026\, 09:30 UK.\nWhy it matters:
-  It is a scheduled Office for National Statistics release.\nGeneral market
-  information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps
- ://www.ons.gov.uk/releasecalendar
-DTSTART:20261209T093000Z
-DTEND:20261209T100000Z
-URL:https://www.ons.gov.uk/releasecalendar
-END:VEVENT
-BEGIN:VEVENT
-UID:d361b0035128cee4@scouteye.onrender.com
-DTSTAMP:20261211T032400Z
-SUMMARY:First meeting of the Systemic Resilience Council (BoE)
-DESCRIPTION:UK time: Wednesday 9 December 2026\, 15:00 UK.\nWhy it matters:
-  It is a Bank of England headline already saved with this edition.\nGenera
- l market information only\, not advice.\nhttps://piddypids.github.io/Scouteye/wee
- k\nhttps://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the
- -systemic-resilience-council
-DTSTART:20261209T150000Z
-DTEND:20261209T153000Z
-URL:https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the
- -systemic-resilience-council
-END:VEVENT
-BEGIN:VEVENT
-UID:deadace251e6a06a@scouteye.onrender.com
-DTSTAMP:20261211T032400Z
-SUMMARY:Frank Elderson: Bank resilience in the age of AI and emerging risks
-  to cryptography (ECB)
-DESCRIPTION:UK time: Wednesday 9 December 2026\, 17:30 UK.\nWhy it matters:
-  It is a listed speech on that institution's calendar.\nGeneral market inf
- ormation only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps://w
- ww.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html
-DTSTART:20261209T173000Z
-DTEND:20261209T180000Z
-URL:https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049
- f200.en.html
-END:VEVENT
-BEGIN:VEVENT
 UID:f77d5a6dd0480e17@scouteye.onrender.com
-DTSTAMP:20261211T032400Z
+DTSTAMP:20261211T074829Z
 SUMMARY:FOMC statement (8-9*) (Fed)
 DESCRIPTION:UK time: Wednesday 9 December 2026\, 19:00 UK.\nWhy it matters:
   It is the scheduled policy decision on the Federal Reserve calendar.\nGen
@@ -120,7 +30,7 @@ URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cf3a17e10b2423e5@scouteye.onrender.com
-DTSTAMP:20261211T032400Z
+DTSTAMP:20261211T074829Z
 SUMMARY:FOMC press conference (8-9*) (Fed)
 DESCRIPTION:UK time: Wednesday 9 December 2026\, 19:30 UK.\nWhy it matters:
   It is the scheduled press conference on the Federal Reserve calendar.\nGe
@@ -132,7 +42,7 @@ URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:020fea51ac2eb11c@scouteye.onrender.com
-DTSTAMP:20261211T032400Z
+DTSTAMP:20261211T074829Z
 SUMMARY:Frank Elderson: Interview with Milano Finanza (ECB)
 DESCRIPTION:UK time: Thursday 10 December 2026\, 07:00 UK.\nWhy it matters:
   It is a listed speech on that institution's calendar.\nGeneral market inf
@@ -145,21 +55,8 @@ URL:https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~5844
  5ec832.en.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2ca351598216afae@scouteye.onrender.com
-DTSTAMP:20261211T032400Z
-SUMMARY:Economic activity and social change in the UK\, real-time indicator
- s: 10 December 2026 (ONS)
-DESCRIPTION:UK time: Thursday 10 December 2026\, 09:30 UK.\nWhy it matters:
-  It is a scheduled Office for National Statistics release.\nGeneral market
-  information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps
- ://www.ons.gov.uk/releasecalendar
-DTSTART:20261210T093000Z
-DTEND:20261210T100000Z
-URL:https://www.ons.gov.uk/releasecalendar
-END:VEVENT
-BEGIN:VEVENT
 UID:454f4188036b7e83@scouteye.onrender.com
-DTSTAMP:20261211T032400Z
+DTSTAMP:20261211T074829Z
 SUMMARY:Life expectancy for local areas of the UK: between 2001 to 2003 and
   2023 to 2025 (ONS)
 DESCRIPTION:UK time: Thursday 10 December 2026\, 09:30 UK.\nWhy it matters:
@@ -171,21 +68,8 @@ DTEND:20261210T100000Z
 URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
-UID:16ad6e776eed2c78@scouteye.onrender.com
-DTSTAMP:20261211T032400Z
-SUMMARY:National life tables – life expectancy in the UK: 2023 to 2025 (O
- NS)
-DESCRIPTION:UK time: Thursday 10 December 2026\, 09:30 UK.\nWhy it matters:
-  It is a scheduled Office for National Statistics release.\nGeneral market
-  information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps
- ://www.ons.gov.uk/releasecalendar
-DTSTART:20261210T093000Z
-DTEND:20261210T100000Z
-URL:https://www.ons.gov.uk/releasecalendar
-END:VEVENT
-BEGIN:VEVENT
 UID:c71c06889465c7ba@scouteye.onrender.com
-DTSTAMP:20261211T032400Z
+DTSTAMP:20261211T074829Z
 SUMMARY:Consumer Price Index (BLS)
 DESCRIPTION:UK time: Thursday 10 December 2026\, 13:30 UK.\nWhy it matters:
   It is the official US consumer price index.\nGeneral market information o
@@ -197,7 +81,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:3615c4e4c9a11c94@scouteye.onrender.com
-DTSTAMP:20261211T032400Z
+DTSTAMP:20261211T074829Z
 SUMMARY:Real Earnings (BLS)
 DESCRIPTION:UK time: Thursday 10 December 2026\, 13:30 UK.\nWhy it matters:
   It is the official US report on earnings and prices.\nGeneral market info
@@ -206,5 +90,113 @@ DESCRIPTION:UK time: Thursday 10 December 2026\, 13:30 UK.\nWhy it matters:
 DTSTART:20261210T133000Z
 DTEND:20261210T140000Z
 URL:https://www.bls.gov/schedule/news_release/current_year.asp
+END:VEVENT
+BEGIN:VEVENT
+UID:70da3e184b55e970@scouteye.onrender.com
+DTSTAMP:20261211T074829Z
+SUMMARY:Construction output in Great Britain: October 2026 (ONS)
+DESCRIPTION:UK time: Friday 11 December 2026\, 07:00 UK.\nWhy it matters: I
+ t is a scheduled Office for National Statistics release.\nGeneral market i
+ nformation only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps:/
+ /www.ons.gov.uk/releasecalendar
+DTSTART:20261211T070000Z
+DTEND:20261211T073000Z
+URL:https://www.ons.gov.uk/releasecalendar
+END:VEVENT
+BEGIN:VEVENT
+UID:b2d4337fe0ae14cf@scouteye.onrender.com
+DTSTAMP:20261211T074829Z
+SUMMARY:GDP monthly estimate\, UK: October 2026 (ONS)
+DESCRIPTION:UK time: Friday 11 December 2026\, 07:00 UK.\nWhy it matters: I
+ t is the official US report on economic growth.\nGeneral market informatio
+ n only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps://www.ons.
+ gov.uk/releasecalendar
+DTSTART:20261211T070000Z
+DTEND:20261211T073000Z
+URL:https://www.ons.gov.uk/releasecalendar
+END:VEVENT
+BEGIN:VEVENT
+UID:90cc7eabf4ac6348@scouteye.onrender.com
+DTSTAMP:20261211T074829Z
+SUMMARY:GDP monthly estimate\, UK: October 2026 time series (ONS)
+DESCRIPTION:UK time: Friday 11 December 2026\, 07:00 UK.\nWhy it matters: I
+ t is the official US report on economic growth.\nGeneral market informatio
+ n only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps://www.ons.
+ gov.uk/releasecalendar
+DTSTART:20261211T070000Z
+DTEND:20261211T073000Z
+URL:https://www.ons.gov.uk/releasecalendar
+END:VEVENT
+BEGIN:VEVENT
+UID:664202b5441c8bfa@scouteye.onrender.com
+DTSTAMP:20261211T074829Z
+SUMMARY:Index of Production\, UK: October 2026 (ONS)
+DESCRIPTION:UK time: Friday 11 December 2026\, 07:00 UK.\nWhy it matters: I
+ t is a scheduled Office for National Statistics release.\nGeneral market i
+ nformation only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps:/
+ /www.ons.gov.uk/releasecalendar
+DTSTART:20261211T070000Z
+DTEND:20261211T073000Z
+URL:https://www.ons.gov.uk/releasecalendar
+END:VEVENT
+BEGIN:VEVENT
+UID:b88dcd9aaf0e53d8@scouteye.onrender.com
+DTSTAMP:20261211T074829Z
+SUMMARY:Index of Production\, UK: October 2026 time series (ONS)
+DESCRIPTION:UK time: Friday 11 December 2026\, 07:00 UK.\nWhy it matters: I
+ t is a scheduled Office for National Statistics release.\nGeneral market i
+ nformation only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps:/
+ /www.ons.gov.uk/releasecalendar
+DTSTART:20261211T070000Z
+DTEND:20261211T073000Z
+URL:https://www.ons.gov.uk/releasecalendar
+END:VEVENT
+BEGIN:VEVENT
+UID:d42c021f741bc0c7@scouteye.onrender.com
+DTSTAMP:20261211T074829Z
+SUMMARY:Index of Services\, UK: October 2026 (ONS)
+DESCRIPTION:UK time: Friday 11 December 2026\, 07:00 UK.\nWhy it matters: I
+ t is a scheduled Office for National Statistics release.\nGeneral market i
+ nformation only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps:/
+ /www.ons.gov.uk/releasecalendar
+DTSTART:20261211T070000Z
+DTEND:20261211T073000Z
+URL:https://www.ons.gov.uk/releasecalendar
+END:VEVENT
+BEGIN:VEVENT
+UID:4db15f5030cdade7@scouteye.onrender.com
+DTSTAMP:20261211T074829Z
+SUMMARY:Index of Services\, UK: October 2026 time series (ONS)
+DESCRIPTION:UK time: Friday 11 December 2026\, 07:00 UK.\nWhy it matters: I
+ t is a scheduled Office for National Statistics release.\nGeneral market i
+ nformation only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps:/
+ /www.ons.gov.uk/releasecalendar
+DTSTART:20261211T070000Z
+DTEND:20261211T073000Z
+URL:https://www.ons.gov.uk/releasecalendar
+END:VEVENT
+BEGIN:VEVENT
+UID:78a359fe69f13312@scouteye.onrender.com
+DTSTAMP:20261211T074829Z
+SUMMARY:UK Trade: October 2026 time series (ONS)
+DESCRIPTION:UK time: Friday 11 December 2026\, 07:00 UK.\nWhy it matters: I
+ t is a scheduled Office for National Statistics release.\nGeneral market i
+ nformation only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps:/
+ /www.ons.gov.uk/releasecalendar
+DTSTART:20261211T070000Z
+DTEND:20261211T073000Z
+URL:https://www.ons.gov.uk/releasecalendar
+END:VEVENT
+BEGIN:VEVENT
+UID:27bafb12d70a7173@scouteye.onrender.com
+DTSTAMP:20261211T074829Z
+SUMMARY:UK trade: October 2026 (ONS)
+DESCRIPTION:UK time: Friday 11 December 2026\, 07:00 UK.\nWhy it matters: I
+ t is a scheduled Office for National Statistics release.\nGeneral market i
+ nformation only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps:/
+ /www.ons.gov.uk/releasecalendar
+DTSTART:20261211T070000Z
+DTEND:20261211T073000Z
+URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 END:VCALENDAR

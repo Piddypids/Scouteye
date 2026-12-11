@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScoutEye//Week Ahead//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ScoutEye week ahead
+BEGIN:VEVENT
+UID:d42c021f741bc0c7@scouteye.onrender.com
+DTSTAMP:20261211T074837Z
+SUMMARY:Index of Services\, UK: October 2026 (ONS)
+DESCRIPTION:UK time: Friday 11 December 2026\, 07:00 UK.\nWhy it matters: I
+ t is a scheduled Office for National Statistics release.\nGeneral market i
+ nformation only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps:/
+ /www.ons.gov.uk/releasecalendar
+DTSTART:20261211T070000Z
+DTEND:20261211T073000Z
+URL:https://www.ons.gov.uk/releasecalendar
+END:VEVENT
+END:VCALENDAR
