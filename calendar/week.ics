@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:ScoutEye week ahead
 BEGIN:VEVENT
 UID:39ccdf861cccfff3@scouteye.onrender.com
-DTSTAMP:20261211T135641Z
+DTSTAMP:20261212T032107Z
 SUMMARY:Productivity and Costs (R) (BLS)
 DESCRIPTION:UK time: Tuesday 8 December 2026\, 13:30 UK.\nWhy it matters: I
  t is a scheduled release from the Bureau of Labor Statistics.\nGeneral mar
@@ -18,7 +18,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:f77d5a6dd0480e17@scouteye.onrender.com
-DTSTAMP:20261211T135641Z
+DTSTAMP:20261212T032107Z
 SUMMARY:FOMC statement (8-9*) (Fed)
 DESCRIPTION:UK time: Wednesday 9 December 2026\, 19:00 UK.\nWhy it matters:
   It is the scheduled policy decision on the Federal Reserve calendar.\nGen
@@ -30,7 +30,7 @@ URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cf3a17e10b2423e5@scouteye.onrender.com
-DTSTAMP:20261211T135641Z
+DTSTAMP:20261212T032107Z
 SUMMARY:FOMC press conference (8-9*) (Fed)
 DESCRIPTION:UK time: Wednesday 9 December 2026\, 19:30 UK.\nWhy it matters:
   It is the scheduled press conference on the Federal Reserve calendar.\nGe
@@ -42,7 +42,7 @@ URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:020fea51ac2eb11c@scouteye.onrender.com
-DTSTAMP:20261211T135641Z
+DTSTAMP:20261212T032107Z
 SUMMARY:Frank Elderson: Interview with Milano Finanza (ECB)
 DESCRIPTION:UK time: Thursday 10 December 2026\, 07:00 UK.\nWhy it matters:
   It is a listed speech on that institution's calendar.\nGeneral market inf
@@ -56,7 +56,7 @@ URL:https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~5844
 END:VEVENT
 BEGIN:VEVENT
 UID:454f4188036b7e83@scouteye.onrender.com
-DTSTAMP:20261211T135641Z
+DTSTAMP:20261212T032107Z
 SUMMARY:Life expectancy for local areas of the UK: between 2001 to 2003 and
   2023 to 2025 (ONS)
 DESCRIPTION:UK time: Thursday 10 December 2026\, 09:30 UK.\nWhy it matters:
@@ -69,7 +69,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:c71c06889465c7ba@scouteye.onrender.com
-DTSTAMP:20261211T135641Z
+DTSTAMP:20261212T032107Z
 SUMMARY:Consumer Price Index (BLS)
 DESCRIPTION:UK time: Thursday 10 December 2026\, 13:30 UK.\nWhy it matters:
   It is the official US consumer price index.\nGeneral market information o
@@ -81,7 +81,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:3615c4e4c9a11c94@scouteye.onrender.com
-DTSTAMP:20261211T135641Z
+DTSTAMP:20261212T032107Z
 SUMMARY:Real Earnings (BLS)
 DESCRIPTION:UK time: Thursday 10 December 2026\, 13:30 UK.\nWhy it matters:
   It is the official US report on earnings and prices.\nGeneral market info
@@ -93,7 +93,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:70da3e184b55e970@scouteye.onrender.com
-DTSTAMP:20261211T135641Z
+DTSTAMP:20261212T032107Z
 SUMMARY:Construction output in Great Britain: October 2026 (ONS)
 DESCRIPTION:UK time: Friday 11 December 2026\, 07:00 UK.\nWhy it matters: I
  t is a scheduled Office for National Statistics release.\nGeneral market i
@@ -105,7 +105,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:b2d4337fe0ae14cf@scouteye.onrender.com
-DTSTAMP:20261211T135641Z
+DTSTAMP:20261212T032107Z
 SUMMARY:GDP monthly estimate\, UK: October 2026 (ONS)
 DESCRIPTION:UK time: Friday 11 December 2026\, 07:00 UK.\nWhy it matters: I
  t is the official US report on economic growth.\nGeneral market informatio
@@ -117,7 +117,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:90cc7eabf4ac6348@scouteye.onrender.com
-DTSTAMP:20261211T135641Z
+DTSTAMP:20261212T032107Z
 SUMMARY:GDP monthly estimate\, UK: October 2026 time series (ONS)
 DESCRIPTION:UK time: Friday 11 December 2026\, 07:00 UK.\nWhy it matters: I
  t is the official US report on economic growth.\nGeneral market informatio
@@ -129,7 +129,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:664202b5441c8bfa@scouteye.onrender.com
-DTSTAMP:20261211T135641Z
+DTSTAMP:20261212T032107Z
 SUMMARY:Index of Production\, UK: October 2026 (ONS)
 DESCRIPTION:UK time: Friday 11 December 2026\, 07:00 UK.\nWhy it matters: I
  t is a scheduled Office for National Statistics release.\nGeneral market i
@@ -141,7 +141,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:b88dcd9aaf0e53d8@scouteye.onrender.com
-DTSTAMP:20261211T135641Z
+DTSTAMP:20261212T032107Z
 SUMMARY:Index of Production\, UK: October 2026 time series (ONS)
 DESCRIPTION:UK time: Friday 11 December 2026\, 07:00 UK.\nWhy it matters: I
  t is a scheduled Office for National Statistics release.\nGeneral market i
@@ -153,7 +153,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:d42c021f741bc0c7@scouteye.onrender.com
-DTSTAMP:20261211T135641Z
+DTSTAMP:20261212T032107Z
 SUMMARY:Index of Services\, UK: October 2026 (ONS)
 DESCRIPTION:UK time: Friday 11 December 2026\, 07:00 UK.\nWhy it matters: I
  t is a scheduled Office for National Statistics release.\nGeneral market i
@@ -165,7 +165,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:4db15f5030cdade7@scouteye.onrender.com
-DTSTAMP:20261211T135641Z
+DTSTAMP:20261212T032107Z
 SUMMARY:Index of Services\, UK: October 2026 time series (ONS)
 DESCRIPTION:UK time: Friday 11 December 2026\, 07:00 UK.\nWhy it matters: I
  t is a scheduled Office for National Statistics release.\nGeneral market i
@@ -177,7 +177,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:78a359fe69f13312@scouteye.onrender.com
-DTSTAMP:20261211T135641Z
+DTSTAMP:20261212T032107Z
 SUMMARY:UK Trade: October 2026 time series (ONS)
 DESCRIPTION:UK time: Friday 11 December 2026\, 07:00 UK.\nWhy it matters: I
  t is a scheduled Office for National Statistics release.\nGeneral market i
@@ -189,7 +189,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:27bafb12d70a7173@scouteye.onrender.com
-DTSTAMP:20261211T135641Z
+DTSTAMP:20261212T032107Z
 SUMMARY:UK trade: October 2026 (ONS)
 DESCRIPTION:UK time: Friday 11 December 2026\, 07:00 UK.\nWhy it matters: I
  t is a scheduled Office for National Statistics release.\nGeneral market i
@@ -201,7 +201,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:31c26191d032a982@scouteye.onrender.com
-DTSTAMP:20261211T135641Z
+DTSTAMP:20261212T032107Z
 SUMMARY:New rules ensure safeguards for insurers’ use of funded reinsuran
  ce (BoE)
 DESCRIPTION:UK time: Friday 11 December 2026\, 10:00 UK.\nWhy it matters: I
