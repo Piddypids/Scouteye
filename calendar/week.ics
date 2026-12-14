@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:ScoutEye week ahead
 BEGIN:VEVENT
 UID:e431d70095614ec1@scouteye.onrender.com
-DTSTAMP:20261214T015338Z
+DTSTAMP:20261214T075222Z
 SUMMARY:Producer Price Index (BLS)
 DESCRIPTION:UK time: Tuesday 15 December 2026\, 13:30 UK.\nWhy it matters: 
  It is the official US producer price index.\nGeneral market information on
@@ -18,7 +18,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:d2a3cd675f98f775@scouteye.onrender.com
-DTSTAMP:20261214T015338Z
+DTSTAMP:20261214T075222Z
 SUMMARY:College Enrollment and Work Activity of High School Graduates (BLS)
 DESCRIPTION:UK time: Wednesday 16 December 2026\, 15:00 UK.\nWhy it matters
  : It is a scheduled release from the Bureau of Labor Statistics.\nGeneral 
@@ -30,7 +30,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:45d96633bc0fed97@scouteye.onrender.com
-DTSTAMP:20261214T015338Z
+DTSTAMP:20261214T075222Z
 SUMMARY:Employer Costs for Employee Compensation (BLS)
 DESCRIPTION:UK time: Wednesday 16 December 2026\, 15:00 UK.\nWhy it matters
  : It is a scheduled release from the Bureau of Labor Statistics.\nGeneral 
@@ -42,7 +42,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:d2ac35c5002b2364@scouteye.onrender.com
-DTSTAMP:20261214T015338Z
+DTSTAMP:20261214T075222Z
 SUMMARY:Governing Council monetary policy decision (ECB)
 DESCRIPTION:UK time: Thursday 17 December 2026\, 13:15 UK.\nWhy it matters:
   It is the scheduled policy decision on that central bank's calendar.\nGen
@@ -54,7 +54,7 @@ URL:https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html
 END:VEVENT
 BEGIN:VEVENT
 UID:eb80a4997958d1eb@scouteye.onrender.com
-DTSTAMP:20261214T015338Z
+DTSTAMP:20261214T075222Z
 SUMMARY:U.S. Import and Export Price Indexes (BLS)
 DESCRIPTION:UK time: Thursday 17 December 2026\, 13:30 UK.\nWhy it matters:
   It is the official US report on import and export prices.\nGeneral market
@@ -66,7 +66,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:c2c67c6cc6231f08@scouteye.onrender.com
-DTSTAMP:20261214T015338Z
+DTSTAMP:20261214T075222Z
 SUMMARY:U.S. International Transactions and Investment Position\, 3rd Quart
  er 2026 (BEA)
 DESCRIPTION:UK time: Friday 18 December 2026\, 13:30 UK.\nWhy it matters: I
@@ -79,7 +79,7 @@ URL:https://www.bea.gov/news/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:ebc513106909cb3a@scouteye.onrender.com
-DTSTAMP:20261214T015338Z
+DTSTAMP:20261214T075222Z
 SUMMARY:Experimental Quarterly Consumer Spending by State (BEA)
 DESCRIPTION:UK time: Friday 18 December 2026\, 15:00 UK.\nWhy it matters: I
  t is a scheduled release from the Bureau of Economic Analysis.\nGeneral ma
@@ -91,7 +91,7 @@ URL:https://www.bea.gov/news/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:8edf49239b0e4c89@scouteye.onrender.com
-DTSTAMP:20261214T015338Z
+DTSTAMP:20261214T075222Z
 SUMMARY:State Employment and Unemployment (Monthly) (BLS)
 DESCRIPTION:UK time: Friday 18 December 2026\, 15:00 UK.\nWhy it matters: I
  t is a scheduled release from the Bureau of Labor Statistics.\nGeneral mar
@@ -103,7 +103,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:03516bc8b8a1b9ad@scouteye.onrender.com
-DTSTAMP:20261214T015338Z
+DTSTAMP:20261214T075222Z
 SUMMARY:Work Experience of the Population (Annual) (BLS)
 DESCRIPTION:UK time: Friday 18 December 2026\, 15:00 UK.\nWhy it matters: I
  t is a scheduled release from the Bureau of Labor Statistics.\nGeneral mar
