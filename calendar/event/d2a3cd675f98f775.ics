@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScoutEye//Week Ahead//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ScoutEye week ahead
+BEGIN:VEVENT
+UID:d2a3cd675f98f775@scouteye.onrender.com
+DTSTAMP:20261214T015346Z
+SUMMARY:College Enrollment and Work Activity of High School Graduates (BLS)
+DESCRIPTION:UK time: Wednesday 16 December 2026\, 15:00 UK.\nWhy it matters
+ : It is a scheduled release from the Bureau of Labor Statistics.\nGeneral 
+ market information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\
+ nhttps://www.bls.gov/schedule/news_release/current_year.asp
+DTSTART:20261216T150000Z
+DTEND:20261216T153000Z
+URL:https://www.bls.gov/schedule/news_release/current_year.asp
+END:VEVENT
+END:VCALENDAR

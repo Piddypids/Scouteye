@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScoutEye//Week Ahead//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ScoutEye week ahead
+BEGIN:VEVENT
+UID:ebc513106909cb3a@scouteye.onrender.com
+DTSTAMP:20261214T015346Z
+SUMMARY:Experimental Quarterly Consumer Spending by State (BEA)
+DESCRIPTION:UK time: Friday 18 December 2026\, 15:00 UK.\nWhy it matters: I
+ t is a scheduled release from the Bureau of Economic Analysis.\nGeneral ma
+ rket information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nh
+ ttps://www.bea.gov/news/schedule
+DTSTART:20261218T150000Z
+DTEND:20261218T153000Z
+URL:https://www.bea.gov/news/schedule
+END:VEVENT
+END:VCALENDAR
