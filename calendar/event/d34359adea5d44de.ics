@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScoutEye//Week Ahead//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ScoutEye week ahead
+BEGIN:VEVENT
+UID:d34359adea5d44de@scouteye.onrender.com
+DTSTAMP:20261216T075629Z
+SUMMARY:Consumer price inflation\, UK: November 2026 time series (ONS)
+DESCRIPTION:UK time: Wednesday 16 December 2026\, 07:00 UK.\nWhy it matters
+ : It is a scheduled Office for National Statistics release.\nGeneral marke
+ t information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttp
+ s://www.ons.gov.uk/releasecalendar
+DTSTART:20261216T070000Z
+DTEND:20261216T073000Z
+URL:https://www.ons.gov.uk/releasecalendar
+END:VEVENT
+END:VCALENDAR
