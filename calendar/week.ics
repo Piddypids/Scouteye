@@ -5,82 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:ScoutEye week ahead
 BEGIN:VEVENT
-UID:d41317565f27c55c@scouteye.onrender.com
-DTSTAMP:20261216T075621Z
-SUMMARY:Earnings and employment from Pay As You Earn Real Time Information\
- , UK: December 2026 (ONS)
-DESCRIPTION:UK time: Tuesday 15 December 2026\, 07:00 UK.\nWhy it matters: 
- It is a scheduled Office for National Statistics release.\nGeneral market 
- information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps:
- //www.ons.gov.uk/releasecalendar
-DTSTART:20261215T070000Z
-DTEND:20261215T073000Z
-URL:https://www.ons.gov.uk/releasecalendar
-END:VEVENT
-BEGIN:VEVENT
-UID:e8109606117e93f5@scouteye.onrender.com
-DTSTAMP:20261216T075621Z
-SUMMARY:Labour market statistics time series: December 2026 (ONS)
-DESCRIPTION:UK time: Tuesday 15 December 2026\, 07:00 UK.\nWhy it matters: 
- It is a scheduled Office for National Statistics release.\nGeneral market 
- information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps:
- //www.ons.gov.uk/releasecalendar
-DTSTART:20261215T070000Z
-DTEND:20261215T073000Z
-URL:https://www.ons.gov.uk/releasecalendar
-END:VEVENT
-BEGIN:VEVENT
-UID:7e897e384a494e35@scouteye.onrender.com
-DTSTAMP:20261216T075621Z
-SUMMARY:Public sector employment\, UK: September 2026 (ONS)
-DESCRIPTION:UK time: Tuesday 15 December 2026\, 07:00 UK.\nWhy it matters: 
- It is a scheduled Office for National Statistics release.\nGeneral market 
- information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps:
- //www.ons.gov.uk/releasecalendar
-DTSTART:20261215T070000Z
-DTEND:20261215T073000Z
-URL:https://www.ons.gov.uk/releasecalendar
-END:VEVENT
-BEGIN:VEVENT
-UID:c6df2be944c3998a@scouteye.onrender.com
-DTSTAMP:20261216T075621Z
-SUMMARY:Public sector employment\, UK: September 2026 time series (ONS)
-DESCRIPTION:UK time: Tuesday 15 December 2026\, 07:00 UK.\nWhy it matters: 
- It is a scheduled Office for National Statistics release.\nGeneral market 
- information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps:
- //www.ons.gov.uk/releasecalendar
-DTSTART:20261215T070000Z
-DTEND:20261215T073000Z
-URL:https://www.ons.gov.uk/releasecalendar
-END:VEVENT
-BEGIN:VEVENT
-UID:650042d72d60527f@scouteye.onrender.com
-DTSTAMP:20261216T075621Z
-SUMMARY:UK labour market statistics quarterly quality assessment: December 
- 2026 (ONS)
-DESCRIPTION:UK time: Tuesday 15 December 2026\, 07:00 UK.\nWhy it matters: 
- It is a scheduled Office for National Statistics release.\nGeneral market 
- information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps:
- //www.ons.gov.uk/releasecalendar
-DTSTART:20261215T070000Z
-DTEND:20261215T073000Z
-URL:https://www.ons.gov.uk/releasecalendar
-END:VEVENT
-BEGIN:VEVENT
-UID:9eaa63f54db31018@scouteye.onrender.com
-DTSTAMP:20261216T075621Z
-SUMMARY:International trade in UK nations\, regions and cities: 2024 (ONS)
-DESCRIPTION:UK time: Tuesday 15 December 2026\, 09:30 UK.\nWhy it matters: 
- It is the official US report on trade in goods and services.\nGeneral mark
- et information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhtt
- ps://www.ons.gov.uk/releasecalendar
-DTSTART:20261215T093000Z
-DTEND:20261215T100000Z
-URL:https://www.ons.gov.uk/releasecalendar
-END:VEVENT
-BEGIN:VEVENT
 UID:e431d70095614ec1@scouteye.onrender.com
-DTSTAMP:20261216T075621Z
+DTSTAMP:20261216T133311Z
 SUMMARY:Producer Price Index (BLS)
 DESCRIPTION:UK time: Tuesday 15 December 2026\, 13:30 UK.\nWhy it matters: 
  It is the official US producer price index.\nGeneral market information on
@@ -92,7 +18,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:4294d71a482f198c@scouteye.onrender.com
-DTSTAMP:20261216T075621Z
+DTSTAMP:20261216T133311Z
 SUMMARY:Consumer price inflation\, UK: November 2026 (ONS)
 DESCRIPTION:UK time: Wednesday 16 December 2026\, 07:00 UK.\nWhy it matters
  : It is a scheduled Office for National Statistics release.\nGeneral marke
@@ -103,20 +29,8 @@ DTEND:20261216T073000Z
 URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
-UID:d34359adea5d44de@scouteye.onrender.com
-DTSTAMP:20261216T075621Z
-SUMMARY:Consumer price inflation\, UK: November 2026 time series (ONS)
-DESCRIPTION:UK time: Wednesday 16 December 2026\, 07:00 UK.\nWhy it matters
- : It is a scheduled Office for National Statistics release.\nGeneral marke
- t information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttp
- s://www.ons.gov.uk/releasecalendar
-DTSTART:20261216T070000Z
-DTEND:20261216T073000Z
-URL:https://www.ons.gov.uk/releasecalendar
-END:VEVENT
-BEGIN:VEVENT
 UID:ec1b91bf26b560cb@scouteye.onrender.com
-DTSTAMP:20261216T075621Z
+DTSTAMP:20261216T133311Z
 SUMMARY:Producer price inflation\, UK: November 2026 (ONS)
 DESCRIPTION:UK time: Wednesday 16 December 2026\, 07:00 UK.\nWhy it matters
  : It is a scheduled Office for National Statistics release.\nGeneral marke
@@ -128,7 +42,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:354903b7239fe6e4@scouteye.onrender.com
-DTSTAMP:20261216T075621Z
+DTSTAMP:20261216T133311Z
 SUMMARY:Producer price inflation\, UK: November 2026 time series (ONS)
 DESCRIPTION:UK time: Wednesday 16 December 2026\, 07:00 UK.\nWhy it matters
  : It is a scheduled Office for National Statistics release.\nGeneral marke
@@ -139,8 +53,112 @@ DTEND:20261216T073000Z
 URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
+UID:3e399fc1d5829034@scouteye.onrender.com
+DTSTAMP:20261216T133311Z
+SUMMARY:Business Register and Employment Survey (BRES): revised results 202
+ 4 for the UK (ONS)
+DESCRIPTION:UK time: Wednesday 16 December 2026\, 09:30 UK.\nWhy it matters
+ : It is a scheduled Office for National Statistics release.\nGeneral marke
+ t information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttp
+ s://www.ons.gov.uk/releasecalendar
+DTSTART:20261216T093000Z
+DTEND:20261216T100000Z
+URL:https://www.ons.gov.uk/releasecalendar
+END:VEVENT
+BEGIN:VEVENT
+UID:8daec0f49434a5c6@scouteye.onrender.com
+DTSTAMP:20261216T133311Z
+SUMMARY:Contributions to the 12-month rate of CPI(H) by import intensity: N
+ ovember 2026 (ONS)
+DESCRIPTION:UK time: Wednesday 16 December 2026\, 09:30 UK.\nWhy it matters
+ : It is a scheduled Office for National Statistics release.\nGeneral marke
+ t information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttp
+ s://www.ons.gov.uk/releasecalendar
+DTSTART:20261216T093000Z
+DTEND:20261216T100000Z
+URL:https://www.ons.gov.uk/releasecalendar
+END:VEVENT
+BEGIN:VEVENT
+UID:7745c3711b387a1a@scouteye.onrender.com
+DTSTAMP:20261216T133311Z
+SUMMARY:Deaths registered weekly in England and Wales\, provisional: week e
+ nding 4 December 2026 (ONS)
+DESCRIPTION:UK time: Wednesday 16 December 2026\, 09:30 UK.\nWhy it matters
+ : It is a scheduled Office for National Statistics release.\nGeneral marke
+ t information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttp
+ s://www.ons.gov.uk/releasecalendar
+DTSTART:20261216T093000Z
+DTEND:20261216T100000Z
+URL:https://www.ons.gov.uk/releasecalendar
+END:VEVENT
+BEGIN:VEVENT
+UID:75d2faff34c7601f@scouteye.onrender.com
+DTSTAMP:20261216T133311Z
+SUMMARY:Estimating excess deaths in the UK\, methodology changes: December 
+ 2026 (ONS)
+DESCRIPTION:UK time: Wednesday 16 December 2026\, 09:30 UK.\nWhy it matters
+ : It is a scheduled Office for National Statistics release.\nGeneral marke
+ t information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttp
+ s://www.ons.gov.uk/releasecalendar
+DTSTART:20261216T093000Z
+DTEND:20261216T100000Z
+URL:https://www.ons.gov.uk/releasecalendar
+END:VEVENT
+BEGIN:VEVENT
+UID:cc56f8ef7b1b4f60@scouteye.onrender.com
+DTSTAMP:20261216T133311Z
+SUMMARY:Private rent and house prices\, UK: December 2026 (ONS)
+DESCRIPTION:UK time: Wednesday 16 December 2026\, 09:30 UK.\nWhy it matters
+ : It is a scheduled Office for National Statistics release.\nGeneral marke
+ t information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttp
+ s://www.ons.gov.uk/releasecalendar
+DTSTART:20261216T093000Z
+DTEND:20261216T100000Z
+URL:https://www.ons.gov.uk/releasecalendar
+END:VEVENT
+BEGIN:VEVENT
+UID:a1ec28f36642b7ef@scouteye.onrender.com
+DTSTAMP:20261216T133311Z
+SUMMARY:Private rental affordability\, England\, Wales and Northern Ireland
+ : 2025 (ONS)
+DESCRIPTION:UK time: Wednesday 16 December 2026\, 09:30 UK.\nWhy it matters
+ : It is a scheduled Office for National Statistics release.\nGeneral marke
+ t information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttp
+ s://www.ons.gov.uk/releasecalendar
+DTSTART:20261216T093000Z
+DTEND:20261216T100000Z
+URL:https://www.ons.gov.uk/releasecalendar
+END:VEVENT
+BEGIN:VEVENT
+UID:1de665f49db39e0e@scouteye.onrender.com
+DTSTAMP:20261216T133311Z
+SUMMARY:Trends in UK business dynamism and productivity: 2026 (ONS)
+DESCRIPTION:UK time: Wednesday 16 December 2026\, 09:30 UK.\nWhy it matters
+ : It is a scheduled Office for National Statistics release.\nGeneral marke
+ t information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttp
+ s://www.ons.gov.uk/releasecalendar
+DTSTART:20261216T093000Z
+DTEND:20261216T100000Z
+URL:https://www.ons.gov.uk/releasecalendar
+END:VEVENT
+BEGIN:VEVENT
+UID:57f8f5aacb1bb884@scouteye.onrender.com
+DTSTAMP:20261216T133311Z
+SUMMARY:Announcement of the publication of the Governor's interview transcr
+ ipt (BoE)
+DESCRIPTION:UK time: Wednesday 16 December 2026\, 10:00 UK.\nWhy it matters
+ : It is a Bank of England headline already saved with this edition.\nGener
+ al market information only\, not advice.\nhttps://piddypids.github.io/Scouteye/we
+ ek\nhttps://www.bankofengland.co.uk/news/2026/december/statement-announcin
+ g-governors-interview
+DTSTART:20261216T100000Z
+DTEND:20261216T103000Z
+URL:https://www.bankofengland.co.uk/news/2026/december/statement-announcing
+ -governors-interview
+END:VEVENT
+BEGIN:VEVENT
 UID:d2a3cd675f98f775@scouteye.onrender.com
-DTSTAMP:20261216T075621Z
+DTSTAMP:20261216T133311Z
 SUMMARY:College Enrollment and Work Activity of High School Graduates (BLS)
 DESCRIPTION:UK time: Wednesday 16 December 2026\, 15:00 UK.\nWhy it matters
  : It is a scheduled release from the Bureau of Labor Statistics.\nGeneral 
@@ -152,7 +170,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:45d96633bc0fed97@scouteye.onrender.com
-DTSTAMP:20261216T075621Z
+DTSTAMP:20261216T133311Z
 SUMMARY:Employer Costs for Employee Compensation (BLS)
 DESCRIPTION:UK time: Wednesday 16 December 2026\, 15:00 UK.\nWhy it matters
  : It is a scheduled release from the Bureau of Labor Statistics.\nGeneral 
@@ -164,7 +182,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:d2ac35c5002b2364@scouteye.onrender.com
-DTSTAMP:20261216T075621Z
+DTSTAMP:20261216T133311Z
 SUMMARY:Governing Council monetary policy decision (ECB)
 DESCRIPTION:UK time: Thursday 17 December 2026\, 13:15 UK.\nWhy it matters:
   It is the scheduled policy decision on that central bank's calendar.\nGen
@@ -176,7 +194,7 @@ URL:https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html
 END:VEVENT
 BEGIN:VEVENT
 UID:eb80a4997958d1eb@scouteye.onrender.com
-DTSTAMP:20261216T075621Z
+DTSTAMP:20261216T133311Z
 SUMMARY:U.S. Import and Export Price Indexes (BLS)
 DESCRIPTION:UK time: Thursday 17 December 2026\, 13:30 UK.\nWhy it matters:
   It is the official US report on import and export prices.\nGeneral market
@@ -188,7 +206,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:c2c67c6cc6231f08@scouteye.onrender.com
-DTSTAMP:20261216T075621Z
+DTSTAMP:20261216T133311Z
 SUMMARY:U.S. International Transactions and Investment Position\, 3rd Quart
  er 2026 (BEA)
 DESCRIPTION:UK time: Friday 18 December 2026\, 13:30 UK.\nWhy it matters: I
@@ -201,7 +219,7 @@ URL:https://www.bea.gov/news/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:ebc513106909cb3a@scouteye.onrender.com
-DTSTAMP:20261216T075621Z
+DTSTAMP:20261216T133311Z
 SUMMARY:Experimental Quarterly Consumer Spending by State (BEA)
 DESCRIPTION:UK time: Friday 18 December 2026\, 15:00 UK.\nWhy it matters: I
  t is a scheduled release from the Bureau of Economic Analysis.\nGeneral ma
@@ -213,7 +231,7 @@ URL:https://www.bea.gov/news/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:8edf49239b0e4c89@scouteye.onrender.com
-DTSTAMP:20261216T075621Z
+DTSTAMP:20261216T133311Z
 SUMMARY:State Employment and Unemployment (Monthly) (BLS)
 DESCRIPTION:UK time: Friday 18 December 2026\, 15:00 UK.\nWhy it matters: I
  t is a scheduled release from the Bureau of Labor Statistics.\nGeneral mar
@@ -225,7 +243,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:03516bc8b8a1b9ad@scouteye.onrender.com
-DTSTAMP:20261216T075621Z
+DTSTAMP:20261216T133311Z
 SUMMARY:Work Experience of the Population (Annual) (BLS)
 DESCRIPTION:UK time: Friday 18 December 2026\, 15:00 UK.\nWhy it matters: I
  t is a scheduled release from the Bureau of Labor Statistics.\nGeneral mar

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScoutEye//Week Ahead//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ScoutEye week ahead
+BEGIN:VEVENT
+UID:8daec0f49434a5c6@scouteye.onrender.com
+DTSTAMP:20261216T133317Z
+SUMMARY:Contributions to the 12-month rate of CPI(H) by import intensity: N
+ ovember 2026 (ONS)
+DESCRIPTION:UK time: Wednesday 16 December 2026\, 09:30 UK.\nWhy it matters
+ : It is a scheduled Office for National Statistics release.\nGeneral marke
+ t information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttp
+ s://www.ons.gov.uk/releasecalendar
+DTSTART:20261216T093000Z
+DTEND:20261216T100000Z
+URL:https://www.ons.gov.uk/releasecalendar
+END:VEVENT
+END:VCALENDAR
