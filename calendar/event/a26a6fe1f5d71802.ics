@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScoutEye//Week Ahead//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ScoutEye week ahead
+BEGIN:VEVENT
+UID:a26a6fe1f5d71802@scouteye.onrender.com
+DTSTAMP:20261217T135824Z
+SUMMARY:Exchange of letters between the Governor and the Chancellor regardi
+ ng CPI Inflation - December 2026 (BoE)
+DESCRIPTION:UK time: Thursday 17 December 2026\, 12:00 UK.\nWhy it matters:
+  It is a Bank of England headline already saved with this edition.\nGenera
+ l market information only\, not advice.\nhttps://piddypids.github.io/Scouteye/wee
+ k\nhttps://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026
+DTSTART:20261217T120000Z
+DTEND:20261217T123000Z
+URL:https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026
+END:VEVENT
+END:VCALENDAR

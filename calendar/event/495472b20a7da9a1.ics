@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScoutEye//Week Ahead//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ScoutEye week ahead
+BEGIN:VEVENT
+UID:495472b20a7da9a1@scouteye.onrender.com
+DTSTAMP:20261217T135824Z
+SUMMARY:Monetary Policy Committee dates for 2028 (BoE)
+DESCRIPTION:UK time: Thursday 17 December 2026\, 12:00 UK.\nWhy it matters:
+  It is the scheduled policy decision on that central bank's calendar.\nGen
+ eral market information only\, not advice.\nhttps://piddypids.github.io/Scouteye/
+ week\nhttps://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-202
+ 8
+DTSTART:20261217T120000Z
+DTEND:20261217T123000Z
+URL:https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028
+END:VEVENT
+END:VCALENDAR

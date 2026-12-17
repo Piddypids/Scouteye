@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScoutEye//Week Ahead//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ScoutEye week ahead
+BEGIN:VEVENT
+UID:565d973e34699dff@scouteye.onrender.com
+DTSTAMP:20261217T135824Z
+SUMMARY:Monetary policy decisions (ECB)
+DESCRIPTION:UK time: Thursday 17 December 2026\, 13:15 UK.\nWhy it matters:
+  It is the scheduled policy decision on that central bank's calendar.\nGen
+ eral market information only\, not advice.\nhttps://piddypids.github.io/Scouteye/
+ week\nhttps://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b8
+ 34c192.en.html
+DTSTART:20261217T131500Z
+DTEND:20261217T134500Z
+URL:https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c
+ 192.en.html
+END:VEVENT
+END:VCALENDAR
