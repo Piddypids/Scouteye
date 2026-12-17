@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:ScoutEye week ahead
 BEGIN:VEVENT
 UID:e431d70095614ec1@scouteye.onrender.com
-DTSTAMP:20261217T163114Z
+DTSTAMP:20261217T163529Z
 SUMMARY:Producer Price Index (BLS)
 DESCRIPTION:UK time: Tuesday 15 December 2026\, 13:30 UK.\nWhy it matters: 
  It is the official US producer price index.\nGeneral market information on
@@ -18,7 +18,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:8daec0f49434a5c6@scouteye.onrender.com
-DTSTAMP:20261217T163114Z
+DTSTAMP:20261217T163529Z
 SUMMARY:Contributions to the 12-month rate of CPI(H) by import intensity: N
  ovember 2026 (ONS)
 DESCRIPTION:UK time: Wednesday 16 December 2026\, 09:30 UK.\nWhy it matters
@@ -31,7 +31,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:cc56f8ef7b1b4f60@scouteye.onrender.com
-DTSTAMP:20261217T163114Z
+DTSTAMP:20261217T163529Z
 SUMMARY:Private rent and house prices\, UK: December 2026 (ONS)
 DESCRIPTION:UK time: Wednesday 16 December 2026\, 09:30 UK.\nWhy it matters
  : It is a scheduled Office for National Statistics release.\nGeneral marke
@@ -43,7 +43,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:a1ec28f36642b7ef@scouteye.onrender.com
-DTSTAMP:20261217T163114Z
+DTSTAMP:20261217T163529Z
 SUMMARY:Private rental affordability\, England\, Wales and Northern Ireland
  : 2025 (ONS)
 DESCRIPTION:UK time: Wednesday 16 December 2026\, 09:30 UK.\nWhy it matters
@@ -56,7 +56,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:57f8f5aacb1bb884@scouteye.onrender.com
-DTSTAMP:20261217T163114Z
+DTSTAMP:20261217T163529Z
 SUMMARY:Announcement of the publication of the Governor's interview transcr
  ipt (BoE)
 DESCRIPTION:UK time: Wednesday 16 December 2026\, 10:00 UK.\nWhy it matters
@@ -71,7 +71,7 @@ URL:https://www.bankofengland.co.uk/news/2026/december/statement-announcing
 END:VEVENT
 BEGIN:VEVENT
 UID:32b965c8962f974c@scouteye.onrender.com
-DTSTAMP:20261217T163114Z
+DTSTAMP:20261217T163529Z
 SUMMARY:Index-linked Treasury Stock (BoE)
 DESCRIPTION:UK time: Wednesday 16 December 2026\, 14:30 UK.\nWhy it matters
  : It is a Bank of England headline already saved with this edition.\nGener
@@ -85,7 +85,7 @@ URL:https://www.bankofengland.co.uk/news/2026/december/index-linked-treasur
 END:VEVENT
 BEGIN:VEVENT
 UID:d2a3cd675f98f775@scouteye.onrender.com
-DTSTAMP:20261217T163114Z
+DTSTAMP:20261217T163529Z
 SUMMARY:College Enrollment and Work Activity of High School Graduates (BLS)
 DESCRIPTION:UK time: Wednesday 16 December 2026\, 15:00 UK.\nWhy it matters
  : It is a scheduled release from the Bureau of Labor Statistics.\nGeneral 
@@ -97,7 +97,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:45d96633bc0fed97@scouteye.onrender.com
-DTSTAMP:20261217T163114Z
+DTSTAMP:20261217T163529Z
 SUMMARY:Employer Costs for Employee Compensation (BLS)
 DESCRIPTION:UK time: Wednesday 16 December 2026\, 15:00 UK.\nWhy it matters
  : It is a scheduled release from the Bureau of Labor Statistics.\nGeneral 
@@ -109,7 +109,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:49016e57d0fb477e@scouteye.onrender.com
-DTSTAMP:20261217T163114Z
+DTSTAMP:20261217T163529Z
 SUMMARY:Business insights and impact on the UK economy: 17 December 2026 (O
  NS)
 DESCRIPTION:UK time: Thursday 17 December 2026\, 09:30 UK.\nWhy it matters:
@@ -122,7 +122,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:1a680f2305719e3d@scouteye.onrender.com
-DTSTAMP:20261217T163114Z
+DTSTAMP:20261217T163529Z
 SUMMARY:Deaths registered monthly in England and Wales: November 2026 (ONS)
 DESCRIPTION:UK time: Thursday 17 December 2026\, 09:30 UK.\nWhy it matters:
   It is a scheduled Office for National Statistics release.\nGeneral market
@@ -134,7 +134,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:be241ef17b717f08@scouteye.onrender.com
-DTSTAMP:20261217T163114Z
+DTSTAMP:20261217T163529Z
 SUMMARY:Dwelling stock by tenure\, UK: 2025 (ONS)
 DESCRIPTION:UK time: Thursday 17 December 2026\, 09:30 UK.\nWhy it matters:
   It is a scheduled Office for National Statistics release.\nGeneral market
@@ -146,7 +146,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:acd321a18af6a66f@scouteye.onrender.com
-DTSTAMP:20261217T163114Z
+DTSTAMP:20261217T163529Z
 SUMMARY:Economic activity and social change in the UK\, real-time indicator
  s: 17 December 2026 (ONS)
 DESCRIPTION:UK time: Thursday 17 December 2026\, 09:30 UK.\nWhy it matters:
@@ -159,7 +159,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:a231fe20516c20a6@scouteye.onrender.com
-DTSTAMP:20261217T163114Z
+DTSTAMP:20261217T163529Z
 SUMMARY:Foreign direct investment involving UK companies: 2025 (ONS)
 DESCRIPTION:UK time: Thursday 17 December 2026\, 09:30 UK.\nWhy it matters:
   It is a scheduled Office for National Statistics release.\nGeneral market
@@ -171,7 +171,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:7fa6ac030341c4f3@scouteye.onrender.com
-DTSTAMP:20261217T163114Z
+DTSTAMP:20261217T163529Z
 SUMMARY:Preliminary current price estimates of UK own-account data assets: 
  2011 to 2024 (ONS)
 DESCRIPTION:UK time: Thursday 17 December 2026\, 09:30 UK.\nWhy it matters:
@@ -184,7 +184,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:a5a2c21da6c3480e@scouteye.onrender.com
-DTSTAMP:20261217T163114Z
+DTSTAMP:20261217T163529Z
 SUMMARY:Public opinions and social trends\, Great Britain: November 2026 (O
  NS)
 DESCRIPTION:UK time: Thursday 17 December 2026\, 09:30 UK.\nWhy it matters:
@@ -197,7 +197,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:e84ba48fc67f3f43@scouteye.onrender.com
-DTSTAMP:20261217T163114Z
+DTSTAMP:20261217T163529Z
 SUMMARY:Bank Rate maintained at 4% - December 2026 Monetary Policy Summary 
  and Minutes (BoE)
 DESCRIPTION:UK time: Thursday 17 December 2026\, 12:00 UK.\nWhy it matters:
@@ -212,7 +212,7 @@ URL:https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/202
 END:VEVENT
 BEGIN:VEVENT
 UID:a26a6fe1f5d71802@scouteye.onrender.com
-DTSTAMP:20261217T163114Z
+DTSTAMP:20261217T163529Z
 SUMMARY:Exchange of letters between the Governor and the Chancellor regardi
  ng CPI Inflation - December 2026 (BoE)
 DESCRIPTION:UK time: Thursday 17 December 2026\, 12:00 UK.\nWhy it matters:
@@ -225,7 +225,7 @@ URL:https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:495472b20a7da9a1@scouteye.onrender.com
-DTSTAMP:20261217T163114Z
+DTSTAMP:20261217T163529Z
 SUMMARY:Monetary Policy Committee dates for 2028 (BoE)
 DESCRIPTION:UK time: Thursday 17 December 2026\, 12:00 UK.\nWhy it matters:
   It is the scheduled policy decision on that central bank's calendar.\nGen
@@ -238,7 +238,7 @@ URL:https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028
 END:VEVENT
 BEGIN:VEVENT
 UID:d2ac35c5002b2364@scouteye.onrender.com
-DTSTAMP:20261217T163114Z
+DTSTAMP:20261217T163529Z
 SUMMARY:Governing Council monetary policy decision (ECB)
 DESCRIPTION:UK time: Thursday 17 December 2026\, 13:15 UK.\nWhy it matters:
   It is the scheduled policy decision on that central bank's calendar.\nGen
@@ -250,7 +250,7 @@ URL:https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html
 END:VEVENT
 BEGIN:VEVENT
 UID:565d973e34699dff@scouteye.onrender.com
-DTSTAMP:20261217T163114Z
+DTSTAMP:20261217T163529Z
 SUMMARY:Monetary policy decisions (ECB)
 DESCRIPTION:UK time: Thursday 17 December 2026\, 13:15 UK.\nWhy it matters:
   It is the scheduled policy decision on that central bank's calendar.\nGen
@@ -264,7 +264,7 @@ URL:https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c
 END:VEVENT
 BEGIN:VEVENT
 UID:eb80a4997958d1eb@scouteye.onrender.com
-DTSTAMP:20261217T163114Z
+DTSTAMP:20261217T163529Z
 SUMMARY:U.S. Import and Export Price Indexes (BLS)
 DESCRIPTION:UK time: Thursday 17 December 2026\, 13:30 UK.\nWhy it matters:
   It is the official US report on import and export prices.\nGeneral market
@@ -276,7 +276,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:c2c67c6cc6231f08@scouteye.onrender.com
-DTSTAMP:20261217T163114Z
+DTSTAMP:20261217T163529Z
 SUMMARY:U.S. International Transactions and Investment Position\, 3rd Quart
  er 2026 (BEA)
 DESCRIPTION:UK time: Friday 18 December 2026\, 13:30 UK.\nWhy it matters: I
@@ -289,7 +289,7 @@ URL:https://www.bea.gov/news/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:ebc513106909cb3a@scouteye.onrender.com
-DTSTAMP:20261217T163114Z
+DTSTAMP:20261217T163529Z
 SUMMARY:Experimental Quarterly Consumer Spending by State (BEA)
 DESCRIPTION:UK time: Friday 18 December 2026\, 15:00 UK.\nWhy it matters: I
  t is a scheduled release from the Bureau of Economic Analysis.\nGeneral ma
@@ -301,7 +301,7 @@ URL:https://www.bea.gov/news/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:8edf49239b0e4c89@scouteye.onrender.com
-DTSTAMP:20261217T163114Z
+DTSTAMP:20261217T163529Z
 SUMMARY:State Employment and Unemployment (Monthly) (BLS)
 DESCRIPTION:UK time: Friday 18 December 2026\, 15:00 UK.\nWhy it matters: I
  t is a scheduled release from the Bureau of Labor Statistics.\nGeneral mar
@@ -313,7 +313,7 @@ URL:https://www.bls.gov/schedule/news_release/current_year.asp
 END:VEVENT
 BEGIN:VEVENT
 UID:03516bc8b8a1b9ad@scouteye.onrender.com
-DTSTAMP:20261217T163114Z
+DTSTAMP:20261217T163529Z
 SUMMARY:Work Experience of the Population (Annual) (BLS)
 DESCRIPTION:UK time: Friday 18 December 2026\, 15:00 UK.\nWhy it matters: I
  t is a scheduled release from the Bureau of Labor Statistics.\nGeneral mar
