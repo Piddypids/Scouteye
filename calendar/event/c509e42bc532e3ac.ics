@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScoutEye//Week Ahead//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ScoutEye week ahead
+BEGIN:VEVENT
+UID:c509e42bc532e3ac@scouteye.onrender.com
+DTSTAMP:20261218T073231Z
+SUMMARY:Retail sales\, Great Britain: November 2026 time series (ONS)
+DESCRIPTION:UK time: Friday 18 December 2026\, 07:00 UK.\nWhy it matters: I
+ t is the official retail sales report.\nGeneral market information only\, 
+ not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps://www.ons.gov.uk/re
+ leasecalendar
+DTSTART:20261218T070000Z
+DTEND:20261218T073000Z
+URL:https://www.ons.gov.uk/releasecalendar
+END:VEVENT
+END:VCALENDAR
