@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScoutEye//Week Ahead//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ScoutEye week ahead
+BEGIN:VEVENT
+UID:bca893f03916daac@scouteye.onrender.com
+DTSTAMP:20261218T134842Z
+SUMMARY:PRA\, FCA and Lloyd’s implement coordinated approach to appointme
+ nts for the Lloyd’s market (BoE)
+DESCRIPTION:UK time: Friday 18 December 2026\, 10:00 UK.\nWhy it matters: I
+ t is a Bank of England headline already saved with this edition.\nGeneral 
+ market information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\
+ nhttps://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-imp
+ lement-coordinated-approach-to-appointments-for-the-lloyds-market
+DTSTART:20261218T100000Z
+DTEND:20261218T103000Z
+URL:https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-i
+ mplement-coordinated-approach-to-appointments-for-the-lloyds-market
+END:VEVENT
+END:VCALENDAR

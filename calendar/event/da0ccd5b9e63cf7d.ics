@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScoutEye//Week Ahead//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ScoutEye week ahead
+BEGIN:VEVENT
+UID:da0ccd5b9e63cf7d@scouteye.onrender.com
+DTSTAMP:20261218T134842Z
+SUMMARY:Labour demand volumes by Standard Occupation Classification (SOC 20
+ 20)\, UK: January 2017 to November 2026 (ONS)
+DESCRIPTION:UK time: Friday 18 December 2026\, 09:30 UK.\nWhy it matters: I
+ t is a scheduled Office for National Statistics release.\nGeneral market i
+ nformation only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps:/
+ /www.ons.gov.uk/releasecalendar
+DTSTART:20261218T093000Z
+DTEND:20261218T100000Z
+URL:https://www.ons.gov.uk/releasecalendar
+END:VEVENT
+END:VCALENDAR
