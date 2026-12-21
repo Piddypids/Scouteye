@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:ScoutEye week ahead
 BEGIN:VEVENT
 UID:6bcaf53e274d4bff@scouteye.onrender.com
-DTSTAMP:20261221T075212Z
+DTSTAMP:20261221T085511Z
 SUMMARY:GDP (Third Estimate)\, Industries\, Corporate Profits\, State GDP\,
   and State Personal Income\, 3rd Quarter 2026 (BEA)
 DESCRIPTION:UK time: Wednesday 23 December 2026\, 13:30 UK.\nWhy it matters
@@ -19,7 +19,7 @@ URL:https://www.bea.gov/news/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:1f6aa7584c2e399d@scouteye.onrender.com
-DTSTAMP:20261221T075212Z
+DTSTAMP:20261221T085511Z
 SUMMARY:Personal Income and Outlays\, November 2026 (BEA)
 DESCRIPTION:UK time: Wednesday 23 December 2026\, 13:30 UK.\nWhy it matters
  : It is the official US report on household income and spending.\nGeneral 
