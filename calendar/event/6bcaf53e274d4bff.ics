@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScoutEye//Week Ahead//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ScoutEye week ahead
+BEGIN:VEVENT
+UID:6bcaf53e274d4bff@scouteye.onrender.com
+DTSTAMP:20261221T002349Z
+SUMMARY:GDP (Third Estimate)\, Industries\, Corporate Profits\, State GDP\,
+  and State Personal Income\, 3rd Quarter 2026 (BEA)
+DESCRIPTION:UK time: Wednesday 23 December 2026\, 13:30 UK.\nWhy it matters
+ : It is the official US report on economic growth.\nGeneral market informa
+ tion only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps://www.b
+ ea.gov/news/schedule
+DTSTART:20261223T133000Z
+DTEND:20261223T140000Z
+URL:https://www.bea.gov/news/schedule
+END:VEVENT
+END:VCALENDAR
