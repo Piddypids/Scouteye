@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScoutEye//Week Ahead//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ScoutEye week ahead
+BEGIN:VEVENT
+UID:aef7f3ef6a6a59d5@scouteye.onrender.com
+DTSTAMP:20261221T133300Z
+SUMMARY:ECB updates macroprudential policy strategy for banking sector focu
+ sing on build-up of releasable capital buffers (ECB)
+DESCRIPTION:UK time: Monday 21 December 2026\, 11:00 UK.\nWhy it matters: I
+ t is an item on the European Central Bank calendar.\nGeneral market inform
+ ation only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps://www.
+ ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html
+DTSTART:20261221T110000Z
+DTEND:20261221T113000Z
+URL:https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f
+ 1c4a1.en.html
+END:VEVENT
+END:VCALENDAR

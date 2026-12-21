@@ -5,8 +5,50 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:ScoutEye week ahead
 BEGIN:VEVENT
+UID:90bbf0331fd4aaf8@scouteye.onrender.com
+DTSTAMP:20261221T133254Z
+SUMMARY:Philip R. Lane: The December 2026 monetary policy decision (ECB)
+DESCRIPTION:UK time: Monday 21 December 2026\, 00:00 UK.\nWhy it matters: I
+ t is the scheduled policy decision on that central bank's calendar.\nGener
+ al market information only\, not advice.\nhttps://piddypids.github.io/Scouteye/we
+ ek\nhttps://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73
+ f342b.en.pdf
+DTSTART:20261221T000000Z
+DTEND:20261221T003000Z
+URL:https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f
+ 342b.en.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:aef7f3ef6a6a59d5@scouteye.onrender.com
+DTSTAMP:20261221T133254Z
+SUMMARY:ECB updates macroprudential policy strategy for banking sector focu
+ sing on build-up of releasable capital buffers (ECB)
+DESCRIPTION:UK time: Monday 21 December 2026\, 11:00 UK.\nWhy it matters: I
+ t is an item on the European Central Bank calendar.\nGeneral market inform
+ ation only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps://www.
+ ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html
+DTSTART:20261221T110000Z
+DTEND:20261221T113000Z
+URL:https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f
+ 1c4a1.en.html
+END:VEVENT
+BEGIN:VEVENT
+UID:12645d9e785f364b@scouteye.onrender.com
+DTSTAMP:20261221T133254Z
+SUMMARY:Eurosystem position paper outlines concrete proposals related to up
+ coming reform of EU prudential framework (ECB)
+DESCRIPTION:UK time: Monday 21 December 2026\, 11:00 UK.\nWhy it matters: I
+ t is an item on the European Central Bank calendar.\nGeneral market inform
+ ation only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps://www.
+ ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html
+DTSTART:20261221T110000Z
+DTEND:20261221T113000Z
+URL:https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b1
+ 83b.en.html
+END:VEVENT
+BEGIN:VEVENT
 UID:6bcaf53e274d4bff@scouteye.onrender.com
-DTSTAMP:20261221T085511Z
+DTSTAMP:20261221T133254Z
 SUMMARY:GDP (Third Estimate)\, Industries\, Corporate Profits\, State GDP\,
   and State Personal Income\, 3rd Quarter 2026 (BEA)
 DESCRIPTION:UK time: Wednesday 23 December 2026\, 13:30 UK.\nWhy it matters
@@ -19,7 +61,7 @@ URL:https://www.bea.gov/news/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:1f6aa7584c2e399d@scouteye.onrender.com
-DTSTAMP:20261221T085511Z
+DTSTAMP:20261221T133254Z
 SUMMARY:Personal Income and Outlays\, November 2026 (BEA)
 DESCRIPTION:UK time: Wednesday 23 December 2026\, 13:30 UK.\nWhy it matters
  : It is the official US report on household income and spending.\nGeneral 
