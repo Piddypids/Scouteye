@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:ScoutEye week ahead
 BEGIN:VEVENT
 UID:90bbf0331fd4aaf8@scouteye.onrender.com
-DTSTAMP:20261222T133359Z
+DTSTAMP:20261222T173252Z
 SUMMARY:Philip R. Lane: The December 2026 monetary policy decision (ECB)
 DESCRIPTION:UK time: Monday 21 December 2026\, 00:00 UK.\nWhy it matters: I
  t is the scheduled policy decision on that central bank's calendar.\nGener
@@ -20,7 +20,7 @@ URL:https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f
 END:VEVENT
 BEGIN:VEVENT
 UID:aef7f3ef6a6a59d5@scouteye.onrender.com
-DTSTAMP:20261222T133359Z
+DTSTAMP:20261222T173252Z
 SUMMARY:ECB updates macroprudential policy strategy for banking sector focu
  sing on build-up of releasable capital buffers (ECB)
 DESCRIPTION:UK time: Monday 21 December 2026\, 11:00 UK.\nWhy it matters: I
@@ -34,7 +34,7 @@ URL:https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f
 END:VEVENT
 BEGIN:VEVENT
 UID:12645d9e785f364b@scouteye.onrender.com
-DTSTAMP:20261222T133359Z
+DTSTAMP:20261222T173252Z
 SUMMARY:Eurosystem position paper outlines concrete proposals related to up
  coming reform of EU prudential framework (ECB)
 DESCRIPTION:UK time: Monday 21 December 2026\, 11:00 UK.\nWhy it matters: I
@@ -48,7 +48,7 @@ URL:https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b1
 END:VEVENT
 BEGIN:VEVENT
 UID:886ea1f51f0511c3@scouteye.onrender.com
-DTSTAMP:20261222T133359Z
+DTSTAMP:20261222T173252Z
 SUMMARY:Minutes of the Money Market Committee meeting – December 2026 (Bo
  E)
 DESCRIPTION:UK time: Monday 21 December 2026\, 12:38 UK.\nWhy it matters: I
@@ -63,7 +63,7 @@ URL:https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-mi
 END:VEVENT
 BEGIN:VEVENT
 UID:732578f0e3147456@scouteye.onrender.com
-DTSTAMP:20261222T133359Z
+DTSTAMP:20261222T173252Z
 SUMMARY:Balance of payments\, UK: July to September 2026 (ONS)
 DESCRIPTION:UK time: Tuesday 22 December 2026\, 07:00 UK.\nWhy it matters: 
  It is a scheduled Office for National Statistics release.\nGeneral market 
@@ -75,7 +75,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:1cf93ad593e73762@scouteye.onrender.com
-DTSTAMP:20261222T133359Z
+DTSTAMP:20261222T173252Z
 SUMMARY:Balance of payments\, UK: July to September 2026 time series (ONS)
 DESCRIPTION:UK time: Tuesday 22 December 2026\, 07:00 UK.\nWhy it matters: 
  It is a scheduled Office for National Statistics release.\nGeneral market 
@@ -87,7 +87,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:6c1c7afebdc8481f@scouteye.onrender.com
-DTSTAMP:20261222T133359Z
+DTSTAMP:20261222T173252Z
 SUMMARY:GDP quarterly national accounts\, UK: July to September 2026 (ONS)
 DESCRIPTION:UK time: Tuesday 22 December 2026\, 07:00 UK.\nWhy it matters: 
  It is the official US report on economic growth.\nGeneral market informati
@@ -99,7 +99,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:82f0a19dff689992@scouteye.onrender.com
-DTSTAMP:20261222T133359Z
+DTSTAMP:20261222T173252Z
 SUMMARY:Public sector finances\, UK: November 2026 (ONS)
 DESCRIPTION:UK time: Tuesday 22 December 2026\, 07:00 UK.\nWhy it matters: 
  It is a scheduled Office for National Statistics release.\nGeneral market 
@@ -111,7 +111,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:05d366b4e9948881@scouteye.onrender.com
-DTSTAMP:20261222T133359Z
+DTSTAMP:20261222T173252Z
 SUMMARY:Public sector finances\, UK: November 2026 time series (ONS)
 DESCRIPTION:UK time: Tuesday 22 December 2026\, 07:00 UK.\nWhy it matters: 
  It is a scheduled Office for National Statistics release.\nGeneral market 
@@ -123,7 +123,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:070ceb8fb438f629@scouteye.onrender.com
-DTSTAMP:20261222T133359Z
+DTSTAMP:20261222T173252Z
 SUMMARY:Quarterly Sector Accounts\, UK: July to September 2026 (ONS)
 DESCRIPTION:UK time: Tuesday 22 December 2026\, 07:00 UK.\nWhy it matters: 
  It is a scheduled Office for National Statistics release.\nGeneral market 
@@ -135,7 +135,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:3376c23b9ea6efcf@scouteye.onrender.com
-DTSTAMP:20261222T133359Z
+DTSTAMP:20261222T173252Z
 SUMMARY:UK Economic Accounts: July to September 2026 (ONS)
 DESCRIPTION:UK time: Tuesday 22 December 2026\, 07:00 UK.\nWhy it matters: 
  It is a scheduled Office for National Statistics release.\nGeneral market 
@@ -147,7 +147,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:83cf7b30b46b90d7@scouteye.onrender.com
-DTSTAMP:20261222T133359Z
+DTSTAMP:20261222T173252Z
 SUMMARY:Bank of England statement: Persia International Bank Plc (BoE)
 DESCRIPTION:UK time: Tuesday 22 December 2026\, 09:10 UK.\nWhy it matters: 
  It is a Bank of England headline already saved with this edition.\nGeneral
@@ -161,7 +161,7 @@ URL:https://www.bankofengland.co.uk/news/2026/december/bank-of-england-stat
 END:VEVENT
 BEGIN:VEVENT
 UID:1fdaf66b0953c1e9@scouteye.onrender.com
-DTSTAMP:20261222T133359Z
+DTSTAMP:20261222T173252Z
 SUMMARY:Business investment in the UK: July to September 2026 revised resul
  ts (ONS)
 DESCRIPTION:UK time: Tuesday 22 December 2026\, 09:30 UK.\nWhy it matters: 
@@ -174,7 +174,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:419b1556465a604a@scouteye.onrender.com
-DTSTAMP:20261222T133359Z
+DTSTAMP:20261222T173252Z
 SUMMARY:Consumer trends\, UK: July to September 2026 (ONS)
 DESCRIPTION:UK time: Tuesday 22 December 2026\, 09:30 UK.\nWhy it matters: 
  It is a scheduled Office for National Statistics release.\nGeneral market 
@@ -186,7 +186,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:c770ec59175cff91@scouteye.onrender.com
-DTSTAMP:20261222T133359Z
+DTSTAMP:20261222T173252Z
 SUMMARY:Quarterly economic commentary: July to September 2026 (ONS)
 DESCRIPTION:UK time: Tuesday 22 December 2026\, 09:30 UK.\nWhy it matters: 
  It is a scheduled Office for National Statistics release.\nGeneral market 
@@ -198,7 +198,7 @@ URL:https://www.ons.gov.uk/releasecalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:6bcaf53e274d4bff@scouteye.onrender.com
-DTSTAMP:20261222T133359Z
+DTSTAMP:20261222T173252Z
 SUMMARY:GDP (Third Estimate)\, Industries\, Corporate Profits\, State GDP\,
   and State Personal Income\, 3rd Quarter 2026 (BEA)
 DESCRIPTION:UK time: Wednesday 23 December 2026\, 13:30 UK.\nWhy it matters
@@ -211,7 +211,7 @@ URL:https://www.bea.gov/news/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:1f6aa7584c2e399d@scouteye.onrender.com
-DTSTAMP:20261222T133359Z
+DTSTAMP:20261222T173252Z
 SUMMARY:Personal Income and Outlays\, November 2026 (BEA)
 DESCRIPTION:UK time: Wednesday 23 December 2026\, 13:30 UK.\nWhy it matters
  : It is the official US report on household income and spending.\nGeneral 
