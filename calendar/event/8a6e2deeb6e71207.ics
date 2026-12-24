@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScoutEye//Week Ahead//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ScoutEye week ahead
+BEGIN:VEVENT
+UID:8a6e2deeb6e71207@scouteye.onrender.com
+DTSTAMP:20261224T075117Z
+SUMMARY:Minutes of the Meeting of the Court of Directors held on 22 October
+  2026 (BoE)
+DESCRIPTION:UK time: Wednesday 23 December 2026\, 14:00 UK.\nWhy it matters
+ : It is a Bank of England headline already saved with this edition.\nGener
+ al market information only\, not advice.\nhttps://piddypids.github.io/Scouteye/we
+ ek\nhttps://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22
+ -october-2026
+DTSTART:20261223T140000Z
+DTEND:20261223T143000Z
+URL:https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-
+ october-2026
+END:VEVENT
+END:VCALENDAR

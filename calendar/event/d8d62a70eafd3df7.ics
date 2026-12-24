@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScoutEye//Week Ahead//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ScoutEye week ahead
+BEGIN:VEVENT
+UID:d8d62a70eafd3df7@scouteye.onrender.com
+DTSTAMP:20261224T075117Z
+SUMMARY:Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung (ECB
+ )
+DESCRIPTION:UK time: Thursday 24 December 2026\, 07:00 UK.\nWhy it matters:
+  It is a listed speech on that institution's calendar.\nGeneral market inf
+ ormation only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps://w
+ ww.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.ht
+ ml
+DTSTART:20261224T070000Z
+DTEND:20261224T073000Z
+URL:https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c9
+ 81aef6.en.html
+END:VEVENT
+END:VCALENDAR
