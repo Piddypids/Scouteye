@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScoutEye//Week Ahead//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ScoutEye week ahead
+BEGIN:VEVENT
+UID:dc26fe1cee741d4d@scouteye.onrender.com
+DTSTAMP:20261228T010130Z
+SUMMARY:Metropolitan Area Employment and Unemployment (Monthly) (BLS)
+DESCRIPTION:UK time: Wednesday 30 December 2026\, 15:00 UK.\nWhy it matters
+ : It is a scheduled release from the Bureau of Labor Statistics.\nGeneral 
+ market information only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\
+ nhttps://www.bls.gov/schedule/news_release/current_year.asp
+DTSTART:20261230T150000Z
+DTEND:20261230T153000Z
+URL:https://www.bls.gov/schedule/news_release/current_year.asp
+END:VEVENT
+END:VCALENDAR
