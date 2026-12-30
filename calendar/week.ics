@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:ScoutEye week ahead
 BEGIN:VEVENT
 UID:ccf994216629aa11@scouteye.onrender.com
-DTSTAMP:20261229T175754Z
+DTSTAMP:20261230T015254Z
 SUMMARY:Minutes of the Standards Advisory Panel - November 2026 (BoE)
 DESCRIPTION:UK time: Tuesday 29 December 2026\, 09:52 UK.\nWhy it matters: 
  It is a Bank of England headline already saved with this edition.\nGeneral
@@ -20,7 +20,7 @@ URL:https://www.bankofengland.co.uk/minutes/2026/november/standards-advisor
 END:VEVENT
 BEGIN:VEVENT
 UID:dc26fe1cee741d4d@scouteye.onrender.com
-DTSTAMP:20261229T175754Z
+DTSTAMP:20261230T015254Z
 SUMMARY:Metropolitan Area Employment and Unemployment (Monthly) (BLS)
 DESCRIPTION:UK time: Wednesday 30 December 2026\, 15:00 UK.\nWhy it matters
  : It is a scheduled release from the Bureau of Labor Statistics.\nGeneral 
