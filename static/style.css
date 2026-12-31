@@ -597,3 +597,30 @@ form button {
 .week-compare ul { margin: 6px 0; padding-left: 20px; }
 .archive-search input[type="search"] { width: 100%; max-width: 420px; }
 tr[hidden] { display: none; }
+
+/* All / US / UK filter bar */
+.region-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 14px; }
+.region-bar[hidden] { display: none; }
+.region-label { font-weight: 700; color: var(--soft); }
+.region-btn, .sec-type {
+  font: inherit; font-size: 0.95rem; cursor: pointer;
+  padding: 6px 14px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--card); color: var(--text);
+}
+.region-btn[aria-pressed="true"], .sec-type[aria-pressed="true"] {
+  border-color: var(--amber); box-shadow: inset 0 0 0 1px var(--amber); font-weight: 700;
+}
+[data-region-hidden] { display: none !important; }
+
+/* SEC filings filter */
+.sec-filter { margin: 8px 0 12px; }
+.sec-filter[hidden] { display: none; }
+.sec-types { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.sec-filter label { display: block; font-weight: 700; margin: 6px 0 4px; }
+.sec-filter input[type="search"] { width: 100%; max-width: 360px; font: inherit; padding: 6px 10px; }
+article.filing[hidden] { display: none; }
+
+/* More official US figures and revisions: plain, no colours */
+.us-extra .plain-table { width: 100%; border-collapse: collapse; margin: 6px 0; }
+.us-extra .plain-table th, .us-extra .plain-table td { text-align: left; padding: 4px 6px; border-bottom: 1px solid var(--line); }
+.revision-card { margin-bottom: 10px; }
