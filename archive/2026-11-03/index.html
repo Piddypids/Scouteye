@@ -40,6 +40,11 @@
   <meta name="twitter:description" content="Job Openings and Labor Turnover Survey. Bureau of Labor Statistics lists Job Openings and Labor Turnover Survey at 15:00 UK. 10-year yield edges lower.">
   <link rel="alternate" type="application/atom+xml" title="ScoutEye weekday editions" href="https://piddypids.github.io/Scouteye/feed.xml">
   <link rel="alternate" type="application/rss+xml" title="ScoutEye weekday editions" href="https://piddypids.github.io/Scouteye/rss.xml">
+  <link rel="manifest" href="/Scouteye/manifest.webmanifest">
+  <link id="sw-src" rel="serviceworker" href="/Scouteye/sw.js">
+  <meta name="theme-color" content="#1c1f26">
+  <link rel="apple-touch-icon" href="/Scouteye/static/icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/Scouteye/static/icons/icon-192.png">
   <style>
     [data-theme="dark"]{--bg:#1c1f26;--card:#272b33;--text:#f4f1ea;--soft:#c9c2b4;--line:#3a404a;--amber:#e2b15c}
     [data-theme="light"]{--bg:#f4f1ea;--card:#ffffff;--text:#1c1915;--soft:#5a5146;--line:#ddd4c4;--amber:#8a4b08}
@@ -61,7 +66,7 @@
     .point-h{margin:0;font-weight:700}
     .point-d{margin:4px 0 0;color:var(--soft)}
   </style>
-  <link rel="stylesheet" href="/Scouteye/static/style.css?v=1798827017">
+  <link rel="stylesheet" href="/Scouteye/static/style.css?v=1798834440">
   <script>
     try {
       if (localStorage.getItem("scouteye-reading") === "easy") {
@@ -86,9 +91,9 @@
     </a>
     
     <span class="pill"><span class="dot tone-red"></span>US market closed · US holiday — New Year&#39;s Day</span>
-    <span class="count" id="session-count"><span class="count-text">Next US open: Mon 14:30 UK · in 2d 20h</span></span>
+    <span class="count" id="session-count"><span class="count-text">Next US open: Mon 14:30 UK · in 2d 18h</span></span>
     
-    <span class="count release-count" id="release-count"><span class="count-text">Next release: JOLTS · Tue 15:00 UK · in 3d 20h</span></span>
+    <span class="count release-count" id="release-count"><span class="count-text">Next release: JOLTS · Tue 15:00 UK · in 3d 18h</span></span>
     
     <span class="sp"></span>
     <nav aria-label="Sections">
@@ -108,12 +113,12 @@
     <a class="coffee" href="https://paypal.me/Pidwell">☕ <span>Buy me a coffee</span></a>
     
   </div>
-  <script type="application/json" id="session-count-data">[{"at": "2027-01-04T09:30:00-05:00", "mode": "next_open", "uk": "Mon 14:30 UK", "until": "2027-01-04T05:00:00+00:00"}, {"at": "2027-01-04T09:30:00-05:00", "mode": "until_open", "uk": "Mon 14:30 UK", "until": "2027-01-04T14:30:00+00:00"}, {"at": "2027-01-04T16:00:00-05:00", "mode": "until_close", "uk": "Mon 21:00 UK", "until": "2027-01-04T21:00:00+00:00"}, {"at": "2027-01-05T09:30:00-05:00", "mode": "next_open", "uk": "Tue 14:30 UK", "until": "2027-01-05T05:00:00+00:00"}, {"at": "2027-01-05T09:30:00-05:00", "mode": "until_open", "uk": "Tue 14:30 UK", "until": "2027-01-05T14:30:00+00:00"}, {"at": "2027-01-05T16:00:00-05:00", "mode": "until_close", "uk": "Tue 21:00 UK", "until": "2027-01-05T21:00:00+00:00"}, {"at": "2027-01-06T09:30:00-05:00", "mode": "next_open", "uk": "Wed 14:30 UK", "until": "2027-01-06T05:00:00+00:00"}, {"at": "2027-01-06T09:30:00-05:00", "mode": "until_open", "uk": "Wed 14:30 UK", "until": "2027-01-06T14:30:00+00:00"}, {"at": "2027-01-06T16:00:00-05:00", "mode": "until_close", "uk": "Wed 21:00 UK", "until": "2027-01-06T21:00:00+00:00"}, {"at": "2027-01-07T09:30:00-05:00", "mode": "next_open", "uk": "Thu 14:30 UK", "until": "2027-01-07T05:00:00+00:00"}, {"at": "2027-01-07T09:30:00-05:00", "mode": "until_open", "uk": "Thu 14:30 UK", "until": "2027-01-07T14:30:00+00:00"}, {"at": "2027-01-07T16:00:00-05:00", "mode": "until_close", "uk": "Thu 21:00 UK", "until": "2027-01-07T21:00:00+00:00"}, {"at": "2027-01-08T09:30:00-05:00", "mode": "next_open", "uk": "Fri 14:30 UK", "until": "2027-01-08T05:00:00+00:00"}, {"at": "2027-01-08T09:30:00-05:00", "mode": "until_open", "uk": "Fri 14:30 UK", "until": "2027-01-08T14:30:00+00:00"}, {"at": "2027-01-08T16:00:00-05:00", "mode": "until_close", "uk": "Fri 21:00 UK", "until": "2027-01-08T21:00:00+00:00"}, {"at": "2027-01-11T09:30:00-05:00", "mode": "next_open", "uk": "Mon 14:30 UK", "until": "2027-01-11T05:00:00+00:00"}, {"at": "2027-01-11T09:30:00-05:00", "mode": "until_open", "uk": "Mon 14:30 UK", "until": "2027-01-11T14:30:00+00:00"}, {"at": "2027-01-11T16:00:00-05:00", "mode": "until_close", "uk": "Mon 21:00 UK", "until": "2027-01-11T21:00:00+00:00"}, {"at": "2027-01-12T09:30:00-05:00", "mode": "next_open", "uk": "Tue 14:30 UK", "until": "2027-01-12T05:00:00+00:00"}, {"at": "2027-01-12T09:30:00-05:00", "mode": "until_open", "uk": "Tue 14:30 UK", "until": "2027-01-12T14:30:00+00:00"}, {"at": "2027-01-12T16:00:00-05:00", "mode": "until_close", "uk": "Tue 21:00 UK", "until": "2027-01-12T21:00:00+00:00"}, {"at": "2027-01-13T09:30:00-05:00", "mode": "next_open", "uk": "Wed 14:30 UK", "until": "2027-01-13T05:00:00+00:00"}, {"at": "2027-01-13T09:30:00-05:00", "mode": "until_open", "uk": "Wed 14:30 UK", "until": "2027-01-13T14:30:00+00:00"}, {"at": "2027-01-13T16:00:00-05:00", "mode": "until_close", "uk": "Wed 21:00 UK", "until": "2027-01-13T21:00:00+00:00"}, {"at": "2027-01-14T09:30:00-05:00", "mode": "next_open", "uk": "Thu 14:30 UK", "until": "2027-01-14T05:00:00+00:00"}, {"at": "2027-01-14T09:30:00-05:00", "mode": "until_open", "uk": "Thu 14:30 UK", "until": "2027-01-14T14:30:00+00:00"}, {"at": "2027-01-14T16:00:00-05:00", "mode": "until_close", "uk": "Thu 21:00 UK", "until": "2027-01-14T21:00:00+00:00"}, {"at": "2027-01-15T09:30:00-05:00", "mode": "next_open", "uk": "Fri 14:30 UK", "until": "2027-01-15T05:00:00+00:00"}, {"at": "2027-01-15T09:30:00-05:00", "mode": "until_open", "uk": "Fri 14:30 UK", "until": "2027-01-15T14:30:00+00:00"}, {"at": "2027-01-15T16:00:00-05:00", "mode": "until_close", "uk": "Fri 21:00 UK", "until": "2027-01-15T18:10:00+00:00"}]</script>
+  <script type="application/json" id="session-count-data">[{"at": "2027-01-04T09:30:00-05:00", "mode": "next_open", "uk": "Mon 14:30 UK", "until": "2027-01-04T05:00:00+00:00"}, {"at": "2027-01-04T09:30:00-05:00", "mode": "until_open", "uk": "Mon 14:30 UK", "until": "2027-01-04T14:30:00+00:00"}, {"at": "2027-01-04T16:00:00-05:00", "mode": "until_close", "uk": "Mon 21:00 UK", "until": "2027-01-04T21:00:00+00:00"}, {"at": "2027-01-05T09:30:00-05:00", "mode": "next_open", "uk": "Tue 14:30 UK", "until": "2027-01-05T05:00:00+00:00"}, {"at": "2027-01-05T09:30:00-05:00", "mode": "until_open", "uk": "Tue 14:30 UK", "until": "2027-01-05T14:30:00+00:00"}, {"at": "2027-01-05T16:00:00-05:00", "mode": "until_close", "uk": "Tue 21:00 UK", "until": "2027-01-05T21:00:00+00:00"}, {"at": "2027-01-06T09:30:00-05:00", "mode": "next_open", "uk": "Wed 14:30 UK", "until": "2027-01-06T05:00:00+00:00"}, {"at": "2027-01-06T09:30:00-05:00", "mode": "until_open", "uk": "Wed 14:30 UK", "until": "2027-01-06T14:30:00+00:00"}, {"at": "2027-01-06T16:00:00-05:00", "mode": "until_close", "uk": "Wed 21:00 UK", "until": "2027-01-06T21:00:00+00:00"}, {"at": "2027-01-07T09:30:00-05:00", "mode": "next_open", "uk": "Thu 14:30 UK", "until": "2027-01-07T05:00:00+00:00"}, {"at": "2027-01-07T09:30:00-05:00", "mode": "until_open", "uk": "Thu 14:30 UK", "until": "2027-01-07T14:30:00+00:00"}, {"at": "2027-01-07T16:00:00-05:00", "mode": "until_close", "uk": "Thu 21:00 UK", "until": "2027-01-07T21:00:00+00:00"}, {"at": "2027-01-08T09:30:00-05:00", "mode": "next_open", "uk": "Fri 14:30 UK", "until": "2027-01-08T05:00:00+00:00"}, {"at": "2027-01-08T09:30:00-05:00", "mode": "until_open", "uk": "Fri 14:30 UK", "until": "2027-01-08T14:30:00+00:00"}, {"at": "2027-01-08T16:00:00-05:00", "mode": "until_close", "uk": "Fri 21:00 UK", "until": "2027-01-08T21:00:00+00:00"}, {"at": "2027-01-11T09:30:00-05:00", "mode": "next_open", "uk": "Mon 14:30 UK", "until": "2027-01-11T05:00:00+00:00"}, {"at": "2027-01-11T09:30:00-05:00", "mode": "until_open", "uk": "Mon 14:30 UK", "until": "2027-01-11T14:30:00+00:00"}, {"at": "2027-01-11T16:00:00-05:00", "mode": "until_close", "uk": "Mon 21:00 UK", "until": "2027-01-11T21:00:00+00:00"}, {"at": "2027-01-12T09:30:00-05:00", "mode": "next_open", "uk": "Tue 14:30 UK", "until": "2027-01-12T05:00:00+00:00"}, {"at": "2027-01-12T09:30:00-05:00", "mode": "until_open", "uk": "Tue 14:30 UK", "until": "2027-01-12T14:30:00+00:00"}, {"at": "2027-01-12T16:00:00-05:00", "mode": "until_close", "uk": "Tue 21:00 UK", "until": "2027-01-12T21:00:00+00:00"}, {"at": "2027-01-13T09:30:00-05:00", "mode": "next_open", "uk": "Wed 14:30 UK", "until": "2027-01-13T05:00:00+00:00"}, {"at": "2027-01-13T09:30:00-05:00", "mode": "until_open", "uk": "Wed 14:30 UK", "until": "2027-01-13T14:30:00+00:00"}, {"at": "2027-01-13T16:00:00-05:00", "mode": "until_close", "uk": "Wed 21:00 UK", "until": "2027-01-13T21:00:00+00:00"}, {"at": "2027-01-14T09:30:00-05:00", "mode": "next_open", "uk": "Thu 14:30 UK", "until": "2027-01-14T05:00:00+00:00"}, {"at": "2027-01-14T09:30:00-05:00", "mode": "until_open", "uk": "Thu 14:30 UK", "until": "2027-01-14T14:30:00+00:00"}, {"at": "2027-01-14T16:00:00-05:00", "mode": "until_close", "uk": "Thu 21:00 UK", "until": "2027-01-14T21:00:00+00:00"}, {"at": "2027-01-15T09:30:00-05:00", "mode": "next_open", "uk": "Fri 14:30 UK", "until": "2027-01-15T05:00:00+00:00"}, {"at": "2027-01-15T09:30:00-05:00", "mode": "until_open", "uk": "Fri 14:30 UK", "until": "2027-01-15T14:30:00+00:00"}, {"at": "2027-01-15T16:00:00-05:00", "mode": "until_close", "uk": "Fri 21:00 UK", "until": "2027-01-15T20:14:00+00:00"}]</script>
   
-  <script type="application/json" id="pill-data">[{"detail": "US holiday \u2014 New Year\u0027s Day", "tone": "red", "until": "2027-01-02T05:00:00+00:00", "word": "US market closed"}, {"detail": "Weekend", "tone": "red", "until": "2027-01-04T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-04T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-04T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-04T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-05T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-05T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-05T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-05T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-05T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-06T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-06T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-06T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-06T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-06T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-07T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-07T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-07T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-07T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-07T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-08T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-08T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-08T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-08T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-08T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-09T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-09T05:00:00+00:00", "word": "US market closed"}, {"detail": "Weekend", "tone": "red", "until": "2027-01-11T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-11T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-11T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-11T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-12T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-12T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-12T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-12T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-12T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-13T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-13T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-13T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-13T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-13T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-14T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-14T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-14T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-14T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-14T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-15T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-15T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-15T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-15T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-15T18:10:00+00:00", "word": "US market open"}]</script>
+  <script type="application/json" id="pill-data">[{"detail": "US holiday \u2014 New Year\u0027s Day", "tone": "red", "until": "2027-01-02T05:00:00+00:00", "word": "US market closed"}, {"detail": "Weekend", "tone": "red", "until": "2027-01-04T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-04T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-04T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-04T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-05T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-05T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-05T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-05T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-05T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-06T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-06T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-06T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-06T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-06T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-07T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-07T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-07T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-07T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-07T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-08T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-08T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-08T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-08T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-08T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-09T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-09T05:00:00+00:00", "word": "US market closed"}, {"detail": "Weekend", "tone": "red", "until": "2027-01-11T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-11T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-11T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-11T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-12T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-12T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-12T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-12T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-12T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-13T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-13T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-13T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-13T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-13T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-14T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-14T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-14T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-14T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-14T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-15T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-15T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-15T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-15T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-15T20:14:00+00:00", "word": "US market open"}]</script>
   
   
-  <script type="application/json" id="release-count-data">{"at": "2027-01-05T15:00:00+00:00", "name": "JOLTS", "phrase": "Next release: JOLTS \u00b7 Tue 15:00 UK \u00b7 in\u00a03d\u00a020h", "remain": "3d 20h", "uk": "Tue 15:00 UK"}</script>
+  <script type="application/json" id="release-count-data">{"at": "2027-01-05T15:00:00+00:00", "name": "JOLTS", "phrase": "Next release: JOLTS \u00b7 Tue 15:00 UK \u00b7 in\u00a03d\u00a018h", "remain": "3d 18h", "uk": "Tue 15:00 UK"}</script>
   
 </header>
 
@@ -144,8 +149,8 @@
       
       <span class="tick"><span class="tick-k">UK CPI 12-month rate</span><span class="tick-v">3.5%</span></span>
       
-      <span class="tick"><span class="tick-k">London</span><span class="tick-v" id="uk-clock">18:10 UK</span></span>
-      <span class="tick"><span class="tick-k">New York</span><span class="tick-v" id="ny-clock">13:10 ET</span></span>
+      <span class="tick"><span class="tick-k">London</span><span class="tick-v" id="uk-clock">20:14 UK</span></span>
+      <span class="tick"><span class="tick-k">New York</span><span class="tick-v" id="ny-clock">15:14 ET</span></span>
     </div>
   </div>
 </div>
@@ -178,6 +183,18 @@
   <strong>Archived edition, Tue 3 Nov.</strong>
   Saved 14:32 UK, Tue 3 Nov. These figures are from that reading.
 </div>
+
+
+
+<section class="since-last" id="since-last" aria-labelledby="since-last-title">
+  <h2 id="since-last-title">What's changed since yesterday</h2>
+  <p class="meta">This edition compared with the saved edition of Mon 2 Nov. Saved editions only.</p>
+  
+  <ul>
+    <li>2-year Treasury yield: 4.59%, 0.03 points higher than the last edition (Mon 2 Nov figure, compared with Fri 30 Oct).</li><li>10-year Treasury yield: 4.91%, 0.03 points lower than the last edition (Mon 2 Nov figure, compared with Fri 30 Oct).</li><li>30-year Treasury yield: 5.28%, 0.03 points lower than the last edition (Mon 2 Nov figure, compared with Fri 30 Oct).</li><li>SEC filings: 24 of the 24 filings listed in this edition were not listed in the last edition.</li>
+  </ul>
+  
+</section>
 
 
 
@@ -960,6 +977,8 @@
 </div>
 
 
+
+
 <h2 data-region="us">Next official US releases</h2>
 
 <p class="event-line" data-region="us">Tuesday 10 November 2026, 13:30 UK · <a href="https://www.bls.gov/schedule/news_release/current_year.asp">Consumer Price Index</a> · <span class="tone-word">Big</span> · US consumer prices · <a href="/Scouteye/explain/#cpi">What is this?</a></p>
@@ -1660,349 +1679,349 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2026/11_sched.
   
   
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Syra Health Corp">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1922335/000149315226049729/0001493152-26-049729-index.htm">Syra Health Corp</a>
       <div class="meta">Accepted 14:29 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="ZEBRA TECHNOLOGIES CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/877212/000162828026069148/0001628280-26-069148-index.htm">ZEBRA TECHNOLOGIES CORP</a>
       <div class="meta">Accepted 14:24 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Otter Tail Corp">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1466593/000146659326000078/0001466593-26-000078-index.htm">Otter Tail Corp</a>
       <div class="meta">Accepted 14:17 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Fusemachines Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/2033383/000149315226049725/0001493152-26-049725-index.htm">Fusemachines Inc.</a>
       <div class="meta">Accepted 14:15 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Aptiv PLC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1521332/000152133226000071/0001521332-26-000071-index.htm">Aptiv PLC</a>
       <div class="meta">Accepted 13:42 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Liberty Global Ltd.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1570585/000157058526000154/0001570585-26-000154-index.htm">Liberty Global Ltd.</a>
       <div class="meta">Accepted 13:36 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Beam Therapeutics Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1745999/000119312526444454/0001193125-26-444454-index.htm">Beam Therapeutics Inc.</a>
       <div class="meta">Accepted 13:34 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="LGI Homes, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1580670/000158067026000085/0001580670-26-000085-index.htm">LGI Homes, Inc.</a>
       <div class="meta">Accepted 13:34 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="NexPoint Residential Trust, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1620393/000119312526444451/0001193125-26-444451-index.htm">NexPoint Residential Trust, Inc.</a>
       <div class="meta">Accepted 13:32 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Knife River Corp">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1955520/000162828026069132/0001628280-26-069132-index.htm">Knife River Corp</a>
       <div class="meta">Accepted 13:32 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="CVR PARTNERS, LP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1425292/000119312526444439/0001193125-26-444439-index.htm">CVR PARTNERS, LP</a>
       <div class="meta">Accepted 13:28 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="CVR ENERGY INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1376139/000119312526444434/0001193125-26-444434-index.htm">CVR ENERGY INC</a>
       <div class="meta">Accepted 13:25 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="WILLIS LEASE FINANCE CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1018164/000101816426000092/0001018164-26-000092-index.htm">WILLIS LEASE FINANCE CORP</a>
       <div class="meta">Accepted 13:25 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Yum China Holdings, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1673358/000119312526444429/0001193125-26-444429-index.htm">Yum China Holdings, Inc.</a>
       <div class="meta">Accepted 13:24 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="SunocoCorp LLC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/2089661/000208966126000075/0002089661-26-000075-index.htm">SunocoCorp LLC</a>
       <div class="meta">Accepted 13:24 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Sunoco LP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1552275/000155227526000090/0001552275-26-000090-index.htm">Sunoco LP</a>
       <div class="meta">Accepted 13:22 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="COMPASS Pathways plc">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1816590/000181659026000078/0001816590-26-000078-index.htm">COMPASS Pathways plc</a>
       <div class="meta">Accepted 13:22 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="JBT MAREL Corp">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1433660/000162828026069128/0001628280-26-069128-index.htm">JBT MAREL Corp</a>
       <div class="meta">Accepted 13:20 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="ADT Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1703056/000170305626000113/0001703056-26-000113-index.htm">ADT Inc.</a>
       <div class="meta">Accepted 13:18 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="DigitalOcean Holdings, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1582961/000162828026069125/0001628280-26-069125-index.htm">DigitalOcean Holdings, Inc.</a>
       <div class="meta">Accepted 13:18 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="PINNACLE WEST CAPITAL CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/764622/000076462226000051/0000764622-26-000051-index.htm">PINNACLE WEST CAPITAL CORP</a>
       <div class="meta">Accepted 13:16 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="REVVITY, INC.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/31791/000003179126000031/0000031791-26-000031-index.htm">REVVITY, INC.</a>
       <div class="meta">Accepted 13:16 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Ryman Hospitality Properties, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1040829/000110465926121676/0001104659-26-121676-index.htm">Ryman Hospitality Properties, Inc.</a>
       <div class="meta">Accepted 13:15 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="REGAL REXNORD CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/82811/000008281126000236/0000082811-26-000236-index.htm">REGAL REXNORD CORP</a>
       <div class="meta">Accepted 13:14 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Enpro Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1164863/000162828026069122/0001628280-26-069122-index.htm">Enpro Inc.</a>
       <div class="meta">Accepted 13:14 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Faeth Therapeutics, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1829802/000119312526444410/0001193125-26-444410-index.htm">Faeth Therapeutics, Inc.</a>
       <div class="meta">Accepted 13:14 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Energy Transfer LP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1276187/000127618726000066/0001276187-26-000066-index.htm">Energy Transfer LP</a>
       <div class="meta">Accepted 13:13 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="BETA Technologies, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1784570/000162828026069120/0001628280-26-069120-index.htm">BETA Technologies, Inc.</a>
       <div class="meta">Accepted 13:13 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Angel Oak Mortgage REIT, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1766478/000176647826000066/0001766478-26-000066-index.htm">Angel Oak Mortgage REIT, Inc.</a>
       <div class="meta">Accepted 13:13 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="IPG PHOTONICS CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1111928/000111192826000178/0001111928-26-000178-index.htm">IPG PHOTONICS CORP</a>
       <div class="meta">Accepted 13:12 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="LINDBLAD EXPEDITIONS HOLDINGS, INC.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1512499/000143774926034519/0001437749-26-034519-index.htm">LINDBLAD EXPEDITIONS HOLDINGS, INC.</a>
       <div class="meta">Accepted 13:12 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="FISERV INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/798354/000079835426000039/0000798354-26-000039-index.htm">FISERV INC</a>
       <div class="meta">Accepted 13:11 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Sotera Health Co">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1822479/000182247926000055/0001822479-26-000055-index.htm">Sotera Health Co</a>
       <div class="meta">Accepted 13:11 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="BALL Corp">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/9389/000110465926121661/0001104659-26-121661-index.htm">BALL Corp</a>
       <div class="meta">Accepted 13:11 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Hagerty, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1840776/000184077626000043/0001840776-26-000043-index.htm">Hagerty, Inc.</a>
       <div class="meta">Accepted 13:11 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Strata Critical Medical, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1779128/000162828026069117/0001628280-26-069117-index.htm">Strata Critical Medical, Inc.</a>
       <div class="meta">Accepted 13:11 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="ICAHN ENTERPRISES L.P.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/813762/000110465926121660/0001104659-26-121660-index.htm">ICAHN ENTERPRISES L.P.</a>
       <div class="meta">Accepted 13:11 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="WATERS CORP /DE/">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1000697/000119312526444400/0001193125-26-444400-index.htm">WATERS CORP /DE/</a>
       <div class="meta">Accepted 13:11 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="ADTRAN Holdings, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/926282/000119312526444397/0001193125-26-444397-index.htm">ADTRAN Holdings, Inc.</a>
       <div class="meta">Accepted 13:11 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="HNI CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/48287/000004828726000145/0000048287-26-000145-index.htm">HNI CORP</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="AdaptHealth Corp.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1725255/000162828026069116/0001628280-26-069116-index.htm">AdaptHealth Corp.</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="CHEGG, INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1364954/000143774926034518/0001437749-26-034518-index.htm">CHEGG, INC</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="USA Compression Partners, LP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1522727/000152272726000106/0001522727-26-000106-index.htm">USA Compression Partners, LP</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="PRECISION BIOSCIENCES INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1357874/000162828026069115/0001628280-26-069115-index.htm">PRECISION BIOSCIENCES INC</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="GRAPHIC PACKAGING HOLDING CO">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1408075/000140807526000047/0001408075-26-000047-index.htm">GRAPHIC PACKAGING HOLDING CO</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Upstart Holdings, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1647639/000164763926000083/0001647639-26-000083-index.htm">Upstart Holdings, Inc.</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Keurig Dr Pepper Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1418135/000141813526000064/0001418135-26-000064-index.htm">Keurig Dr Pepper Inc.</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Expro Ltd">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/2126198/000143774926034515/0001437749-26-034515-index.htm">Expro Ltd</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Archer-Daniels-Midland Co">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/7084/000000708426000054/0000007084-26-000054-index.htm">Archer-Daniels-Midland Co</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="SYSCO CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/96021/000009602126000046/0000096021-26-000046-index.htm">SYSCO CORP</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="BROADRIDGE FINANCIAL SOLUTIONS, INC.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1383312/000138331226000030/0001383312-26-000030-index.htm">BROADRIDGE FINANCIAL SOLUTIONS, INC.</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Nuveen Churchill Direct Lending Corp.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1737924/000173792426000092/0001737924-26-000092-index.htm">Nuveen Churchill Direct Lending Corp.</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="RHYTHM PHARMACEUTICALS, INC.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1649904/000162828026069106/0001628280-26-069106-index.htm">RHYTHM PHARMACEUTICALS, INC.</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="MARZETTI CO">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/57515/000005751526000029/0000057515-26-000029-index.htm">MARZETTI CO</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Alkermes plc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1520262/000119312526444381/0001193125-26-444381-index.htm">Alkermes plc.</a>
       <div class="meta">Accepted 13:09 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="XPLR Infrastructure, LP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1603145/000160314526000037/0001603145-26-000037-index.htm">XPLR Infrastructure, LP</a>
       <div class="meta">Accepted 13:09 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="ARVINAS, INC.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1655759/000162828026069101/0001628280-26-069101-index.htm">ARVINAS, INC.</a>
       <div class="meta">Accepted 13:09 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="COLUMBUS MCKINNON CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1005229/000100522926000065/0001005229-26-000065-index.htm">COLUMBUS MCKINNON CORP</a>
       <div class="meta">Accepted 13:09 UK, Tue 3 Nov</div>
@@ -2021,1333 +2040,1333 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2026/11_sched.
   <p class="note">The current-filings pages did not reach back to Monday. An older filing in that span may be missing.</p>
   
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Syra Health Corp">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1922335/000149315226049729/0001493152-26-049729-index.htm">Syra Health Corp</a>
       <div class="meta">Accepted 14:29 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="ZEBRA TECHNOLOGIES CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/877212/000162828026069148/0001628280-26-069148-index.htm">ZEBRA TECHNOLOGIES CORP</a>
       <div class="meta">Accepted 14:24 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Otter Tail Corp">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1466593/000146659326000078/0001466593-26-000078-index.htm">Otter Tail Corp</a>
       <div class="meta">Accepted 14:17 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Fusemachines Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/2033383/000149315226049725/0001493152-26-049725-index.htm">Fusemachines Inc.</a>
       <div class="meta">Accepted 14:15 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Aptiv PLC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1521332/000152133226000071/0001521332-26-000071-index.htm">Aptiv PLC</a>
       <div class="meta">Accepted 13:42 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Liberty Global Ltd.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1570585/000157058526000154/0001570585-26-000154-index.htm">Liberty Global Ltd.</a>
       <div class="meta">Accepted 13:36 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Beam Therapeutics Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1745999/000119312526444454/0001193125-26-444454-index.htm">Beam Therapeutics Inc.</a>
       <div class="meta">Accepted 13:34 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="LGI Homes, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1580670/000158067026000085/0001580670-26-000085-index.htm">LGI Homes, Inc.</a>
       <div class="meta">Accepted 13:34 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="NexPoint Residential Trust, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1620393/000119312526444451/0001193125-26-444451-index.htm">NexPoint Residential Trust, Inc.</a>
       <div class="meta">Accepted 13:32 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Knife River Corp">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1955520/000162828026069132/0001628280-26-069132-index.htm">Knife River Corp</a>
       <div class="meta">Accepted 13:32 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="CVR PARTNERS, LP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1425292/000119312526444439/0001193125-26-444439-index.htm">CVR PARTNERS, LP</a>
       <div class="meta">Accepted 13:28 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="CVR ENERGY INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1376139/000119312526444434/0001193125-26-444434-index.htm">CVR ENERGY INC</a>
       <div class="meta">Accepted 13:25 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="WILLIS LEASE FINANCE CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1018164/000101816426000092/0001018164-26-000092-index.htm">WILLIS LEASE FINANCE CORP</a>
       <div class="meta">Accepted 13:25 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Yum China Holdings, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1673358/000119312526444429/0001193125-26-444429-index.htm">Yum China Holdings, Inc.</a>
       <div class="meta">Accepted 13:24 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="SunocoCorp LLC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/2089661/000208966126000075/0002089661-26-000075-index.htm">SunocoCorp LLC</a>
       <div class="meta">Accepted 13:24 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Sunoco LP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1552275/000155227526000090/0001552275-26-000090-index.htm">Sunoco LP</a>
       <div class="meta">Accepted 13:22 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="COMPASS Pathways plc">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1816590/000181659026000078/0001816590-26-000078-index.htm">COMPASS Pathways plc</a>
       <div class="meta">Accepted 13:22 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="JBT MAREL Corp">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1433660/000162828026069128/0001628280-26-069128-index.htm">JBT MAREL Corp</a>
       <div class="meta">Accepted 13:20 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="ADT Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1703056/000170305626000113/0001703056-26-000113-index.htm">ADT Inc.</a>
       <div class="meta">Accepted 13:18 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="DigitalOcean Holdings, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1582961/000162828026069125/0001628280-26-069125-index.htm">DigitalOcean Holdings, Inc.</a>
       <div class="meta">Accepted 13:18 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="PINNACLE WEST CAPITAL CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/764622/000076462226000051/0000764622-26-000051-index.htm">PINNACLE WEST CAPITAL CORP</a>
       <div class="meta">Accepted 13:16 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="REVVITY, INC.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/31791/000003179126000031/0000031791-26-000031-index.htm">REVVITY, INC.</a>
       <div class="meta">Accepted 13:16 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Ryman Hospitality Properties, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1040829/000110465926121676/0001104659-26-121676-index.htm">Ryman Hospitality Properties, Inc.</a>
       <div class="meta">Accepted 13:15 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="REGAL REXNORD CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/82811/000008281126000236/0000082811-26-000236-index.htm">REGAL REXNORD CORP</a>
       <div class="meta">Accepted 13:14 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Enpro Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1164863/000162828026069122/0001628280-26-069122-index.htm">Enpro Inc.</a>
       <div class="meta">Accepted 13:14 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Faeth Therapeutics, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1829802/000119312526444410/0001193125-26-444410-index.htm">Faeth Therapeutics, Inc.</a>
       <div class="meta">Accepted 13:14 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Energy Transfer LP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1276187/000127618726000066/0001276187-26-000066-index.htm">Energy Transfer LP</a>
       <div class="meta">Accepted 13:13 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="BETA Technologies, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1784570/000162828026069120/0001628280-26-069120-index.htm">BETA Technologies, Inc.</a>
       <div class="meta">Accepted 13:13 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Angel Oak Mortgage REIT, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1766478/000176647826000066/0001766478-26-000066-index.htm">Angel Oak Mortgage REIT, Inc.</a>
       <div class="meta">Accepted 13:13 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="IPG PHOTONICS CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1111928/000111192826000178/0001111928-26-000178-index.htm">IPG PHOTONICS CORP</a>
       <div class="meta">Accepted 13:12 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="LINDBLAD EXPEDITIONS HOLDINGS, INC.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1512499/000143774926034519/0001437749-26-034519-index.htm">LINDBLAD EXPEDITIONS HOLDINGS, INC.</a>
       <div class="meta">Accepted 13:12 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="FISERV INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/798354/000079835426000039/0000798354-26-000039-index.htm">FISERV INC</a>
       <div class="meta">Accepted 13:11 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Sotera Health Co">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1822479/000182247926000055/0001822479-26-000055-index.htm">Sotera Health Co</a>
       <div class="meta">Accepted 13:11 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="BALL Corp">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/9389/000110465926121661/0001104659-26-121661-index.htm">BALL Corp</a>
       <div class="meta">Accepted 13:11 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Hagerty, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1840776/000184077626000043/0001840776-26-000043-index.htm">Hagerty, Inc.</a>
       <div class="meta">Accepted 13:11 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Strata Critical Medical, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1779128/000162828026069117/0001628280-26-069117-index.htm">Strata Critical Medical, Inc.</a>
       <div class="meta">Accepted 13:11 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="ICAHN ENTERPRISES L.P.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/813762/000110465926121660/0001104659-26-121660-index.htm">ICAHN ENTERPRISES L.P.</a>
       <div class="meta">Accepted 13:11 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="WATERS CORP /DE/">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1000697/000119312526444400/0001193125-26-444400-index.htm">WATERS CORP /DE/</a>
       <div class="meta">Accepted 13:11 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="ADTRAN Holdings, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/926282/000119312526444397/0001193125-26-444397-index.htm">ADTRAN Holdings, Inc.</a>
       <div class="meta">Accepted 13:11 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="HNI CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/48287/000004828726000145/0000048287-26-000145-index.htm">HNI CORP</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="AdaptHealth Corp.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1725255/000162828026069116/0001628280-26-069116-index.htm">AdaptHealth Corp.</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="CHEGG, INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1364954/000143774926034518/0001437749-26-034518-index.htm">CHEGG, INC</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="USA Compression Partners, LP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1522727/000152272726000106/0001522727-26-000106-index.htm">USA Compression Partners, LP</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="PRECISION BIOSCIENCES INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1357874/000162828026069115/0001628280-26-069115-index.htm">PRECISION BIOSCIENCES INC</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="GRAPHIC PACKAGING HOLDING CO">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1408075/000140807526000047/0001408075-26-000047-index.htm">GRAPHIC PACKAGING HOLDING CO</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Upstart Holdings, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1647639/000164763926000083/0001647639-26-000083-index.htm">Upstart Holdings, Inc.</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Keurig Dr Pepper Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1418135/000141813526000064/0001418135-26-000064-index.htm">Keurig Dr Pepper Inc.</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Expro Ltd">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/2126198/000143774926034515/0001437749-26-034515-index.htm">Expro Ltd</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Archer-Daniels-Midland Co">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/7084/000000708426000054/0000007084-26-000054-index.htm">Archer-Daniels-Midland Co</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="SYSCO CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/96021/000009602126000046/0000096021-26-000046-index.htm">SYSCO CORP</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="BROADRIDGE FINANCIAL SOLUTIONS, INC.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1383312/000138331226000030/0001383312-26-000030-index.htm">BROADRIDGE FINANCIAL SOLUTIONS, INC.</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Nuveen Churchill Direct Lending Corp.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1737924/000173792426000092/0001737924-26-000092-index.htm">Nuveen Churchill Direct Lending Corp.</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="RHYTHM PHARMACEUTICALS, INC.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1649904/000162828026069106/0001628280-26-069106-index.htm">RHYTHM PHARMACEUTICALS, INC.</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="MARZETTI CO">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/57515/000005751526000029/0000057515-26-000029-index.htm">MARZETTI CO</a>
       <div class="meta">Accepted 13:10 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Alkermes plc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1520262/000119312526444381/0001193125-26-444381-index.htm">Alkermes plc.</a>
       <div class="meta">Accepted 13:09 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="XPLR Infrastructure, LP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1603145/000160314526000037/0001603145-26-000037-index.htm">XPLR Infrastructure, LP</a>
       <div class="meta">Accepted 13:09 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="ARVINAS, INC.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1655759/000162828026069101/0001628280-26-069101-index.htm">ARVINAS, INC.</a>
       <div class="meta">Accepted 13:09 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="COLUMBUS MCKINNON CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1005229/000100522926000065/0001005229-26-000065-index.htm">COLUMBUS MCKINNON CORP</a>
       <div class="meta">Accepted 13:09 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="UL Solutions Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1901440/000190144026000029/0001901440-26-000029-index.htm">UL Solutions Inc.</a>
       <div class="meta">Accepted 13:09 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="MADRIGAL PHARMACEUTICALS, INC.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1157601/000162828026069093/0001628280-26-069093-index.htm">MADRIGAL PHARMACEUTICALS, INC.</a>
       <div class="meta">Accepted 13:08 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Dynatrace, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1773383/000177338326000069/0001773383-26-000069-index.htm">Dynatrace, Inc.</a>
       <div class="meta">Accepted 13:08 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Xometry, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1657573/000119312526444354/0001193125-26-444354-index.htm">Xometry, Inc.</a>
       <div class="meta">Accepted 13:08 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Driven Brands Holdings Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1804745/000162828026069090/0001628280-26-069090-index.htm">Driven Brands Holdings Inc.</a>
       <div class="meta">Accepted 13:08 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Versant Media Group, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/2067876/000206787626000050/0002067876-26-000050-index.htm">Versant Media Group, Inc.</a>
       <div class="meta">Accepted 13:08 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Vital Farms, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1579733/000119312526444348/0001193125-26-444348-index.htm">Vital Farms, Inc.</a>
       <div class="meta">Accepted 13:08 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="First Watch Restaurant Group, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1789940/000178994026000098/0001789940-26-000098-index.htm">First Watch Restaurant Group, Inc.</a>
       <div class="meta">Accepted 13:08 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="SHOPIFY INC.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1594805/000159480526000067/0001594805-26-000067-index.htm">SHOPIFY INC.</a>
       <div class="meta">Accepted 13:08 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Talen Energy Corp">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1622536/000162253626000084/0001622536-26-000084-index.htm">Talen Energy Corp</a>
       <div class="meta">Accepted 13:08 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="TEVA PHARMACEUTICAL INDUSTRIES LTD">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/818686/000117184326007054/0001171843-26-007054-index.htm">TEVA PHARMACEUTICAL INDUSTRIES LTD</a>
       <div class="meta">Accepted 13:08 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Eaton Corp plc">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1551182/000155118226000037/0001551182-26-000037-index.htm">Eaton Corp plc</a>
       <div class="meta">Accepted 13:08 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Bowhead Specialty Holdings Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/2002473/000162828026069082/0001628280-26-069082-index.htm">Bowhead Specialty Holdings Inc.</a>
       <div class="meta">Accepted 13:08 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="YUM BRANDS INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1041061/000104106126000195/0001041061-26-000195-index.htm">YUM BRANDS INC</a>
       <div class="meta">Accepted 13:07 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Hamilton Lane INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1433642/000143364226000053/0001433642-26-000053-index.htm">Hamilton Lane INC</a>
       <div class="meta">Accepted 13:07 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="HENRY SCHEIN INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1000228/000100022826000059/0001000228-26-000059-index.htm">HENRY SCHEIN INC</a>
       <div class="meta">Accepted 13:07 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="PJT Partners Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1626115/000119312526444344/0001193125-26-444344-index.htm">PJT Partners Inc.</a>
       <div class="meta">Accepted 13:07 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="PFIZER INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/78003/000007800326000125/0000078003-26-000125-index.htm">PFIZER INC</a>
       <div class="meta">Accepted 13:07 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="MPLX LP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1552000/000155200026000045/0001552000-26-000045-index.htm">MPLX LP</a>
       <div class="meta">Accepted 13:07 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Marathon Petroleum Corp">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1510295/000151029526000069/0001510295-26-000069-index.htm">Marathon Petroleum Corp</a>
       <div class="meta">Accepted 13:07 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Amneal Pharmaceuticals, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1723128/000172312826000035/0001723128-26-000035-index.htm">Amneal Pharmaceuticals, Inc.</a>
       <div class="meta">Accepted 13:07 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Cinemark Holdings, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1385280/000119312526444332/0001193125-26-444332-index.htm">Cinemark Holdings, Inc.</a>
       <div class="meta">Accepted 13:07 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Athene Holding Ltd.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1527469/000152746926000081/0001527469-26-000081-index.htm">Athene Holding Ltd.</a>
       <div class="meta">Accepted 13:06 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Apollo Global Management, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1858681/000185868126000063/0001858681-26-000063-index.htm">Apollo Global Management, Inc.</a>
       <div class="meta">Accepted 13:06 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Xenia Hotels &amp; Resorts, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1616000/000162828026069069/0001628280-26-069069-index.htm">Xenia Hotels &amp; Resorts, Inc.</a>
       <div class="meta">Accepted 13:06 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="DuPont de Nemours, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1666700/000166670026000058/0001666700-26-000058-index.htm">DuPont de Nemours, Inc.</a>
       <div class="meta">Accepted 13:05 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="GARTNER INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/749251/000074925126000305/0000749251-26-000305-index.htm">GARTNER INC</a>
       <div class="meta">Accepted 13:05 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="CLARIVATE PLC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1764046/000176404626000125/0001764046-26-000125-index.htm">CLARIVATE PLC</a>
       <div class="meta">Accepted 13:04 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="IDEAYA Biosciences, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1676725/000119312526444225/0001193125-26-444225-index.htm">IDEAYA Biosciences, Inc.</a>
       <div class="meta">Accepted 13:04 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Archrock, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1389050/000138905026000036/0001389050-26-000036-index.htm">Archrock, Inc.</a>
       <div class="meta">Accepted 00:41 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="CORVEL CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/874866/000119312526444065/0001193125-26-444065-index.htm">CORVEL CORP</a>
       <div class="meta">Accepted 00:30 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="LOUISIANA-PACIFIC CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/60519/000006051926000040/0000060519-26-000040-index.htm">LOUISIANA-PACIFIC CORP</a>
       <div class="meta">Accepted 00:22 UK, Tue 3 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="DOUGLAS DYNAMICS, INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1287213/000143774926034484/0001437749-26-034484-index.htm">DOUGLAS DYNAMICS, INC</a>
       <div class="meta">Accepted 23:11 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Black Stone Minerals, L.P.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1621434/000162828026069018/0001628280-26-069018-index.htm">Black Stone Minerals, L.P.</a>
       <div class="meta">Accepted 22:54 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Leidos Holdings, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1336920/000133692026000290/0001336920-26-000290-index.htm">Leidos Holdings, Inc.</a>
       <div class="meta">Accepted 22:38 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Empire State Realty OP, L.P.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1553079/000154140126000035/0001541401-26-000035-index.htm">Empire State Realty OP, L.P.</a>
       <div class="meta">Accepted 22:27 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Sinda Ltd.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/2096861/000114036126041615/0001140361-26-041615-index.htm">Sinda Ltd.</a>
       <div class="meta">Accepted 22:22 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="TETRA TECHNOLOGIES INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/844965/000084496526000068/0000844965-26-000068-index.htm">TETRA TECHNOLOGIES INC</a>
       <div class="meta">Accepted 22:09 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="CALIX, INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1406666/000140666626000040/0001406666-26-000040-index.htm">CALIX, INC</a>
       <div class="meta">Accepted 22:07 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="CABOT CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/16040/000119312526443873/0001193125-26-443873-index.htm">CABOT CORP</a>
       <div class="meta">Accepted 22:07 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="EACO CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/784539/000110465926121453/0001104659-26-121453-index.htm">EACO CORP</a>
       <div class="meta">Accepted 21:59 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Atlas Energy Solutions Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1984060/000119312526443818/0001193125-26-443818-index.htm">Atlas Energy Solutions Inc.</a>
       <div class="meta">Accepted 21:52 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="INNOVATIVE INDUSTRIAL PROPERTIES INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1677576/000167757626000005/0001677576-26-000005-index.htm">INNOVATIVE INDUSTRIAL PROPERTIES INC</a>
       <div class="meta">Accepted 21:50 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="UMH PROPERTIES, INC.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/752642/000149315226049634/0001493152-26-049634-index.htm">UMH PROPERTIES, INC.</a>
       <div class="meta">Accepted 21:45 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="California Resources Corp">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1609253/000160925326000143/0001609253-26-000143-index.htm">California Resources Corp</a>
       <div class="meta">Accepted 21:45 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="ALAMO GROUP INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/897077/000089707726000108/0000897077-26-000108-index.htm">ALAMO GROUP INC</a>
       <div class="meta">Accepted 21:44 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="MSA Safety Inc">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/66570/000006657026000031/0000066570-26-000031-index.htm">MSA Safety Inc</a>
       <div class="meta">Accepted 21:41 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Commercial Vehicle Group, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1290900/000162828026068918/0001628280-26-068918-index.htm">Commercial Vehicle Group, Inc.</a>
       <div class="meta">Accepted 21:41 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="New Mountain Finance Corp">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1496099/000162828026068916/0001628280-26-068916-index.htm">New Mountain Finance Corp</a>
       <div class="meta">Accepted 21:40 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="VORNADO REALTY LP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1040765/000089968926000055/0000899689-26-000055-index.htm">VORNADO REALTY LP</a>
       <div class="meta">Accepted 21:40 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Transocean Ltd.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1451505/000145150526000083/0001451505-26-000083-index.htm">Transocean Ltd.</a>
       <div class="meta">Accepted 21:39 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Hillman Solutions Corp.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1822492/000182249226000157/0001822492-26-000157-index.htm">Hillman Solutions Corp.</a>
       <div class="meta">Accepted 21:39 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Crescent Energy Co">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1866175/000186617526000148/0001866175-26-000148-index.htm">Crescent Energy Co</a>
       <div class="meta">Accepted 21:37 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="DIVERSIFIED HEALTHCARE TRUST">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1075415/000107541526000037/0001075415-26-000037-index.htm">DIVERSIFIED HEALTHCARE TRUST</a>
       <div class="meta">Accepted 21:36 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="HEALTHSTREAM INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1095565/000143774926034455/0001437749-26-034455-index.htm">HEALTHSTREAM INC</a>
       <div class="meta">Accepted 21:35 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="TENNANT CO">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/97134/000009713426000027/0000097134-26-000027-index.htm">TENNANT CO</a>
       <div class="meta">Accepted 21:34 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Chemours Co">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1627223/000162722326000032/0001627223-26-000032-index.htm">Chemours Co</a>
       <div class="meta">Accepted 21:33 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="RECURSION PHARMACEUTICALS, INC.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1601830/000160183026000144/0001601830-26-000144-index.htm">RECURSION PHARMACEUTICALS, INC.</a>
       <div class="meta">Accepted 21:32 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="PERSHING SQUARE INC.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/2026053/000119312526443749/0001193125-26-443749-index.htm">PERSHING SQUARE INC.</a>
       <div class="meta">Accepted 21:30 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Fabrinet">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1408710/000140871026000034/0001408710-26-000034-index.htm">Fabrinet</a>
       <div class="meta">Accepted 21:30 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Huntsman CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1307954/000110465926121352/0001104659-26-121352-index.htm">Huntsman CORP</a>
       <div class="meta">Accepted 21:30 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Apple Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/0000320193-26-000024-index.htm">Apple Inc.</a>
       <div class="meta">Accepted 21:30 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="MESABI TRUST">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/65172/000110465926121350/0001104659-26-121350-index.htm">MESABI TRUST</a>
       <div class="meta">Accepted 21:30 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="ONE Gas, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1587732/000158773226000050/0001587732-26-000050-index.htm">ONE Gas, Inc.</a>
       <div class="meta">Accepted 21:29 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Inspire Medical Systems, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1609550/000160955026000051/0001609550-26-000051-index.htm">Inspire Medical Systems, Inc.</a>
       <div class="meta">Accepted 21:29 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Metallus Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1598428/000119312526443736/0001193125-26-443736-index.htm">Metallus Inc.</a>
       <div class="meta">Accepted 21:28 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="LATTICE SEMICONDUCTOR CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/855658/000143774926034452/0001437749-26-034452-index.htm">LATTICE SEMICONDUCTOR CORP</a>
       <div class="meta">Accepted 21:27 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="HERBALIFE LTD.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1180262/000121390026114951/0001213900-26-114951-index.htm">HERBALIFE LTD.</a>
       <div class="meta">Accepted 21:22 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Great Elm Capital Corp.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1675033/000119312526443709/0001193125-26-443709-index.htm">Great Elm Capital Corp.</a>
       <div class="meta">Accepted 21:22 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="AEHR TEST SYSTEMS">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1040470/000165495426009385/0001654954-26-009385-index.htm">AEHR TEST SYSTEMS</a>
       <div class="meta">Accepted 21:21 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="RED ROBIN GOURMET BURGERS INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1171759/000162828026068893/0001628280-26-068893-index.htm">RED ROBIN GOURMET BURGERS INC</a>
       <div class="meta">Accepted 21:20 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="BOISE CASCADE Co">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1328581/000132858126000033/0001328581-26-000033-index.htm">BOISE CASCADE Co</a>
       <div class="meta">Accepted 21:20 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="UDR, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/74208/000007420826000084/0000074208-26-000084-index.htm">UDR, Inc.</a>
       <div class="meta">Accepted 21:19 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="CRAWFORD &amp; CO">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/25475/000119312526443691/0001193125-26-443691-index.htm">CRAWFORD &amp; CO</a>
       <div class="meta">Accepted 21:18 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Offerpad Solutions Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1825024/000119312526443684/0001193125-26-443684-index.htm">Offerpad Solutions Inc.</a>
       <div class="meta">Accepted 21:17 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Celanese Corp">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1306830/000130683026000129/0001306830-26-000129-index.htm">Celanese Corp</a>
       <div class="meta">Accepted 21:17 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Corebridge Financial, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1889539/000188953926000156/0001889539-26-000156-index.htm">Corebridge Financial, Inc.</a>
       <div class="meta">Accepted 21:16 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="CENTERSPACE">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/798359/000079835926000095/0000798359-26-000095-index.htm">CENTERSPACE</a>
       <div class="meta">Accepted 21:16 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="BRC Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1891101/000189110126000048/0001891101-26-000048-index.htm">BRC Inc.</a>
       <div class="meta">Accepted 21:16 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Voya Financial, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1535929/000153592926000185/0001535929-26-000185-index.htm">Voya Financial, Inc.</a>
       <div class="meta">Accepted 21:16 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Voyager Technologies, Inc./TX">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1788060/000162828026068886/0001628280-26-068886-index.htm">Voyager Technologies, Inc./TX</a>
       <div class="meta">Accepted 21:15 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="ON SEMICONDUCTOR CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1097864/000114036126041580/0001140361-26-041580-index.htm">ON SEMICONDUCTOR CORP</a>
       <div class="meta">Accepted 21:15 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="BWX Technologies, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1486957/000148695726000053/0001486957-26-000053-index.htm">BWX Technologies, Inc.</a>
       <div class="meta">Accepted 21:15 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="GREENLIGHT CAPITAL RE, LTD.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1385613/000138561326000138/0001385613-26-000138-index.htm">GREENLIGHT CAPITAL RE, LTD.</a>
       <div class="meta">Accepted 21:15 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Ibotta, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1538379/000162828026068884/0001628280-26-068884-index.htm">Ibotta, Inc.</a>
       <div class="meta">Accepted 21:15 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Valaris Ltd">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/314808/000031480826000152/0000314808-26-000152-index.htm">Valaris Ltd</a>
       <div class="meta">Accepted 21:15 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Equitable Holdings, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1333986/000133398626000054/0001333986-26-000054-index.htm">Equitable Holdings, Inc.</a>
       <div class="meta">Accepted 21:14 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Match Group, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/891103/000089110326000161/0000891103-26-000161-index.htm">Match Group, Inc.</a>
       <div class="meta">Accepted 21:13 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="ICHOR HOLDINGS, LTD.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1652535/000165253526000076/0001652535-26-000076-index.htm">ICHOR HOLDINGS, LTD.</a>
       <div class="meta">Accepted 21:12 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Bioventus Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1665988/000166598826000050/0001665988-26-000050-index.htm">Bioventus Inc.</a>
       <div class="meta">Accepted 21:12 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="CLOROX CO /DE/">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/21076/000002107626000044/0000021076-26-000044-index.htm">CLOROX CO /DE/</a>
       <div class="meta">Accepted 21:11 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="NEUROCRINE BIOSCIENCES INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/914475/000091447526000053/0000914475-26-000053-index.htm">NEUROCRINE BIOSCIENCES INC</a>
       <div class="meta">Accepted 21:11 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="UPWORK, INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1627475/000162747526000053/0001627475-26-000053-index.htm">UPWORK, INC</a>
       <div class="meta">Accepted 21:11 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="SBA COMMUNICATIONS CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1034054/000119312526443666/0001193125-26-443666-index.htm">SBA COMMUNICATIONS CORP</a>
       <div class="meta">Accepted 21:10 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Allison Transmission Holdings Inc">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1411207/000119312526443664/0001193125-26-443664-index.htm">Allison Transmission Holdings Inc</a>
       <div class="meta">Accepted 21:10 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Camping World Holdings, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1669779/000110465926121332/0001104659-26-121332-index.htm">Camping World Holdings, Inc.</a>
       <div class="meta">Accepted 21:10 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="SI-BONE, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1459839/000145983926000084/0001459839-26-000084-index.htm">SI-BONE, Inc.</a>
       <div class="meta">Accepted 21:10 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="SITE Centers Corp.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/894315/000119312526443658/0001193125-26-443658-index.htm">SITE Centers Corp.</a>
       <div class="meta">Accepted 21:10 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="HEALTHPEAK PROPERTIES, INC.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/765880/000162828026068878/0001628280-26-068878-index.htm">HEALTHPEAK PROPERTIES, INC.</a>
       <div class="meta">Accepted 21:10 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="ROKU, INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1428439/000162828026068877/0001628280-26-068877-index.htm">ROKU, INC</a>
       <div class="meta">Accepted 21:09 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Paymentus Holdings, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1841156/000119312526443656/0001193125-26-443656-index.htm">Paymentus Holdings, Inc.</a>
       <div class="meta">Accepted 21:09 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Ethos Technologies Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1788451/000119312526443655/0001193125-26-443655-index.htm">Ethos Technologies Inc.</a>
       <div class="meta">Accepted 21:09 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Janus Living, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/2100805/000162828026068876/0001628280-26-068876-index.htm">Janus Living, Inc.</a>
       <div class="meta">Accepted 21:08 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="AH Realty Trust, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1569187/000156918726000161/0001569187-26-000161-index.htm">AH Realty Trust, Inc.</a>
       <div class="meta">Accepted 21:07 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="HARMONIC INC.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/851310/000119312526443647/0001193125-26-443647-index.htm">HARMONIC INC.</a>
       <div class="meta">Accepted 21:07 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="CERUS CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1020214/000119312526443646/0001193125-26-443646-index.htm">CERUS CORP</a>
       <div class="meta">Accepted 21:07 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Jazz Pharmaceuticals plc">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1232524/000123252426000056/0001232524-26-000056-index.htm">Jazz Pharmaceuticals plc</a>
       <div class="meta">Accepted 21:07 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="CRISPR Therapeutics AG">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1674416/000119312526443644/0001193125-26-443644-index.htm">CRISPR Therapeutics AG</a>
       <div class="meta">Accepted 21:07 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="People Inc">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1800227/000162828026068875/0001628280-26-068875-index.htm">People Inc</a>
       <div class="meta">Accepted 21:07 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="BIOMARIN PHARMACEUTICAL INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1048477/000104847726000021/0001048477-26-000021-index.htm">BIOMARIN PHARMACEUTICAL INC</a>
       <div class="meta">Accepted 21:07 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="REALTY INCOME CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/0000726728-26-000056-index.htm">REALTY INCOME CORP</a>
       <div class="meta">Accepted 21:07 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Palantir Technologies Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/0001321655-26-000045-index.htm">Palantir Technologies Inc.</a>
       <div class="meta">Accepted 21:06 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="V2X, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1601548/000160154826000050/0001601548-26-000050-index.htm">V2X, Inc.</a>
       <div class="meta">Accepted 21:06 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Vitesse Energy, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1944558/000194455826000055/0001944558-26-000055-index.htm">Vitesse Energy, Inc.</a>
       <div class="meta">Accepted 21:06 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Diamondback Energy, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1539838/000153983826000180/0001539838-26-000180-index.htm">Diamondback Energy, Inc.</a>
       <div class="meta">Accepted 21:06 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Hinge Health, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1673743/000162828026068872/0001628280-26-068872-index.htm">Hinge Health, Inc.</a>
       <div class="meta">Accepted 21:06 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="WILLIAMS COMPANIES, INC.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/107263/000010726326000035/0000107263-26-000035-index.htm">WILLIAMS COMPANIES, INC.</a>
       <div class="meta">Accepted 21:06 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Emergent BioSolutions Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1367644/000136764426000110/0001367644-26-000110-index.htm">Emergent BioSolutions Inc.</a>
       <div class="meta">Accepted 21:06 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="VERTEX PHARMACEUTICALS INC / MA">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/0000875320-26-000287-index.htm">VERTEX PHARMACEUTICALS INC / MA</a>
       <div class="meta">Accepted 21:05 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Sabra Health Care REIT, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1492298/000149229826000032/0001492298-26-000032-index.htm">Sabra Health Care REIT, Inc.</a>
       <div class="meta">Accepted 21:05 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Travere Therapeutics, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1438533/000143853326000074/0001438533-26-000074-index.htm">Travere Therapeutics, Inc.</a>
       <div class="meta">Accepted 21:05 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Adeia Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1803696/000119312526443634/0001193125-26-443634-index.htm">Adeia Inc.</a>
       <div class="meta">Accepted 21:05 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="EverQuote, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1640428/000119312526443633/0001193125-26-443633-index.htm">EverQuote, Inc.</a>
       <div class="meta">Accepted 21:05 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="GAIA, INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1089872/000119312526443631/0001193125-26-443631-index.htm">GAIA, INC</a>
       <div class="meta">Accepted 21:05 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="INDEPENDENCE REALTY TRUST, INC.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1466085/000143774926034433/0001437749-26-034433-index.htm">INDEPENDENCE REALTY TRUST, INC.</a>
       <div class="meta">Accepted 21:05 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Viper Energy, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/2074176/000207417626000062/0002074176-26-000062-index.htm">Viper Energy, Inc.</a>
       <div class="meta">Accepted 21:05 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Backblaze, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1462056/000162828026068866/0001628280-26-068866-index.htm">Backblaze, Inc.</a>
       <div class="meta">Accepted 21:05 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="TACTILE SYSTEMS TECHNOLOGY INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1027838/000110465926121315/0001104659-26-121315-index.htm">TACTILE SYSTEMS TECHNOLOGY INC</a>
       <div class="meta">Accepted 21:04 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="CAPITAL SOUTHWEST CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/17313/000001731326000166/0000017313-26-000166-index.htm">CAPITAL SOUTHWEST CORP</a>
       <div class="meta">Accepted 21:03 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="NATIONAL PRESTO INDUSTRIES INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/80172/000143774926034432/0001437749-26-034432-index.htm">NATIONAL PRESTO INDUSTRIES INC</a>
       <div class="meta">Accepted 21:03 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="ADVANCED ENERGY INDUSTRIES INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/927003/000092700326000037/0000927003-26-000037-index.htm">ADVANCED ENERGY INDUSTRIES INC</a>
       <div class="meta">Accepted 21:03 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Syndax Pharmaceuticals Inc">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1395937/000119312526443613/0001193125-26-443613-index.htm">Syndax Pharmaceuticals Inc</a>
       <div class="meta">Accepted 21:02 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Waystar Holding Corp.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1990354/000199035426000040/0001990354-26-000040-index.htm">Waystar Holding Corp.</a>
       <div class="meta">Accepted 21:01 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Kentucky First Federal Bancorp">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1297341/000121390026114883/0001213900-26-114883-index.htm">Kentucky First Federal Bancorp</a>
       <div class="meta">Accepted 20:29 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="FIRST KEYSTONE CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/737875/000073787526000039/0000737875-26-000039-index.htm">FIRST KEYSTONE CORP</a>
       <div class="meta">Accepted 20:14 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="PUBLIX SUPER MARKETS INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/81061/000008106126000097/0000081061-26-000097-index.htm">PUBLIX SUPER MARKETS INC</a>
       <div class="meta">Accepted 18:37 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="TIMBERLAND BANCORP INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1046050/000093905726000287/0000939057-26-000287-index.htm">TIMBERLAND BANCORP INC</a>
       <div class="meta">Accepted 17:48 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="NAPCO SECURITY TECHNOLOGIES, INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/69633/000110465926121107/0001104659-26-121107-index.htm">NAPCO SECURITY TECHNOLOGIES, INC</a>
       <div class="meta">Accepted 16:04 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="PUBLIC SERVICE ENTERPRISE GROUP INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/788784/000119312526442778/0001193125-26-442778-index.htm">PUBLIC SERVICE ENTERPRISE GROUP INC</a>
       <div class="meta">Accepted 14:00 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Once Upon a Farm, PBC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1696556/000119312526442776/0001193125-26-442776-index.htm">Once Upon a Farm, PBC</a>
       <div class="meta">Accepted 14:00 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Pathfinder Bancorp, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1609065/000119312526442749/0001193125-26-442749-index.htm">Pathfinder Bancorp, Inc.</a>
       <div class="meta">Accepted 13:30 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="ACADIA REALTY TRUST">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/899629/000119312526442719/0001193125-26-442719-index.htm">ACADIA REALTY TRUST</a>
       <div class="meta">Accepted 13:11 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="CHOICE HOTELS INTERNATIONAL INC /DE">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1046311/000104631126000030/0001046311-26-000030-index.htm">CHOICE HOTELS INTERNATIONAL INC /DE</a>
       <div class="meta">Accepted 13:07 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Marvell Technology, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/0001193125-26-442714-index.htm">Marvell Technology, Inc.</a>
       <div class="meta">Accepted 13:06 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="ENTERGY TEXAS, INC.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1427437/000006598426000322/0000065984-26-000322-index.htm">ENTERGY TEXAS, INC.</a>
       <div class="meta">Accepted 13:04 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Fox Corp">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1754301/000162828026068663/0001628280-26-068663-index.htm">Fox Corp</a>
       <div class="meta">Accepted 13:03 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="ESTEE LAUDER COMPANIES INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1001250/000100125026000057/0001001250-26-000057-index.htm">ESTEE LAUDER COMPANIES INC</a>
       <div class="meta">Accepted 13:01 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Guerrilla RF, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1832487/000143774926034281/0001437749-26-034281-index.htm">Guerrilla RF, Inc.</a>
       <div class="meta">Accepted 13:00 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="INTERNATIONAL BATTERY METALS LTD.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1786318/000119312526442706/0001193125-26-442706-index.htm">INTERNATIONAL BATTERY METALS LTD.</a>
       <div class="meta">Accepted 13:00 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="CorMedix Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1410098/000121390026114665/0001213900-26-114665-index.htm">CorMedix Inc.</a>
       <div class="meta">Accepted 12:39 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="LIGHTBRIDGE Corp">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1084554/000147793226006566/0001477932-26-006566-index.htm">LIGHTBRIDGE Corp</a>
       <div class="meta">Accepted 12:30 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Cipher Digital Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1819989/000181998926000047/0001819989-26-000047-index.htm">Cipher Digital Inc.</a>
       <div class="meta">Accepted 12:17 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Lumentum Holdings Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1633978/000162828026068655/0001628280-26-068655-index.htm">Lumentum Holdings Inc.</a>
       <div class="meta">Accepted 12:12 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Krystal Biotech, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1711279/000171127926000072/0001711279-26-000072-index.htm">Krystal Biotech, Inc.</a>
       <div class="meta">Accepted 12:07 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Axsome Therapeutics, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1579428/000119312526442628/0001193125-26-442628-index.htm">Axsome Therapeutics, Inc.</a>
       <div class="meta">Accepted 12:05 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Seaport Therapeutics, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/2042347/000119312526442625/0001193125-26-442625-index.htm">Seaport Therapeutics, Inc.</a>
       <div class="meta">Accepted 12:03 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Vertical Data Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/2033264/000149315226049552/0001493152-26-049552-index.htm">Vertical Data Inc.</a>
       <div class="meta">Accepted 12:00 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Information Services Group Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1371489/000110465926120908/0001104659-26-120908-index.htm">Information Services Group Inc.</a>
       <div class="meta">Accepted 12:00 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="MARRIOTT INTERNATIONAL INC /MD/">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1048286/000104828626000040/0001048286-26-000040-index.htm">MARRIOTT INTERNATIONAL INC /MD/</a>
       <div class="meta">Accepted 12:00 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Tempus AI, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1717115/000119312526442619/0001193125-26-442619-index.htm">Tempus AI, Inc.</a>
       <div class="meta">Accepted 12:00 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Kosmos Energy Ltd.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1509991/000150999126000056/0001509991-26-000056-index.htm">Kosmos Energy Ltd.</a>
       <div class="meta">Accepted 11:44 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="IDEXX LABORATORIES INC /DE">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/874716/000110465926120892/0001104659-26-120892-index.htm">IDEXX LABORATORIES INC /DE</a>
       <div class="meta">Accepted 11:30 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="CNA FINANCIAL CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/21175/000002117526000055/0000021175-26-000055-index.htm">CNA FINANCIAL CORP</a>
       <div class="meta">Accepted 11:09 UK, Mon 2 Nov</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="LOEWS CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/60086/000006008626000054/0000060086-26-000054-index.htm">LOEWS CORP</a>
       <div class="meta">Accepted 11:03 UK, Mon 2 Nov</div>
@@ -3365,7 +3384,7 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2026/11_sched.
   <p class="note">These are 10-Q, 10-K, and 8-K Item 2.02 filings already accepted on EDGAR for Tue 3 Nov. EDGAR does not publish a calendar of results still to come, and this page does not show one.</p>
   
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Yellowstone Group Ltd.">
       <span class="tag">10-Q</span>
       <a href="https://www.sec.gov/Archives/edgar/data/2071489/000149315226049730/0001493152-26-049730-index.htm">Yellowstone Group Ltd.</a>
       <div class="meta">Accepted 14:30 UK, Tue 3 Nov</div>
@@ -3373,7 +3392,7 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2026/11_sched.
       
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Syra Health Corp">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1922335/000149315226049729/0001493152-26-049729-index.htm">Syra Health Corp</a>
       <div class="meta">Accepted 14:29 UK, Tue 3 Nov</div>
@@ -3381,7 +3400,7 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2026/11_sched.
       <p class="note">Items: 2.02 results, 9.01 financial statements and exhibits.</p>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="BETA Technologies, Inc.">
       <span class="tag">10-Q</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1784570/000162828026069152/0001628280-26-069152-index.htm">BETA Technologies, Inc.</a>
       <div class="meta">Accepted 14:27 UK, Tue 3 Nov</div>
@@ -3389,7 +3408,7 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2026/11_sched.
       
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="ZEBRA TECHNOLOGIES CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/877212/000162828026069148/0001628280-26-069148-index.htm">ZEBRA TECHNOLOGIES CORP</a>
       <div class="meta">Accepted 14:24 UK, Tue 3 Nov</div>
@@ -3397,7 +3416,7 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2026/11_sched.
       <p class="note">Items: 2.02 results, 9.01 financial statements and exhibits.</p>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Alkermes plc.">
       <span class="tag">10-Q</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1520262/000119312526444507/0001193125-26-444507-index.htm">Alkermes plc.</a>
       <div class="meta">Accepted 14:20 UK, Tue 3 Nov</div>
@@ -3405,7 +3424,7 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2026/11_sched.
       
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Otter Tail Corp">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1466593/000146659326000078/0001466593-26-000078-index.htm">Otter Tail Corp</a>
       <div class="meta">Accepted 14:17 UK, Tue 3 Nov</div>
@@ -3413,7 +3432,7 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2026/11_sched.
       <p class="note">Items: 2.02 results, 9.01 financial statements and exhibits.</p>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Fusemachines Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/2033383/000149315226049725/0001493152-26-049725-index.htm">Fusemachines Inc.</a>
       <div class="meta">Accepted 14:15 UK, Tue 3 Nov</div>
@@ -3421,7 +3440,7 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2026/11_sched.
       <p class="note">Items: 2.02 results, 9.01 financial statements and exhibits.</p>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="MADRIGAL PHARMACEUTICALS, INC.">
       <span class="tag">10-Q</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1157601/000162828026069145/0001628280-26-069145-index.htm">MADRIGAL PHARMACEUTICALS, INC.</a>
       <div class="meta">Accepted 14:10 UK, Tue 3 Nov</div>
@@ -3429,7 +3448,7 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2026/11_sched.
       
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="ICHOR HOLDINGS, LTD.">
       <span class="tag">10-Q</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1652535/000165253526000078/0001652535-26-000078-index.htm">ICHOR HOLDINGS, LTD.</a>
       <div class="meta">Accepted 14:01 UK, Tue 3 Nov</div>
@@ -3437,7 +3456,7 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2026/11_sched.
       
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Talen Energy Corp">
       <span class="tag">10-Q</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/0001622536-26-000086-index.htm">Talen Energy Corp</a>
       <div class="meta">Accepted 14:00 UK, Tue 3 Nov</div>
@@ -3447,6 +3466,123 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2026/11_sched.
     
   
 </details>
+
+<div class="my-companies" id="my-companies" data-region="us" hidden>
+  <h2 id="my-companies-title">My companies</h2>
+  <label for="my-companies-input">Company names or tickers, separated by commas</label>
+  <div class="my-companies-row">
+    <input id="my-companies-input" type="text" maxlength="200" autocomplete="off" placeholder="For example AFLAC, Conduent">
+    <button type="button" class="btn" id="my-companies-save">Show my companies</button>
+    <button type="button" class="btn" id="my-companies-clear">Clear</button>
+  </div>
+  <label class="my-companies-first"><input type="checkbox" id="my-companies-first" checked> Show matching filings first</label>
+  <p class="note" id="my-companies-status" aria-live="polite"></p>
+  <p class="note">Saved on this device only. Nothing is sent anywhere, and no cookies are used.</p>
+</div>
+<script>
+(function () {
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", start);
+  } else {
+    start();
+  }
+  function start() {
+  var KEY = "scouteye-my-companies";
+  var box = document.getElementById("my-companies");
+  if (!box) return;
+  var input = document.getElementById("my-companies-input");
+  var first = document.getElementById("my-companies-first");
+  var status = document.getElementById("my-companies-status");
+  var rows = Array.prototype.slice.call(document.querySelectorAll("article.filing[data-sec-company]"));
+  if (!rows.length) return;
+  var marks = rows.map(function (row) {
+    var mark = document.createComment("my-companies-place");
+    row.parentNode.insertBefore(mark, row);
+    return mark;
+  });
+  function read() {
+    try {
+      var raw = window.localStorage.getItem(KEY);
+      return raw ? JSON.parse(raw) : null;
+    } catch (e) { return null; }
+  }
+  function write(value) {
+    try {
+      if (value) window.localStorage.setItem(KEY, JSON.stringify(value));
+      else window.localStorage.removeItem(KEY);
+    } catch (e) {}
+  }
+  function terms(text) {
+    return String(text || "").split(",").map(function (t) { return t.trim().toLowerCase(); }).filter(Boolean);
+  }
+  function restore() {
+    marks.forEach(function (mark, i) {
+      if (mark.parentNode) mark.parentNode.insertBefore(rows[i], mark.nextSibling);
+    });
+  }
+  function apply(list, showFirst) {
+    restore();
+    var matched = 0;
+    rows.forEach(function (row) {
+      var name = (row.getAttribute("data-sec-company") || "").toLowerCase();
+      var hit = list.some(function (t) { return name.indexOf(t) >= 0; });
+      row.classList.toggle("my-company", hit);
+      if (hit) {
+        matched++;
+        if (!row.querySelector(".my-company-tag")) {
+          var tag = document.createElement("span");
+          tag.className = "my-company-tag";
+          tag.textContent = "My companies";
+          row.insertBefore(tag, row.firstChild);
+        }
+      } else {
+        var old = row.querySelector(".my-company-tag");
+        if (old) old.parentNode.removeChild(old);
+      }
+    });
+    if (showFirst && list.length) {
+      var groups = [];
+      rows.forEach(function (row) {
+        if (groups.indexOf(row.parentNode) < 0) groups.push(row.parentNode);
+      });
+      groups.forEach(function (parent) {
+        var kids = Array.prototype.slice.call(parent.children);
+      var filings = kids.filter(function (child) { return child.tagName === "ARTICLE" && child.classList.contains("filing"); });
+      if (!filings.length) return;
+      var anchor = filings[0];
+      var mine = filings.filter(function (child) { return child.classList.contains("my-company"); });
+      mine.forEach(function (row) { parent.insertBefore(row, anchor); });
+      });
+    }
+    if (!list.length) status.textContent = "";
+    else if (matched === 0) status.textContent = "No SEC filing on this page matches " + list.join(", ") + ".";
+    else status.textContent = matched + (matched === 1 ? " SEC filing row matches " : " SEC filing rows match ") + list.join(", ") + ".";
+  }
+  var saved = read();
+  if (saved && saved.terms) {
+    input.value = saved.terms;
+    first.checked = saved.first !== false;
+  }
+  apply(terms(input.value), first.checked);
+  function save() {
+    var list = terms(input.value);
+    if (list.length) write({ terms: input.value, first: first.checked });
+    else write(null);
+    apply(list, first.checked);
+  }
+  document.getElementById("my-companies-save").addEventListener("click", save);
+  input.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); save(); } });
+  input.addEventListener("change", save);
+  first.addEventListener("change", save);
+  document.getElementById("my-companies-clear").addEventListener("click", function () {
+    input.value = "";
+    write(null);
+    apply([], first.checked);
+  });
+  box.hidden = false;
+  }
+})();
+</script>
 
 <details class="fold" id="sec-filings" data-region="us">
   <summary>SEC filings</summary>
@@ -3748,7 +3884,7 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2026/11_sched.
     <p class="fazier"><a href="https://fazier.com" target="_blank" rel="noopener"><img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light" width=120 alt="Fazier badge" /></a></p>
   </footer>
 </main>
-<script src="/Scouteye/static/widgets.js?v=1798827017" defer></script>
+<script src="/Scouteye/static/widgets.js?v=1798834440" defer></script>
 <script>
   function tick() {
     var uk = document.getElementById("uk-clock");
@@ -3895,6 +4031,13 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2026/11_sched.
       button.textContent = opening ? "Show fewer" : button.getAttribute("data-label");
     });
   });
+</script>
+<script>
+  if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register((document.getElementById("sw-src") || {}).href || "/sw.js").catch(function () {});
+    });
+  }
 </script>
 <script data-goatcounter="https://scouteye.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>

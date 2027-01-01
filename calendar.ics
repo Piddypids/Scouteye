@@ -1,0 +1,208 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScoutEye//Week Ahead//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ScoutEye official releases
+BEGIN:VEVENT
+UID:1963b2a040893c74@scouteye.onrender.com
+DTSTAMP:20270101T201549Z
+SUMMARY:Construction Spending (Construction Put in Place) (November 2026) (
+ Census)
+DESCRIPTION:UK time: Monday 4 January 2027\, 15:00 UK.\nWhy it matters: It 
+ is the official construction spending report.\nGeneral market information 
+ only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps://www
+ .census.gov/construction/c30/c30index.html
+DTSTART:20270104T150000Z
+DTEND:20270104T153000Z
+URL:https://www.census.gov/construction/c30/c30index.html
+END:VEVENT
+BEGIN:VEVENT
+UID:1b8fe3aaa859cc0b@scouteye.onrender.com
+DTSTAMP:20270101T201549Z
+SUMMARY:Job Openings and Labor Turnover Survey (BLS)
+DESCRIPTION:UK time: Tuesday 5 January 2027\, 15:00 UK.\nWhy it matters: It
+  is the official US report on job openings and labour turnover.\nGeneral m
+ arket information only\, not advice.\nhttps://piddypids.github.io/Scouteye
+ /week\nhttps://www.bls.gov/schedule/news_release/current_year.asp
+DTSTART:20270105T150000Z
+DTEND:20270105T153000Z
+URL:https://www.bls.gov/schedule/news_release/current_year.asp
+END:VEVENT
+BEGIN:VEVENT
+UID:74e689fc092eb9f5@scouteye.onrender.com
+DTSTAMP:20270101T201549Z
+SUMMARY:U.S. International Trade in Goods and Services (November 2026) (Cen
+ sus)
+DESCRIPTION:UK time: Thursday 7 January 2027\, 13:30 UK.\nWhy it matters: I
+ t is the official US report on trade in goods and services.\nGeneral marke
+ t information only\, not advice.\nhttps://piddypids.github.io/Scouteye/wee
+ k\nhttps://www.census.gov/foreign-trade/
+DTSTART:20270107T133000Z
+DTEND:20270107T140000Z
+URL:https://www.census.gov/foreign-trade/
+END:VEVENT
+BEGIN:VEVENT
+UID:0710422acf0a12ac@scouteye.onrender.com
+DTSTAMP:20270101T201549Z
+SUMMARY:Full Report - Manufacturers' Shipments\, Inventories and Orders (No
+ vember 2026) (Census)
+DESCRIPTION:UK time: Thursday 7 January 2027\, 15:00 UK.\nWhy it matters: I
+ t is the official factory orders report.\nGeneral market information only\
+ , not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps://www.cens
+ us.gov/manufacturing/m3/
+DTSTART:20270107T150000Z
+DTEND:20270107T153000Z
+URL:https://www.census.gov/manufacturing/m3/
+END:VEVENT
+BEGIN:VEVENT
+UID:2a93467cbf210fef@scouteye.onrender.com
+DTSTAMP:20270101T201549Z
+SUMMARY:Employment Situation (BLS)
+DESCRIPTION:UK time: Friday 8 January 2027\, 13:30 UK.\nWhy it matters: It 
+ is the official monthly report on US payrolls and unemployment.\nGeneral m
+ arket information only\, not advice.\nhttps://piddypids.github.io/Scouteye
+ /week\nhttps://www.bls.gov/schedule/news_release/current_year.asp
+DTSTART:20270108T133000Z
+DTEND:20270108T140000Z
+URL:https://www.bls.gov/schedule/news_release/current_year.asp
+END:VEVENT
+BEGIN:VEVENT
+UID:0e9adcafcce1aeb4@scouteye.onrender.com
+DTSTAMP:20270101T201549Z
+SUMMARY:Monthly Wholesale Trade: Sales and Inventories (November 2026) (Cen
+ sus)
+DESCRIPTION:UK time: Friday 8 January 2027\, 15:00 UK.\nWhy it matters: It 
+ is the official wholesale trade report.\nGeneral market information only\,
+  not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps://www.censu
+ s.gov/wholesale/index.html
+DTSTART:20270108T150000Z
+DTEND:20270108T153000Z
+URL:https://www.census.gov/wholesale/index.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a7cd10dbee3b8604@scouteye.onrender.com
+DTSTAMP:20270101T201549Z
+SUMMARY:Consumer Price Index (BLS)
+DESCRIPTION:UK time: Wednesday 13 January 2027\, 13:30 UK.\nWhy it matters:
+  It is the official US consumer price index.\nGeneral market information o
+ nly\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps://www.
+ bls.gov/schedule/news_release/current_year.asp
+DTSTART:20270113T133000Z
+DTEND:20270113T140000Z
+URL:https://www.bls.gov/schedule/news_release/current_year.asp
+END:VEVENT
+BEGIN:VEVENT
+UID:24b6955068d12e0a@scouteye.onrender.com
+DTSTAMP:20270101T201549Z
+SUMMARY:Real Earnings (BLS)
+DESCRIPTION:UK time: Wednesday 13 January 2027\, 13:30 UK.\nWhy it matters:
+  It is the official US report on earnings and prices.\nGeneral market info
+ rmation only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhtt
+ ps://www.bls.gov/schedule/news_release/current_year.asp
+DTSTART:20270113T133000Z
+DTEND:20270113T140000Z
+URL:https://www.bls.gov/schedule/news_release/current_year.asp
+END:VEVENT
+BEGIN:VEVENT
+UID:88f58381be48e676@scouteye.onrender.com
+DTSTAMP:20270101T201549Z
+SUMMARY:Business Formation Statistics (December 2026) (Census)
+DESCRIPTION:UK time: Wednesday 13 January 2027\, 15:00 UK.\nWhy it matters:
+  It is a scheduled release from the US Census Bureau.\nGeneral market info
+ rmation only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhtt
+ ps://www.census.gov/econ/bfs/index.html
+DTSTART:20270113T150000Z
+DTEND:20270113T153000Z
+URL:https://www.census.gov/econ/bfs/index.html
+END:VEVENT
+BEGIN:VEVENT
+UID:c3df2b4e90c5b8af@scouteye.onrender.com
+DTSTAMP:20270101T201549Z
+SUMMARY:Producer Price Index (BLS)
+DESCRIPTION:UK time: Thursday 14 January 2027\, 13:30 UK.\nWhy it matters: 
+ It is the official US producer price index.\nGeneral market information on
+ ly\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps://www.b
+ ls.gov/schedule/news_release/current_year.asp
+DTSTART:20270114T133000Z
+DTEND:20270114T140000Z
+URL:https://www.bls.gov/schedule/news_release/current_year.asp
+END:VEVENT
+BEGIN:VEVENT
+UID:d43aa2fd9dcc76a9@scouteye.onrender.com
+DTSTAMP:20270101T201549Z
+SUMMARY:Advance Monthly Sales for Retail and Food Services (December 2026) 
+ (Census)
+DESCRIPTION:UK time: Friday 15 January 2027\, 13:30 UK.\nWhy it matters: It
+  is the official retail sales report.\nGeneral market information only\, n
+ ot advice.\nhttps://piddypids.github.io/Scouteye/week\nhttps://www.census.
+ gov/retail
+DTSTART:20270115T133000Z
+DTEND:20270115T140000Z
+URL:https://www.census.gov/retail
+END:VEVENT
+BEGIN:VEVENT
+UID:9c2786edb6efaa8b@scouteye.onrender.com
+DTSTAMP:20270101T201549Z
+SUMMARY:U.S. Import and Export Price Indexes (BLS)
+DESCRIPTION:UK time: Friday 15 January 2027\, 13:30 UK.\nWhy it matters: It
+  is the official US report on import and export prices.\nGeneral market in
+ formation only\, not advice.\nhttps://piddypids.github.io/Scouteye/week\nh
+ ttps://www.bls.gov/schedule/news_release/current_year.asp
+DTSTART:20270115T133000Z
+DTEND:20270115T140000Z
+URL:https://www.bls.gov/schedule/news_release/current_year.asp
+END:VEVENT
+BEGIN:VEVENT
+UID:5686d617e3f21d95@scouteye.onrender.com
+DTSTAMP:20270101T201549Z
+SUMMARY:Manufacturing and Trade: Inventories and Sales (November 2026) (Cen
+ sus)
+DESCRIPTION:UK time: Friday 15 January 2027\, 15:00 UK.\nWhy it matters: It
+  is the official report on manufacturing and trade inventories.\nGeneral m
+ arket information only\, not advice.\nhttps://piddypids.github.io/Scouteye
+ /week\nhttps://www.census.gov/mtis/
+DTSTART:20270115T150000Z
+DTEND:20270115T153000Z
+URL:https://www.census.gov/mtis/
+END:VEVENT
+BEGIN:VEVENT
+UID:ba6a2796e74cb843@scouteye.onrender.com
+DTSTAMP:20270101T201549Z
+SUMMARY:FOMC statement (26-27) (Fed)
+DESCRIPTION:UK time: Wednesday 27 January 2027\, 19:00 UK.\nWhy it matters:
+  It is the scheduled policy decision on the Federal Reserve calendar.\nGen
+ eral market information only\, not advice.\nhttps://piddypids.github.io/Sc
+ outeye/week\nhttps://www.federalreserve.gov/monetarypolicy/fomccalendars.h
+ tm
+DTSTART:20270127T190000Z
+DTEND:20270127T193000Z
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:1252440cc8e88d98@scouteye.onrender.com
+DTSTAMP:20270101T201549Z
+SUMMARY:FOMC press conference (26-27) (Fed)
+DESCRIPTION:UK time: Wednesday 27 January 2027\, 19:30 UK.\nWhy it matters:
+  It is the scheduled press conference on the Federal Reserve calendar.\nGe
+ neral market information only\, not advice.\nhttps://piddypids.github.io/S
+ couteye//week\nhttps://www.federalreserve.gov/monetarypolicy/fomccalendars
+ .htm
+DTSTART:20270127T193000Z
+DTEND:20270127T200000Z
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:b3d6112a58490ff8@scouteye.onrender.com
+DTSTAMP:20270101T201549Z
+SUMMARY:Governing Council monetary policy decision (ECB)
+DESCRIPTION:UK time: Thursday 4 February 2027\, 13:15 UK.\nWhy it matters: 
+ It is the scheduled policy decision on that central bank's calendar.\nGene
+ ral market information only\, not advice.\nhttps://piddypids.github.io/Sco
+ uteye/week\nhttps://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.htm
+ l
+DTSTART:20270204T131500Z
+DTEND:20270204T134500Z
+URL:https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html
+END:VEVENT
+END:VCALENDAR

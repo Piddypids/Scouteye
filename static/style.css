@@ -678,3 +678,24 @@ html[data-reading="easy"] td { overflow-wrap: break-word; }
 .week-markets .mrow-title { font-weight: 700; }
 html[data-reading="easy"] .week-markets .desktop-table { display: none; }
 html[data-reading="easy"] .week-markets .mobile-rows { display: block; }
+
+/* What's changed since yesterday, Fed speakers, My companies, offline note */
+.since-last, .fed-speakers, .my-companies { margin: 14px 0; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+.since-last h2, .fed-speakers h2, .my-companies h2 { margin-top: 0; font-size: 1.2rem; }
+.since-last ul { margin: 6px 0 0; padding-left: 20px; }
+.since-last li { margin: 4px 0; }
+.fed-speaker-list { list-style: none; margin: 8px 0; padding: 0; }
+.fed-speaker-list li { padding: 8px 0; border-top: 1px solid var(--line); }
+.fed-speaker-list .t { display: inline-block; min-width: 150px; color: var(--soft); font-variant-numeric: tabular-nums; }
+.fed-speaker-list .meta { display: block; }
+.my-companies[hidden] { display: none; }
+.my-companies label { display: block; font-weight: 700; margin: 6px 0 4px; }
+.my-companies-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.my-companies-row input { flex: 1 1 220px; min-width: 0; padding: 8px 10px; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; }
+.my-companies label.my-companies-first { font-weight: 400; display: block; }
+.my-companies label.my-companies-first input { margin: 0 8px 0 0; vertical-align: middle; }
+.filing.my-company { border: 2px solid var(--amber); border-radius: 10px; padding: 10px 12px; }
+.my-company-tag { display: inline-block; margin: 0 8px 4px 0; padding: 1px 8px; border: 1px solid var(--amber); border-radius: 999px; font-size: 12px; font-weight: 700; color: var(--amber); }
+.offline-note { margin: 12px 0; padding: 12px 14px; border: 2px solid var(--amber); border-radius: 10px; background: var(--card); color: var(--text); }
+.cal-subscribe { margin: 10px 0 16px; }
+.cal-subscribe a { overflow-wrap: anywhere; }

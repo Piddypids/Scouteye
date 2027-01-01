@@ -40,6 +40,11 @@
   <meta name="twitter:description" content="Retail sales, Great Britain: September 2026. Office for National Statistics lists Retail sales, Great Britain: September 2026 at 07:00 UK.">
   <link rel="alternate" type="application/atom+xml" title="ScoutEye weekday editions" href="https://piddypids.github.io/Scouteye/feed.xml">
   <link rel="alternate" type="application/rss+xml" title="ScoutEye weekday editions" href="https://piddypids.github.io/Scouteye/rss.xml">
+  <link rel="manifest" href="/Scouteye/manifest.webmanifest">
+  <link id="sw-src" rel="serviceworker" href="/Scouteye/sw.js">
+  <meta name="theme-color" content="#1c1f26">
+  <link rel="apple-touch-icon" href="/Scouteye/static/icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/Scouteye/static/icons/icon-192.png">
   <style>
     [data-theme="dark"]{--bg:#1c1f26;--card:#272b33;--text:#f4f1ea;--soft:#c9c2b4;--line:#3a404a;--amber:#e2b15c}
     [data-theme="light"]{--bg:#f4f1ea;--card:#ffffff;--text:#1c1915;--soft:#5a5146;--line:#ddd4c4;--amber:#8a4b08}
@@ -61,7 +66,7 @@
     .point-h{margin:0;font-weight:700}
     .point-d{margin:4px 0 0;color:var(--soft)}
   </style>
-  <link rel="stylesheet" href="/Scouteye/static/style.css?v=1798827017">
+  <link rel="stylesheet" href="/Scouteye/static/style.css?v=1798834440">
   <script>
     try {
       if (localStorage.getItem("scouteye-reading") === "easy") {
@@ -86,9 +91,9 @@
     </a>
     
     <span class="pill"><span class="dot tone-red"></span>US market closed · US holiday — New Year&#39;s Day</span>
-    <span class="count" id="session-count"><span class="count-text">Next US open: Mon 14:30 UK · in 2d 20h</span></span>
+    <span class="count" id="session-count"><span class="count-text">Next US open: Mon 14:30 UK · in 2d 18h</span></span>
     
-    <span class="count release-count" id="release-count"><span class="count-text">Next release: JOLTS · Tue 15:00 UK · in 3d 20h</span></span>
+    <span class="count release-count" id="release-count"><span class="count-text">Next release: JOLTS · Tue 15:00 UK · in 3d 18h</span></span>
     
     <span class="sp"></span>
     <nav aria-label="Sections">
@@ -108,12 +113,12 @@
     <a class="coffee" href="https://paypal.me/Pidwell">☕ <span>Buy me a coffee</span></a>
     
   </div>
-  <script type="application/json" id="session-count-data">[{"at": "2027-01-04T09:30:00-05:00", "mode": "next_open", "uk": "Mon 14:30 UK", "until": "2027-01-04T05:00:00+00:00"}, {"at": "2027-01-04T09:30:00-05:00", "mode": "until_open", "uk": "Mon 14:30 UK", "until": "2027-01-04T14:30:00+00:00"}, {"at": "2027-01-04T16:00:00-05:00", "mode": "until_close", "uk": "Mon 21:00 UK", "until": "2027-01-04T21:00:00+00:00"}, {"at": "2027-01-05T09:30:00-05:00", "mode": "next_open", "uk": "Tue 14:30 UK", "until": "2027-01-05T05:00:00+00:00"}, {"at": "2027-01-05T09:30:00-05:00", "mode": "until_open", "uk": "Tue 14:30 UK", "until": "2027-01-05T14:30:00+00:00"}, {"at": "2027-01-05T16:00:00-05:00", "mode": "until_close", "uk": "Tue 21:00 UK", "until": "2027-01-05T21:00:00+00:00"}, {"at": "2027-01-06T09:30:00-05:00", "mode": "next_open", "uk": "Wed 14:30 UK", "until": "2027-01-06T05:00:00+00:00"}, {"at": "2027-01-06T09:30:00-05:00", "mode": "until_open", "uk": "Wed 14:30 UK", "until": "2027-01-06T14:30:00+00:00"}, {"at": "2027-01-06T16:00:00-05:00", "mode": "until_close", "uk": "Wed 21:00 UK", "until": "2027-01-06T21:00:00+00:00"}, {"at": "2027-01-07T09:30:00-05:00", "mode": "next_open", "uk": "Thu 14:30 UK", "until": "2027-01-07T05:00:00+00:00"}, {"at": "2027-01-07T09:30:00-05:00", "mode": "until_open", "uk": "Thu 14:30 UK", "until": "2027-01-07T14:30:00+00:00"}, {"at": "2027-01-07T16:00:00-05:00", "mode": "until_close", "uk": "Thu 21:00 UK", "until": "2027-01-07T21:00:00+00:00"}, {"at": "2027-01-08T09:30:00-05:00", "mode": "next_open", "uk": "Fri 14:30 UK", "until": "2027-01-08T05:00:00+00:00"}, {"at": "2027-01-08T09:30:00-05:00", "mode": "until_open", "uk": "Fri 14:30 UK", "until": "2027-01-08T14:30:00+00:00"}, {"at": "2027-01-08T16:00:00-05:00", "mode": "until_close", "uk": "Fri 21:00 UK", "until": "2027-01-08T21:00:00+00:00"}, {"at": "2027-01-11T09:30:00-05:00", "mode": "next_open", "uk": "Mon 14:30 UK", "until": "2027-01-11T05:00:00+00:00"}, {"at": "2027-01-11T09:30:00-05:00", "mode": "until_open", "uk": "Mon 14:30 UK", "until": "2027-01-11T14:30:00+00:00"}, {"at": "2027-01-11T16:00:00-05:00", "mode": "until_close", "uk": "Mon 21:00 UK", "until": "2027-01-11T21:00:00+00:00"}, {"at": "2027-01-12T09:30:00-05:00", "mode": "next_open", "uk": "Tue 14:30 UK", "until": "2027-01-12T05:00:00+00:00"}, {"at": "2027-01-12T09:30:00-05:00", "mode": "until_open", "uk": "Tue 14:30 UK", "until": "2027-01-12T14:30:00+00:00"}, {"at": "2027-01-12T16:00:00-05:00", "mode": "until_close", "uk": "Tue 21:00 UK", "until": "2027-01-12T21:00:00+00:00"}, {"at": "2027-01-13T09:30:00-05:00", "mode": "next_open", "uk": "Wed 14:30 UK", "until": "2027-01-13T05:00:00+00:00"}, {"at": "2027-01-13T09:30:00-05:00", "mode": "until_open", "uk": "Wed 14:30 UK", "until": "2027-01-13T14:30:00+00:00"}, {"at": "2027-01-13T16:00:00-05:00", "mode": "until_close", "uk": "Wed 21:00 UK", "until": "2027-01-13T21:00:00+00:00"}, {"at": "2027-01-14T09:30:00-05:00", "mode": "next_open", "uk": "Thu 14:30 UK", "until": "2027-01-14T05:00:00+00:00"}, {"at": "2027-01-14T09:30:00-05:00", "mode": "until_open", "uk": "Thu 14:30 UK", "until": "2027-01-14T14:30:00+00:00"}, {"at": "2027-01-14T16:00:00-05:00", "mode": "until_close", "uk": "Thu 21:00 UK", "until": "2027-01-14T21:00:00+00:00"}, {"at": "2027-01-15T09:30:00-05:00", "mode": "next_open", "uk": "Fri 14:30 UK", "until": "2027-01-15T05:00:00+00:00"}, {"at": "2027-01-15T09:30:00-05:00", "mode": "until_open", "uk": "Fri 14:30 UK", "until": "2027-01-15T14:30:00+00:00"}, {"at": "2027-01-15T16:00:00-05:00", "mode": "until_close", "uk": "Fri 21:00 UK", "until": "2027-01-15T18:10:00+00:00"}]</script>
+  <script type="application/json" id="session-count-data">[{"at": "2027-01-04T09:30:00-05:00", "mode": "next_open", "uk": "Mon 14:30 UK", "until": "2027-01-04T05:00:00+00:00"}, {"at": "2027-01-04T09:30:00-05:00", "mode": "until_open", "uk": "Mon 14:30 UK", "until": "2027-01-04T14:30:00+00:00"}, {"at": "2027-01-04T16:00:00-05:00", "mode": "until_close", "uk": "Mon 21:00 UK", "until": "2027-01-04T21:00:00+00:00"}, {"at": "2027-01-05T09:30:00-05:00", "mode": "next_open", "uk": "Tue 14:30 UK", "until": "2027-01-05T05:00:00+00:00"}, {"at": "2027-01-05T09:30:00-05:00", "mode": "until_open", "uk": "Tue 14:30 UK", "until": "2027-01-05T14:30:00+00:00"}, {"at": "2027-01-05T16:00:00-05:00", "mode": "until_close", "uk": "Tue 21:00 UK", "until": "2027-01-05T21:00:00+00:00"}, {"at": "2027-01-06T09:30:00-05:00", "mode": "next_open", "uk": "Wed 14:30 UK", "until": "2027-01-06T05:00:00+00:00"}, {"at": "2027-01-06T09:30:00-05:00", "mode": "until_open", "uk": "Wed 14:30 UK", "until": "2027-01-06T14:30:00+00:00"}, {"at": "2027-01-06T16:00:00-05:00", "mode": "until_close", "uk": "Wed 21:00 UK", "until": "2027-01-06T21:00:00+00:00"}, {"at": "2027-01-07T09:30:00-05:00", "mode": "next_open", "uk": "Thu 14:30 UK", "until": "2027-01-07T05:00:00+00:00"}, {"at": "2027-01-07T09:30:00-05:00", "mode": "until_open", "uk": "Thu 14:30 UK", "until": "2027-01-07T14:30:00+00:00"}, {"at": "2027-01-07T16:00:00-05:00", "mode": "until_close", "uk": "Thu 21:00 UK", "until": "2027-01-07T21:00:00+00:00"}, {"at": "2027-01-08T09:30:00-05:00", "mode": "next_open", "uk": "Fri 14:30 UK", "until": "2027-01-08T05:00:00+00:00"}, {"at": "2027-01-08T09:30:00-05:00", "mode": "until_open", "uk": "Fri 14:30 UK", "until": "2027-01-08T14:30:00+00:00"}, {"at": "2027-01-08T16:00:00-05:00", "mode": "until_close", "uk": "Fri 21:00 UK", "until": "2027-01-08T21:00:00+00:00"}, {"at": "2027-01-11T09:30:00-05:00", "mode": "next_open", "uk": "Mon 14:30 UK", "until": "2027-01-11T05:00:00+00:00"}, {"at": "2027-01-11T09:30:00-05:00", "mode": "until_open", "uk": "Mon 14:30 UK", "until": "2027-01-11T14:30:00+00:00"}, {"at": "2027-01-11T16:00:00-05:00", "mode": "until_close", "uk": "Mon 21:00 UK", "until": "2027-01-11T21:00:00+00:00"}, {"at": "2027-01-12T09:30:00-05:00", "mode": "next_open", "uk": "Tue 14:30 UK", "until": "2027-01-12T05:00:00+00:00"}, {"at": "2027-01-12T09:30:00-05:00", "mode": "until_open", "uk": "Tue 14:30 UK", "until": "2027-01-12T14:30:00+00:00"}, {"at": "2027-01-12T16:00:00-05:00", "mode": "until_close", "uk": "Tue 21:00 UK", "until": "2027-01-12T21:00:00+00:00"}, {"at": "2027-01-13T09:30:00-05:00", "mode": "next_open", "uk": "Wed 14:30 UK", "until": "2027-01-13T05:00:00+00:00"}, {"at": "2027-01-13T09:30:00-05:00", "mode": "until_open", "uk": "Wed 14:30 UK", "until": "2027-01-13T14:30:00+00:00"}, {"at": "2027-01-13T16:00:00-05:00", "mode": "until_close", "uk": "Wed 21:00 UK", "until": "2027-01-13T21:00:00+00:00"}, {"at": "2027-01-14T09:30:00-05:00", "mode": "next_open", "uk": "Thu 14:30 UK", "until": "2027-01-14T05:00:00+00:00"}, {"at": "2027-01-14T09:30:00-05:00", "mode": "until_open", "uk": "Thu 14:30 UK", "until": "2027-01-14T14:30:00+00:00"}, {"at": "2027-01-14T16:00:00-05:00", "mode": "until_close", "uk": "Thu 21:00 UK", "until": "2027-01-14T21:00:00+00:00"}, {"at": "2027-01-15T09:30:00-05:00", "mode": "next_open", "uk": "Fri 14:30 UK", "until": "2027-01-15T05:00:00+00:00"}, {"at": "2027-01-15T09:30:00-05:00", "mode": "until_open", "uk": "Fri 14:30 UK", "until": "2027-01-15T14:30:00+00:00"}, {"at": "2027-01-15T16:00:00-05:00", "mode": "until_close", "uk": "Fri 21:00 UK", "until": "2027-01-15T20:14:00+00:00"}]</script>
   
-  <script type="application/json" id="pill-data">[{"detail": "US holiday \u2014 New Year\u0027s Day", "tone": "red", "until": "2027-01-02T05:00:00+00:00", "word": "US market closed"}, {"detail": "Weekend", "tone": "red", "until": "2027-01-04T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-04T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-04T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-04T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-05T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-05T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-05T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-05T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-05T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-06T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-06T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-06T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-06T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-06T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-07T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-07T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-07T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-07T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-07T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-08T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-08T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-08T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-08T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-08T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-09T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-09T05:00:00+00:00", "word": "US market closed"}, {"detail": "Weekend", "tone": "red", "until": "2027-01-11T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-11T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-11T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-11T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-12T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-12T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-12T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-12T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-12T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-13T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-13T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-13T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-13T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-13T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-14T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-14T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-14T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-14T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-14T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-15T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-15T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-15T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-15T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-15T18:10:00+00:00", "word": "US market open"}]</script>
+  <script type="application/json" id="pill-data">[{"detail": "US holiday \u2014 New Year\u0027s Day", "tone": "red", "until": "2027-01-02T05:00:00+00:00", "word": "US market closed"}, {"detail": "Weekend", "tone": "red", "until": "2027-01-04T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-04T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-04T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-04T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-05T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-05T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-05T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-05T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-05T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-06T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-06T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-06T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-06T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-06T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-07T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-07T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-07T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-07T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-07T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-08T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-08T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-08T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-08T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-08T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-09T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-09T05:00:00+00:00", "word": "US market closed"}, {"detail": "Weekend", "tone": "red", "until": "2027-01-11T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-11T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-11T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-11T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-12T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-12T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-12T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-12T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-12T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-13T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-13T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-13T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-13T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-13T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-14T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-14T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-14T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-14T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-14T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-15T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-15T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-15T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-15T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-15T20:14:00+00:00", "word": "US market open"}]</script>
   
   
-  <script type="application/json" id="release-count-data">{"at": "2027-01-05T15:00:00+00:00", "name": "JOLTS", "phrase": "Next release: JOLTS \u00b7 Tue 15:00 UK \u00b7 in\u00a03d\u00a020h", "remain": "3d 20h", "uk": "Tue 15:00 UK"}</script>
+  <script type="application/json" id="release-count-data">{"at": "2027-01-05T15:00:00+00:00", "name": "JOLTS", "phrase": "Next release: JOLTS \u00b7 Tue 15:00 UK \u00b7 in\u00a03d\u00a018h", "remain": "3d 18h", "uk": "Tue 15:00 UK"}</script>
   
 </header>
 
@@ -144,8 +149,8 @@
       
       <span class="tick"><span class="tick-k">UK CPI 12-month rate</span><span class="tick-v">3.5%</span></span>
       
-      <span class="tick"><span class="tick-k">London</span><span class="tick-v" id="uk-clock">18:10 UK</span></span>
-      <span class="tick"><span class="tick-k">New York</span><span class="tick-v" id="ny-clock">13:10 ET</span></span>
+      <span class="tick"><span class="tick-k">London</span><span class="tick-v" id="uk-clock">20:15 UK</span></span>
+      <span class="tick"><span class="tick-k">New York</span><span class="tick-v" id="ny-clock">15:15 ET</span></span>
     </div>
   </div>
 </div>
@@ -178,6 +183,18 @@
   <strong>Archived edition, Fri 23 Oct.</strong>
   Saved 11:04 UK, Fri 23 Oct. These figures are from that reading.
 </div>
+
+
+
+<section class="since-last" id="since-last" aria-labelledby="since-last-title">
+  <h2 id="since-last-title">What's changed since yesterday</h2>
+  <p class="meta">This edition compared with the saved edition of Thu 22 Oct. Saved editions only.</p>
+  
+  <ul>
+    <li>2-year Treasury yield: 4.65%, 0.16 points lower than the last edition (Thu 22 Oct figure, compared with Wed 21 Oct).</li><li>10-year Treasury yield: 4.96%, 0.17 points lower than the last edition (Thu 22 Oct figure, compared with Wed 21 Oct).</li><li>30-year Treasury yield: 5.29%, 0.13 points lower than the last edition (Thu 22 Oct figure, compared with Wed 21 Oct).</li><li>SEC filings: 24 of the 24 filings listed in this edition were not listed in the last edition.</li>
+  </ul>
+  
+</section>
 
 
 
@@ -838,6 +855,8 @@
   <span><span class="imp tone-amber"></span>Medium</span>
   <span><span class="imp tone-green"></span>Small</span>
 </div>
+
+
 
 
 <h2 data-region="us">Next official US releases</h2>
@@ -1521,205 +1540,205 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2026/11_sched.
   
   
     
-    <article class="filing">
+    <article class="filing" data-sec-company="FLAGSTAR BANK, NATIONAL ASSOCIATION">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/910073/000091007326000080/0000910073-26-000080-index.htm">FLAGSTAR BANK, NATIONAL ASSOCIATION</a>
       <div class="meta">Accepted 11:03 UK, Fri 23 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Primis Financial Corp.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1325670/000110465926118258/0001104659-26-118258-index.htm">Primis Financial Corp.</a>
       <div class="meta">Accepted 11:02 UK, Fri 23 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Investar Holding Corp">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1602658/000143774926033291/0001437749-26-033291-index.htm">Investar Holding Corp</a>
       <div class="meta">Accepted 22:17 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Disc Medicine, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1816736/000119312526429105/0001193125-26-429105-index.htm">Disc Medicine, Inc.</a>
       <div class="meta">Accepted 22:11 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="KILROY REALTY CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1025996/000162828026066920/0001628280-26-066920-index.htm">KILROY REALTY CORP</a>
       <div class="meta">Accepted 21:56 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Orchid Island Capital, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1518621/000143774926033285/0001437749-26-033285-index.htm">Orchid Island Capital, Inc.</a>
       <div class="meta">Accepted 21:55 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="FARMERS &amp; MERCHANTS BANCORP INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/792966/000119312526429065/0001193125-26-429065-index.htm">FARMERS &amp; MERCHANTS BANCORP INC</a>
       <div class="meta">Accepted 21:52 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="RingCentral, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1384905/000138490526000058/0001384905-26-000058-index.htm">RingCentral, Inc.</a>
       <div class="meta">Accepted 21:50 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Customers Bancorp, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1488813/000148881326000100/0001488813-26-000100-index.htm">Customers Bancorp, Inc.</a>
       <div class="meta">Accepted 21:45 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Eastern Bankshares, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1810546/000162828026066914/0001628280-26-066914-index.htm">Eastern Bankshares, Inc.</a>
       <div class="meta">Accepted 21:40 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="ITG, Inc./DE/">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/2110117/000162828026066911/0001628280-26-066911-index.htm">ITG, Inc./DE/</a>
       <div class="meta">Accepted 21:37 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="GLACIER BANCORP, INC.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/868671/000086867126000074/0000868671-26-000074-index.htm">GLACIER BANCORP, INC.</a>
       <div class="meta">Accepted 21:34 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="SLM Corp">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1032033/000103203326000051/0001032033-26-000051-index.htm">SLM Corp</a>
       <div class="meta">Accepted 21:32 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="OP Bancorp">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1722010/000172201026000023/0001722010-26-000023-index.htm">OP Bancorp</a>
       <div class="meta">Accepted 21:31 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Amerant Bancorp Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1734342/000173434226000084/0001734342-26-000084-index.htm">Amerant Bancorp Inc.</a>
       <div class="meta">Accepted 21:31 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="SOUTH PLAINS FINANCIAL, INC.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1163668/000114036126040519/0001140361-26-040519-index.htm">SOUTH PLAINS FINANCIAL, INC.</a>
       <div class="meta">Accepted 21:30 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Hilltop Holdings Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1265131/000110465926118167/0001104659-26-118167-index.htm">Hilltop Holdings Inc.</a>
       <div class="meta">Accepted 21:30 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="EAGLE FINANCIAL SERVICES INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/880641/000088064126000026/0000880641-26-000026-index.htm">EAGLE FINANCIAL SERVICES INC</a>
       <div class="meta">Accepted 21:30 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="NATIONAL BANKSHARES INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/796534/000119312526428986/0001193125-26-428986-index.htm">NATIONAL BANKSHARES INC</a>
       <div class="meta">Accepted 21:30 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Greystone Housing Impact Investors LP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1059142/000119312526428987/0001193125-26-428987-index.htm">Greystone Housing Impact Investors LP</a>
       <div class="meta">Accepted 21:30 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Rexford Industrial Realty, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1571283/000157128326000058/0001571283-26-000058-index.htm">Rexford Industrial Realty, Inc.</a>
       <div class="meta">Accepted 21:28 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="SS&amp;C Technologies Holdings Inc">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1402436/000119312526428977/0001193125-26-428977-index.htm">SS&amp;C Technologies Holdings Inc</a>
       <div class="meta">Accepted 21:24 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="BayCom Corp">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1730984/000173098426000081/0001730984-26-000081-index.htm">BayCom Corp</a>
       <div class="meta">Accepted 21:23 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="BOSTON BEER CO INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/949870/000119312526428973/0001193125-26-428973-index.htm">BOSTON BEER CO INC</a>
       <div class="meta">Accepted 21:23 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="CARPENTER TECHNOLOGY CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/17843/000001784326000049/0000017843-26-000049-index.htm">CARPENTER TECHNOLOGY CORP</a>
       <div class="meta">Accepted 21:19 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="SELECTIVE INSURANCE GROUP INC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/230557/000023055726000024/0000230557-26-000024-index.htm">SELECTIVE INSURANCE GROUP INC</a>
       <div class="meta">Accepted 21:18 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Five Point Holdings, LLC">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1574197/000157419726000032/0001574197-26-000032-index.htm">Five Point Holdings, LLC</a>
       <div class="meta">Accepted 21:18 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Forgent Power Solutions, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/2080126/000119312526428945/0001193125-26-428945-index.htm">Forgent Power Solutions, Inc.</a>
       <div class="meta">Accepted 21:17 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="ASSOCIATED BANC-CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/7789/000000778926000257/0000007789-26-000257-index.htm">ASSOCIATED BANC-CORP</a>
       <div class="meta">Accepted 21:17 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Enova International, Inc.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1529864/000119312526428941/0001193125-26-428941-index.htm">Enova International, Inc.</a>
       <div class="meta">Accepted 21:16 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Ameris Bancorp">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/351569/000035156926000156/0000351569-26-000156-index.htm">Ameris Bancorp</a>
       <div class="meta">Accepted 21:15 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="COLUMBIA BANKING SYSTEM, INC.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/887343/000088734326000184/0000887343-26-000184-index.htm">COLUMBIA BANKING SYSTEM, INC.</a>
       <div class="meta">Accepted 21:15 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="BYLINE BANCORP, INC.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1702750/000119312526428935/0001193125-26-428935-index.htm">BYLINE BANCORP, INC.</a>
       <div class="meta">Accepted 21:15 UK, Thu 22 Oct</div>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="CHEMUNG FINANCIAL CORP">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/763563/000117184326006779/0001171843-26-006779-index.htm">CHEMUNG FINANCIAL CORP</a>
       <div class="meta">Accepted 21:15 UK, Thu 22 Oct</div>
@@ -1736,7 +1755,7 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2026/11_sched.
   <p class="note">These are 10-Q, 10-K, and 8-K Item 2.02 filings already accepted on EDGAR for Fri 23 Oct. EDGAR does not publish a calendar of results still to come, and this page does not show one.</p>
   
     
-    <article class="filing">
+    <article class="filing" data-sec-company="FLAGSTAR BANK, NATIONAL ASSOCIATION">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/910073/000091007326000080/0000910073-26-000080-index.htm">FLAGSTAR BANK, NATIONAL ASSOCIATION</a>
       <div class="meta">Accepted 11:03 UK, Fri 23 Oct</div>
@@ -1744,7 +1763,7 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2026/11_sched.
       <p class="note">Items: 2.02 results, 7.01 Regulation FD disclosure, 9.01 financial statements and exhibits.</p>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="Primis Financial Corp.">
       <span class="tag">8-K</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1325670/000110465926118258/0001104659-26-118258-index.htm">Primis Financial Corp.</a>
       <div class="meta">Accepted 11:02 UK, Fri 23 Oct</div>
@@ -1752,7 +1771,7 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2026/11_sched.
       <p class="note">Items: 2.02 results, 7.01 Regulation FD disclosure, 8.01 other event, 9.01 financial statements and exhibits.</p>
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="OMNICOM GROUP INC.">
       <span class="tag">10-Q</span>
       <a href="https://www.sec.gov/Archives/edgar/data/29989/000002998926000026/0000029989-26-000026-index.htm">OMNICOM GROUP INC.</a>
       <div class="meta">Accepted 01:54 UK, Fri 23 Oct</div>
@@ -1760,7 +1779,7 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2026/11_sched.
       
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="RingCentral, Inc.">
       <span class="tag">10-Q</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1384905/000138490526000061/0001384905-26-000061-index.htm">RingCentral, Inc.</a>
       <div class="meta">Accepted 00:52 UK, Fri 23 Oct</div>
@@ -1768,7 +1787,7 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2026/11_sched.
       
     </article>
     
-    <article class="filing">
+    <article class="filing" data-sec-company="First American Financial Corp">
       <span class="tag">10-Q</span>
       <a href="https://www.sec.gov/Archives/edgar/data/1472787/000119312526429203/0001193125-26-429203-index.htm">First American Financial Corp</a>
       <div class="meta">Accepted 00:35 UK, Fri 23 Oct</div>
@@ -1778,6 +1797,123 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2026/11_sched.
     
   
 </details>
+
+<div class="my-companies" id="my-companies" data-region="us" hidden>
+  <h2 id="my-companies-title">My companies</h2>
+  <label for="my-companies-input">Company names or tickers, separated by commas</label>
+  <div class="my-companies-row">
+    <input id="my-companies-input" type="text" maxlength="200" autocomplete="off" placeholder="For example AFLAC, Conduent">
+    <button type="button" class="btn" id="my-companies-save">Show my companies</button>
+    <button type="button" class="btn" id="my-companies-clear">Clear</button>
+  </div>
+  <label class="my-companies-first"><input type="checkbox" id="my-companies-first" checked> Show matching filings first</label>
+  <p class="note" id="my-companies-status" aria-live="polite"></p>
+  <p class="note">Saved on this device only. Nothing is sent anywhere, and no cookies are used.</p>
+</div>
+<script>
+(function () {
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", start);
+  } else {
+    start();
+  }
+  function start() {
+  var KEY = "scouteye-my-companies";
+  var box = document.getElementById("my-companies");
+  if (!box) return;
+  var input = document.getElementById("my-companies-input");
+  var first = document.getElementById("my-companies-first");
+  var status = document.getElementById("my-companies-status");
+  var rows = Array.prototype.slice.call(document.querySelectorAll("article.filing[data-sec-company]"));
+  if (!rows.length) return;
+  var marks = rows.map(function (row) {
+    var mark = document.createComment("my-companies-place");
+    row.parentNode.insertBefore(mark, row);
+    return mark;
+  });
+  function read() {
+    try {
+      var raw = window.localStorage.getItem(KEY);
+      return raw ? JSON.parse(raw) : null;
+    } catch (e) { return null; }
+  }
+  function write(value) {
+    try {
+      if (value) window.localStorage.setItem(KEY, JSON.stringify(value));
+      else window.localStorage.removeItem(KEY);
+    } catch (e) {}
+  }
+  function terms(text) {
+    return String(text || "").split(",").map(function (t) { return t.trim().toLowerCase(); }).filter(Boolean);
+  }
+  function restore() {
+    marks.forEach(function (mark, i) {
+      if (mark.parentNode) mark.parentNode.insertBefore(rows[i], mark.nextSibling);
+    });
+  }
+  function apply(list, showFirst) {
+    restore();
+    var matched = 0;
+    rows.forEach(function (row) {
+      var name = (row.getAttribute("data-sec-company") || "").toLowerCase();
+      var hit = list.some(function (t) { return name.indexOf(t) >= 0; });
+      row.classList.toggle("my-company", hit);
+      if (hit) {
+        matched++;
+        if (!row.querySelector(".my-company-tag")) {
+          var tag = document.createElement("span");
+          tag.className = "my-company-tag";
+          tag.textContent = "My companies";
+          row.insertBefore(tag, row.firstChild);
+        }
+      } else {
+        var old = row.querySelector(".my-company-tag");
+        if (old) old.parentNode.removeChild(old);
+      }
+    });
+    if (showFirst && list.length) {
+      var groups = [];
+      rows.forEach(function (row) {
+        if (groups.indexOf(row.parentNode) < 0) groups.push(row.parentNode);
+      });
+      groups.forEach(function (parent) {
+        var kids = Array.prototype.slice.call(parent.children);
+      var filings = kids.filter(function (child) { return child.tagName === "ARTICLE" && child.classList.contains("filing"); });
+      if (!filings.length) return;
+      var anchor = filings[0];
+      var mine = filings.filter(function (child) { return child.classList.contains("my-company"); });
+      mine.forEach(function (row) { parent.insertBefore(row, anchor); });
+      });
+    }
+    if (!list.length) status.textContent = "";
+    else if (matched === 0) status.textContent = "No SEC filing on this page matches " + list.join(", ") + ".";
+    else status.textContent = matched + (matched === 1 ? " SEC filing row matches " : " SEC filing rows match ") + list.join(", ") + ".";
+  }
+  var saved = read();
+  if (saved && saved.terms) {
+    input.value = saved.terms;
+    first.checked = saved.first !== false;
+  }
+  apply(terms(input.value), first.checked);
+  function save() {
+    var list = terms(input.value);
+    if (list.length) write({ terms: input.value, first: first.checked });
+    else write(null);
+    apply(list, first.checked);
+  }
+  document.getElementById("my-companies-save").addEventListener("click", save);
+  input.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); save(); } });
+  input.addEventListener("change", save);
+  first.addEventListener("change", save);
+  document.getElementById("my-companies-clear").addEventListener("click", function () {
+    input.value = "";
+    write(null);
+    apply([], first.checked);
+  });
+  box.hidden = false;
+  }
+})();
+</script>
 
 <details class="fold" id="sec-filings" data-region="us">
   <summary>SEC filings</summary>
@@ -2079,7 +2215,7 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2026/11_sched.
     <p class="fazier"><a href="https://fazier.com" target="_blank" rel="noopener"><img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light" width=120 alt="Fazier badge" /></a></p>
   </footer>
 </main>
-<script src="/Scouteye/static/widgets.js?v=1798827017" defer></script>
+<script src="/Scouteye/static/widgets.js?v=1798834440" defer></script>
 <script>
   function tick() {
     var uk = document.getElementById("uk-clock");
@@ -2226,6 +2362,13 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2026/11_sched.
       button.textContent = opening ? "Show fewer" : button.getAttribute("data-label");
     });
   });
+</script>
+<script>
+  if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register((document.getElementById("sw-src") || {}).href || "/sw.js").catch(function () {});
+    });
+  }
 </script>
 <script data-goatcounter="https://scouteye.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
