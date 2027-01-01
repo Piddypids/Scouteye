@@ -30,9 +30,11 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:type" content="image/png">
-  <meta property="og:image:alt" content="ScoutEye edition card. General market information only.">
+  <meta property="og:image:alt" content="ScoutEye edition card. Info only, not advice.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://piddypids.github.io/Scouteye/og/latest.png">
+  <meta name="twitter:image:alt" content="ScoutEye edition card. Info only, not advice.">
+  <meta property="og:site_name" content="ScoutEye">
   
   <meta name="twitter:title" content="Before the US open, Fri 1 Jan: 24 SEC filings overnight, US markets closed for New Year&#39;s Day · ScoutEye">
   <meta name="twitter:description" content="24 SEC filings overnight. 4 are current reports. 20 other notable filings were accepted in the same window. US markets closed for New Year&#39;s Day.">
@@ -59,8 +61,13 @@
     .point-h{margin:0;font-weight:700}
     .point-d{margin:4px 0 0;color:var(--soft)}
   </style>
-  <link rel="stylesheet" href="/Scouteye/static/style.css?v=1798810377">
+  <link rel="stylesheet" href="/Scouteye/static/style.css?v=1798816045">
   <script>
+    try {
+      if (localStorage.getItem("scouteye-reading") === "easy") {
+        document.documentElement.setAttribute("data-reading", "easy");
+      }
+    } catch (e) {}
     try {
       var savedTheme = localStorage.getItem("scouteye-theme");
       if (savedTheme === "light" || savedTheme === "dark") {
@@ -79,9 +86,9 @@
     </a>
     
     <span class="pill"><span class="dot tone-red"></span>US market closed · US holiday — New Year&#39;s Day</span>
-    <span class="count" id="session-count"><span class="count-text">Next US open: Mon 14:30 UK · in 3d 0h</span></span>
+    <span class="count" id="session-count"><span class="count-text">Next US open: Mon 14:30 UK · in 2d 23h</span></span>
     
-    <span class="count release-count" id="release-count"><span class="count-text">Next release: JOLTS · Tue 15:00 UK · in 4d 1h</span></span>
+    <span class="count release-count" id="release-count"><span class="count-text">Next release: JOLTS · Tue 15:00 UK · in 3d 23h</span></span>
     
     <span class="sp"></span>
     <nav aria-label="Sections">
@@ -96,16 +103,17 @@
       <a href="/Scouteye/about/" >About</a>
     </nav>
     <button class="btn theme" id="theme" type="button" aria-pressed="false" aria-label="Switch light or dark">Light or dark</button>
+    <button class="btn theme reading-toggle" id="reading" type="button" aria-pressed="false">Easy reading</button>
     
     <a class="coffee" href="https://paypal.me/Pidwell">☕ <span>Buy me a coffee</span></a>
     
   </div>
-  <script type="application/json" id="session-count-data">[{"at": "2027-01-04T09:30:00-05:00", "mode": "next_open", "uk": "Mon 14:30 UK", "until": "2027-01-04T05:00:00+00:00"}, {"at": "2027-01-04T09:30:00-05:00", "mode": "until_open", "uk": "Mon 14:30 UK", "until": "2027-01-04T14:30:00+00:00"}, {"at": "2027-01-04T16:00:00-05:00", "mode": "until_close", "uk": "Mon 21:00 UK", "until": "2027-01-04T21:00:00+00:00"}, {"at": "2027-01-05T09:30:00-05:00", "mode": "next_open", "uk": "Tue 14:30 UK", "until": "2027-01-05T05:00:00+00:00"}, {"at": "2027-01-05T09:30:00-05:00", "mode": "until_open", "uk": "Tue 14:30 UK", "until": "2027-01-05T14:30:00+00:00"}, {"at": "2027-01-05T16:00:00-05:00", "mode": "until_close", "uk": "Tue 21:00 UK", "until": "2027-01-05T21:00:00+00:00"}, {"at": "2027-01-06T09:30:00-05:00", "mode": "next_open", "uk": "Wed 14:30 UK", "until": "2027-01-06T05:00:00+00:00"}, {"at": "2027-01-06T09:30:00-05:00", "mode": "until_open", "uk": "Wed 14:30 UK", "until": "2027-01-06T14:30:00+00:00"}, {"at": "2027-01-06T16:00:00-05:00", "mode": "until_close", "uk": "Wed 21:00 UK", "until": "2027-01-06T21:00:00+00:00"}, {"at": "2027-01-07T09:30:00-05:00", "mode": "next_open", "uk": "Thu 14:30 UK", "until": "2027-01-07T05:00:00+00:00"}, {"at": "2027-01-07T09:30:00-05:00", "mode": "until_open", "uk": "Thu 14:30 UK", "until": "2027-01-07T14:30:00+00:00"}, {"at": "2027-01-07T16:00:00-05:00", "mode": "until_close", "uk": "Thu 21:00 UK", "until": "2027-01-07T21:00:00+00:00"}, {"at": "2027-01-08T09:30:00-05:00", "mode": "next_open", "uk": "Fri 14:30 UK", "until": "2027-01-08T05:00:00+00:00"}, {"at": "2027-01-08T09:30:00-05:00", "mode": "until_open", "uk": "Fri 14:30 UK", "until": "2027-01-08T14:30:00+00:00"}, {"at": "2027-01-08T16:00:00-05:00", "mode": "until_close", "uk": "Fri 21:00 UK", "until": "2027-01-08T21:00:00+00:00"}, {"at": "2027-01-11T09:30:00-05:00", "mode": "next_open", "uk": "Mon 14:30 UK", "until": "2027-01-11T05:00:00+00:00"}, {"at": "2027-01-11T09:30:00-05:00", "mode": "until_open", "uk": "Mon 14:30 UK", "until": "2027-01-11T14:30:00+00:00"}, {"at": "2027-01-11T16:00:00-05:00", "mode": "until_close", "uk": "Mon 21:00 UK", "until": "2027-01-11T21:00:00+00:00"}, {"at": "2027-01-12T09:30:00-05:00", "mode": "next_open", "uk": "Tue 14:30 UK", "until": "2027-01-12T05:00:00+00:00"}, {"at": "2027-01-12T09:30:00-05:00", "mode": "until_open", "uk": "Tue 14:30 UK", "until": "2027-01-12T14:30:00+00:00"}, {"at": "2027-01-12T16:00:00-05:00", "mode": "until_close", "uk": "Tue 21:00 UK", "until": "2027-01-12T21:00:00+00:00"}, {"at": "2027-01-13T09:30:00-05:00", "mode": "next_open", "uk": "Wed 14:30 UK", "until": "2027-01-13T05:00:00+00:00"}, {"at": "2027-01-13T09:30:00-05:00", "mode": "until_open", "uk": "Wed 14:30 UK", "until": "2027-01-13T14:30:00+00:00"}, {"at": "2027-01-13T16:00:00-05:00", "mode": "until_close", "uk": "Wed 21:00 UK", "until": "2027-01-13T21:00:00+00:00"}, {"at": "2027-01-14T09:30:00-05:00", "mode": "next_open", "uk": "Thu 14:30 UK", "until": "2027-01-14T05:00:00+00:00"}, {"at": "2027-01-14T09:30:00-05:00", "mode": "until_open", "uk": "Thu 14:30 UK", "until": "2027-01-14T14:30:00+00:00"}, {"at": "2027-01-14T16:00:00-05:00", "mode": "until_close", "uk": "Thu 21:00 UK", "until": "2027-01-14T21:00:00+00:00"}, {"at": "2027-01-15T09:30:00-05:00", "mode": "next_open", "uk": "Fri 14:30 UK", "until": "2027-01-15T05:00:00+00:00"}, {"at": "2027-01-15T09:30:00-05:00", "mode": "until_open", "uk": "Fri 14:30 UK", "until": "2027-01-15T13:33:00+00:00"}]</script>
+  <script type="application/json" id="session-count-data">[{"at": "2027-01-04T09:30:00-05:00", "mode": "next_open", "uk": "Mon 14:30 UK", "until": "2027-01-04T05:00:00+00:00"}, {"at": "2027-01-04T09:30:00-05:00", "mode": "until_open", "uk": "Mon 14:30 UK", "until": "2027-01-04T14:30:00+00:00"}, {"at": "2027-01-04T16:00:00-05:00", "mode": "until_close", "uk": "Mon 21:00 UK", "until": "2027-01-04T21:00:00+00:00"}, {"at": "2027-01-05T09:30:00-05:00", "mode": "next_open", "uk": "Tue 14:30 UK", "until": "2027-01-05T05:00:00+00:00"}, {"at": "2027-01-05T09:30:00-05:00", "mode": "until_open", "uk": "Tue 14:30 UK", "until": "2027-01-05T14:30:00+00:00"}, {"at": "2027-01-05T16:00:00-05:00", "mode": "until_close", "uk": "Tue 21:00 UK", "until": "2027-01-05T21:00:00+00:00"}, {"at": "2027-01-06T09:30:00-05:00", "mode": "next_open", "uk": "Wed 14:30 UK", "until": "2027-01-06T05:00:00+00:00"}, {"at": "2027-01-06T09:30:00-05:00", "mode": "until_open", "uk": "Wed 14:30 UK", "until": "2027-01-06T14:30:00+00:00"}, {"at": "2027-01-06T16:00:00-05:00", "mode": "until_close", "uk": "Wed 21:00 UK", "until": "2027-01-06T21:00:00+00:00"}, {"at": "2027-01-07T09:30:00-05:00", "mode": "next_open", "uk": "Thu 14:30 UK", "until": "2027-01-07T05:00:00+00:00"}, {"at": "2027-01-07T09:30:00-05:00", "mode": "until_open", "uk": "Thu 14:30 UK", "until": "2027-01-07T14:30:00+00:00"}, {"at": "2027-01-07T16:00:00-05:00", "mode": "until_close", "uk": "Thu 21:00 UK", "until": "2027-01-07T21:00:00+00:00"}, {"at": "2027-01-08T09:30:00-05:00", "mode": "next_open", "uk": "Fri 14:30 UK", "until": "2027-01-08T05:00:00+00:00"}, {"at": "2027-01-08T09:30:00-05:00", "mode": "until_open", "uk": "Fri 14:30 UK", "until": "2027-01-08T14:30:00+00:00"}, {"at": "2027-01-08T16:00:00-05:00", "mode": "until_close", "uk": "Fri 21:00 UK", "until": "2027-01-08T21:00:00+00:00"}, {"at": "2027-01-11T09:30:00-05:00", "mode": "next_open", "uk": "Mon 14:30 UK", "until": "2027-01-11T05:00:00+00:00"}, {"at": "2027-01-11T09:30:00-05:00", "mode": "until_open", "uk": "Mon 14:30 UK", "until": "2027-01-11T14:30:00+00:00"}, {"at": "2027-01-11T16:00:00-05:00", "mode": "until_close", "uk": "Mon 21:00 UK", "until": "2027-01-11T21:00:00+00:00"}, {"at": "2027-01-12T09:30:00-05:00", "mode": "next_open", "uk": "Tue 14:30 UK", "until": "2027-01-12T05:00:00+00:00"}, {"at": "2027-01-12T09:30:00-05:00", "mode": "until_open", "uk": "Tue 14:30 UK", "until": "2027-01-12T14:30:00+00:00"}, {"at": "2027-01-12T16:00:00-05:00", "mode": "until_close", "uk": "Tue 21:00 UK", "until": "2027-01-12T21:00:00+00:00"}, {"at": "2027-01-13T09:30:00-05:00", "mode": "next_open", "uk": "Wed 14:30 UK", "until": "2027-01-13T05:00:00+00:00"}, {"at": "2027-01-13T09:30:00-05:00", "mode": "until_open", "uk": "Wed 14:30 UK", "until": "2027-01-13T14:30:00+00:00"}, {"at": "2027-01-13T16:00:00-05:00", "mode": "until_close", "uk": "Wed 21:00 UK", "until": "2027-01-13T21:00:00+00:00"}, {"at": "2027-01-14T09:30:00-05:00", "mode": "next_open", "uk": "Thu 14:30 UK", "until": "2027-01-14T05:00:00+00:00"}, {"at": "2027-01-14T09:30:00-05:00", "mode": "until_open", "uk": "Thu 14:30 UK", "until": "2027-01-14T14:30:00+00:00"}, {"at": "2027-01-14T16:00:00-05:00", "mode": "until_close", "uk": "Thu 21:00 UK", "until": "2027-01-14T21:00:00+00:00"}, {"at": "2027-01-15T09:30:00-05:00", "mode": "next_open", "uk": "Fri 14:30 UK", "until": "2027-01-15T05:00:00+00:00"}, {"at": "2027-01-15T09:30:00-05:00", "mode": "until_open", "uk": "Fri 14:30 UK", "until": "2027-01-15T14:30:00+00:00"}, {"at": "2027-01-15T16:00:00-05:00", "mode": "until_close", "uk": "Fri 21:00 UK", "until": "2027-01-15T15:07:00+00:00"}]</script>
   
-  <script type="application/json" id="pill-data">[{"detail": "US holiday \u2014 New Year\u0027s Day", "tone": "red", "until": "2027-01-02T05:00:00+00:00", "word": "US market closed"}, {"detail": "Weekend", "tone": "red", "until": "2027-01-04T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-04T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-04T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-04T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-05T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-05T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-05T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-05T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-05T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-06T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-06T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-06T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-06T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-06T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-07T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-07T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-07T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-07T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-07T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-08T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-08T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-08T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-08T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-08T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-09T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-09T05:00:00+00:00", "word": "US market closed"}, {"detail": "Weekend", "tone": "red", "until": "2027-01-11T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-11T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-11T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-11T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-12T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-12T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-12T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-12T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-12T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-13T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-13T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-13T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-13T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-13T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-14T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-14T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-14T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-14T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-14T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-15T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-15T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-15T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-15T13:33:00+00:00", "word": "US pre-market"}]</script>
+  <script type="application/json" id="pill-data">[{"detail": "US holiday \u2014 New Year\u0027s Day", "tone": "red", "until": "2027-01-02T05:00:00+00:00", "word": "US market closed"}, {"detail": "Weekend", "tone": "red", "until": "2027-01-04T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-04T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-04T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-04T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-05T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-05T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-05T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-05T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-05T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-06T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-06T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-06T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-06T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-06T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-07T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-07T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-07T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-07T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-07T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-08T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-08T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-08T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-08T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-08T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-09T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-09T05:00:00+00:00", "word": "US market closed"}, {"detail": "Weekend", "tone": "red", "until": "2027-01-11T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-11T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-11T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-11T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-12T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-12T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-12T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-12T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-12T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-13T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-13T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-13T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-13T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-13T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-14T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-14T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-14T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-14T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-14T21:00:00+00:00", "word": "US market open"}, {"detail": "After the cash close", "tone": "amber", "until": "2027-01-15T01:00:00+00:00", "word": "US after-hours"}, {"detail": "US cash session closed", "tone": "red", "until": "2027-01-15T05:00:00+00:00", "word": "US market closed"}, {"detail": "Before the pre-market session (04:00 ET)", "tone": "red", "until": "2027-01-15T09:00:00+00:00", "word": "US market closed"}, {"detail": "Before the US cash open (09:30 ET)", "tone": "amber", "until": "2027-01-15T14:30:00+00:00", "word": "US pre-market"}, {"detail": "US cash session open", "tone": "green", "until": "2027-01-15T15:07:00+00:00", "word": "US market open"}]</script>
   
   
-  <script type="application/json" id="release-count-data">{"at": "2027-01-05T15:00:00+00:00", "name": "JOLTS", "phrase": "Next release: JOLTS \u00b7 Tue 15:00 UK \u00b7 in\u00a04d\u00a01h", "remain": "4d 1h", "uk": "Tue 15:00 UK"}</script>
+  <script type="application/json" id="release-count-data">{"at": "2027-01-05T15:00:00+00:00", "name": "JOLTS", "phrase": "Next release: JOLTS \u00b7 Tue 15:00 UK \u00b7 in\u00a03d\u00a023h", "remain": "3d 23h", "uk": "Tue 15:00 UK"}</script>
   
 </header>
 
@@ -130,8 +138,8 @@
       
       <span class="tick"><span class="tick-k">UK CPI 12-month rate</span><span class="tick-v">3.6%</span></span>
       
-      <span class="tick"><span class="tick-k">London</span><span class="tick-v" id="uk-clock">13:33 UK</span></span>
-      <span class="tick"><span class="tick-k">New York</span><span class="tick-v" id="ny-clock">08:33 ET</span></span>
+      <span class="tick"><span class="tick-k">London</span><span class="tick-v" id="uk-clock">15:07 UK</span></span>
+      <span class="tick"><span class="tick-k">New York</span><span class="tick-v" id="ny-clock">10:07 ET</span></span>
     </div>
   </div>
 </div>
@@ -479,6 +487,563 @@
     <p class="meta">Source: <a href="https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd">Bureau of Economic Analysis</a>.</p>
   </div>
   
+</section>
+
+
+
+<section class="week-markets" id="treasury-auctions" data-region="us" aria-labelledby="treasury-auctions-title">
+  <h2 id="treasury-auctions-title">US Treasury auctions</h2>
+  <div class="card">
+    <h3>Upcoming auctions, Friday 1 January 2027 to Sunday 10 January 2027</h3>
+    
+    <div class="table-scroll desktop-table">
+    <table class="plain-table">
+      <thead><tr><th>Security</th><th>Announced</th><th>Auction date</th><th>Competitive bids close</th><th>Offering amount</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td>13-Week bill (reopening)</td>
+          <td>Thu 31 Dec</td>
+          <td>Mon 4 Jan</td>
+          <td>16:30 UK (11:30 AM New York)</td>
+          <td>$98 billion</td>
+        </tr>
+      
+        <tr>
+          <td>26-Week bill (reopening)</td>
+          <td>Thu 31 Dec</td>
+          <td>Mon 4 Jan</td>
+          <td>16:30 UK (11:30 AM New York)</td>
+          <td>$85 billion</td>
+        </tr>
+      
+        <tr>
+          <td>6-Week bill (reopening)</td>
+          <td>Thu 31 Dec</td>
+          <td>Tue 5 Jan</td>
+          <td>16:30 UK (11:30 AM New York)</td>
+          <td>$95 billion</td>
+        </tr>
+      
+        <tr>
+          <td>17-Week bill</td>
+          <td>Tue 5 Jan</td>
+          <td>Wed 6 Jan</td>
+          <td>Not yet announced</td>
+          <td>Not yet announced</td>
+        </tr>
+      
+        <tr>
+          <td>4-Week bill (reopening)</td>
+          <td>Tue 5 Jan</td>
+          <td>Thu 7 Jan</td>
+          <td>Not yet announced</td>
+          <td>Not yet announced</td>
+        </tr>
+      
+        <tr>
+          <td>8-Week bill (reopening)</td>
+          <td>Tue 5 Jan</td>
+          <td>Thu 7 Jan</td>
+          <td>Not yet announced</td>
+          <td>Not yet announced</td>
+        </tr>
+      
+      </tbody>
+    </table>
+    </div>
+    
+    <div class="mobile-rows">
+    
+      <div class="mrow">
+        <p class="mrow-title">13-Week bill (reopening)</p>
+        <p>Announced: Thu 31 Dec. Auction date: Mon 4 Jan.</p>
+        <p>Competitive bids close: 16:30 UK (11:30 AM New York).</p>
+        <p>Offering amount: $98 billion.</p>
+      </div>
+    
+      <div class="mrow">
+        <p class="mrow-title">26-Week bill (reopening)</p>
+        <p>Announced: Thu 31 Dec. Auction date: Mon 4 Jan.</p>
+        <p>Competitive bids close: 16:30 UK (11:30 AM New York).</p>
+        <p>Offering amount: $85 billion.</p>
+      </div>
+    
+      <div class="mrow">
+        <p class="mrow-title">6-Week bill (reopening)</p>
+        <p>Announced: Thu 31 Dec. Auction date: Tue 5 Jan.</p>
+        <p>Competitive bids close: 16:30 UK (11:30 AM New York).</p>
+        <p>Offering amount: $95 billion.</p>
+      </div>
+    
+      <div class="mrow">
+        <p class="mrow-title">17-Week bill</p>
+        <p>Announced: Tue 5 Jan. Auction date: Wed 6 Jan.</p>
+        <p>Competitive bids close: Not yet announced.</p>
+        <p>Offering amount: Not yet announced.</p>
+      </div>
+    
+      <div class="mrow">
+        <p class="mrow-title">4-Week bill (reopening)</p>
+        <p>Announced: Tue 5 Jan. Auction date: Thu 7 Jan.</p>
+        <p>Competitive bids close: Not yet announced.</p>
+        <p>Offering amount: Not yet announced.</p>
+      </div>
+    
+      <div class="mrow">
+        <p class="mrow-title">8-Week bill (reopening)</p>
+        <p>Announced: Tue 5 Jan. Auction date: Thu 7 Jan.</p>
+        <p>Competitive bids close: Not yet announced.</p>
+        <p>Offering amount: Not yet announced.</p>
+      </div>
+    
+    </div>
+    <p class="meta">Source: <a href="https://www.treasurydirect.gov/auctions/upcoming/">U.S. Department of the Treasury, TreasuryDirect</a>, upcoming auctions.</p>
+  </div>
+  <div class="card">
+    <h3>Recent results</h3>
+    
+    <div class="table-scroll desktop-table">
+    <table class="plain-table">
+      <thead><tr><th>Auction date</th><th>Security</th><th>Offering amount</th><th>Result</th><th>Bid-to-cover</th></tr></thead>
+      <tbody>
+      
+        <tr>
+          <td>Thu 31 Dec, closed 15:00 UK</td>
+          <td>4-Week bill (reopening)</td>
+          <td>$90 billion</td>
+          <td>4.180% high discount rate; 4.252% investment rate</td>
+          <td>2.99</td>
+        </tr>
+      
+        <tr>
+          <td>Thu 31 Dec, closed 15:00 UK</td>
+          <td>8-Week bill (reopening)</td>
+          <td>$95 billion</td>
+          <td>4.290% high discount rate; 4.379% investment rate</td>
+          <td>2.73</td>
+        </tr>
+      
+        <tr>
+          <td>Wed 30 Dec, closed 16:30 UK</td>
+          <td>17-Week bill</td>
+          <td>$75 billion</td>
+          <td>4.430% high discount rate; 4.558% investment rate</td>
+          <td>3.15</td>
+        </tr>
+      
+        <tr>
+          <td>Tue 29 Dec, closed 16:30 UK</td>
+          <td>6-Week bill (reopening)</td>
+          <td>$90 billion</td>
+          <td>4.240% high discount rate; 4.320% investment rate</td>
+          <td>2.84</td>
+        </tr>
+      
+        <tr>
+          <td>Tue 29 Dec, closed 18:00 UK</td>
+          <td>7-Year note</td>
+          <td>$44 billion</td>
+          <td>4.985% high yield</td>
+          <td>2.30</td>
+        </tr>
+      
+        <tr>
+          <td>Mon 28 Dec, closed 18:00 UK</td>
+          <td>13-Week bill (reopening)</td>
+          <td>$95 billion</td>
+          <td>4.365% high discount rate; 4.475% investment rate</td>
+          <td>2.92</td>
+        </tr>
+      
+        <tr>
+          <td>Mon 28 Dec, closed 16:30 UK</td>
+          <td>2-Year note</td>
+          <td>$69 billion</td>
+          <td>4.864% high yield</td>
+          <td>2.47</td>
+        </tr>
+      
+        <tr>
+          <td>Mon 28 Dec, closed 16:30 UK</td>
+          <td>26-Week bill</td>
+          <td>$82 billion</td>
+          <td>4.510% high discount rate; 4.679% investment rate</td>
+          <td>3.02</td>
+        </tr>
+      
+        <tr>
+          <td>Mon 28 Dec, closed 18:00 UK</td>
+          <td>5-Year note</td>
+          <td>$70 billion</td>
+          <td>4.888% high yield</td>
+          <td>2.26</td>
+        </tr>
+      
+        <tr>
+          <td>Thu 24 Dec, closed 15:00 UK</td>
+          <td>4-Week bill (reopening)</td>
+          <td>$90 billion</td>
+          <td>4.165% high discount rate; 4.237% investment rate</td>
+          <td>2.89</td>
+        </tr>
+      
+        <tr>
+          <td>Thu 24 Dec, closed 15:00 UK</td>
+          <td>8-Week bill (reopening)</td>
+          <td>$95 billion</td>
+          <td>4.295% high discount rate; 4.384% investment rate</td>
+          <td>3.07</td>
+        </tr>
+      
+        <tr>
+          <td>Wed 23 Dec, closed 16:30 UK</td>
+          <td>17-Week bill</td>
+          <td>$75 billion</td>
+          <td>4.435% high discount rate; 4.563% investment rate</td>
+          <td>2.96</td>
+        </tr>
+      
+        <tr>
+          <td>Wed 23 Dec, closed 16:30 UK</td>
+          <td>2-Year note (reopening, 1-Year 10-Month left), floating rate</td>
+          <td>$28 billion</td>
+          <td>0.075% high discount margin</td>
+          <td>2.84</td>
+        </tr>
+      
+        <tr>
+          <td>Wed 23 Dec, closed 18:00 UK</td>
+          <td>5-Year note (reopening, 4-Year 10-Month left)</td>
+          <td>$24 billion</td>
+          <td>2.712% high yield</td>
+          <td>2.62</td>
+        </tr>
+      
+      </tbody>
+    </table>
+    </div>
+    <div class="mobile-rows">
+    
+      <div class="mrow">
+        <p class="mrow-title">4-Week bill (reopening)</p>
+        <p>Auction date: Thu 31 Dec, closed 15:00 UK. Offering amount: $90 billion.</p>
+        <p>Result: 4.180% high discount rate; 4.252% investment rate.</p>
+        <p>Bid-to-cover: 2.99.</p>
+      </div>
+    
+      <div class="mrow">
+        <p class="mrow-title">8-Week bill (reopening)</p>
+        <p>Auction date: Thu 31 Dec, closed 15:00 UK. Offering amount: $95 billion.</p>
+        <p>Result: 4.290% high discount rate; 4.379% investment rate.</p>
+        <p>Bid-to-cover: 2.73.</p>
+      </div>
+    
+      <div class="mrow">
+        <p class="mrow-title">17-Week bill</p>
+        <p>Auction date: Wed 30 Dec, closed 16:30 UK. Offering amount: $75 billion.</p>
+        <p>Result: 4.430% high discount rate; 4.558% investment rate.</p>
+        <p>Bid-to-cover: 3.15.</p>
+      </div>
+    
+      <div class="mrow">
+        <p class="mrow-title">6-Week bill (reopening)</p>
+        <p>Auction date: Tue 29 Dec, closed 16:30 UK. Offering amount: $90 billion.</p>
+        <p>Result: 4.240% high discount rate; 4.320% investment rate.</p>
+        <p>Bid-to-cover: 2.84.</p>
+      </div>
+    
+      <div class="mrow">
+        <p class="mrow-title">7-Year note</p>
+        <p>Auction date: Tue 29 Dec, closed 18:00 UK. Offering amount: $44 billion.</p>
+        <p>Result: 4.985% high yield.</p>
+        <p>Bid-to-cover: 2.30.</p>
+      </div>
+    
+      <div class="mrow">
+        <p class="mrow-title">13-Week bill (reopening)</p>
+        <p>Auction date: Mon 28 Dec, closed 18:00 UK. Offering amount: $95 billion.</p>
+        <p>Result: 4.365% high discount rate; 4.475% investment rate.</p>
+        <p>Bid-to-cover: 2.92.</p>
+      </div>
+    
+      <div class="mrow">
+        <p class="mrow-title">2-Year note</p>
+        <p>Auction date: Mon 28 Dec, closed 16:30 UK. Offering amount: $69 billion.</p>
+        <p>Result: 4.864% high yield.</p>
+        <p>Bid-to-cover: 2.47.</p>
+      </div>
+    
+      <div class="mrow">
+        <p class="mrow-title">26-Week bill</p>
+        <p>Auction date: Mon 28 Dec, closed 16:30 UK. Offering amount: $82 billion.</p>
+        <p>Result: 4.510% high discount rate; 4.679% investment rate.</p>
+        <p>Bid-to-cover: 3.02.</p>
+      </div>
+    
+      <div class="mrow">
+        <p class="mrow-title">5-Year note</p>
+        <p>Auction date: Mon 28 Dec, closed 18:00 UK. Offering amount: $70 billion.</p>
+        <p>Result: 4.888% high yield.</p>
+        <p>Bid-to-cover: 2.26.</p>
+      </div>
+    
+      <div class="mrow">
+        <p class="mrow-title">4-Week bill (reopening)</p>
+        <p>Auction date: Thu 24 Dec, closed 15:00 UK. Offering amount: $90 billion.</p>
+        <p>Result: 4.165% high discount rate; 4.237% investment rate.</p>
+        <p>Bid-to-cover: 2.89.</p>
+      </div>
+    
+      <div class="mrow">
+        <p class="mrow-title">8-Week bill (reopening)</p>
+        <p>Auction date: Thu 24 Dec, closed 15:00 UK. Offering amount: $95 billion.</p>
+        <p>Result: 4.295% high discount rate; 4.384% investment rate.</p>
+        <p>Bid-to-cover: 3.07.</p>
+      </div>
+    
+      <div class="mrow">
+        <p class="mrow-title">17-Week bill</p>
+        <p>Auction date: Wed 23 Dec, closed 16:30 UK. Offering amount: $75 billion.</p>
+        <p>Result: 4.435% high discount rate; 4.563% investment rate.</p>
+        <p>Bid-to-cover: 2.96.</p>
+      </div>
+    
+      <div class="mrow">
+        <p class="mrow-title">2-Year note (reopening, 1-Year 10-Month left), floating rate</p>
+        <p>Auction date: Wed 23 Dec, closed 16:30 UK. Offering amount: $28 billion.</p>
+        <p>Result: 0.075% high discount margin.</p>
+        <p>Bid-to-cover: 2.84.</p>
+      </div>
+    
+      <div class="mrow">
+        <p class="mrow-title">5-Year note (reopening, 4-Year 10-Month left)</p>
+        <p>Auction date: Wed 23 Dec, closed 18:00 UK. Offering amount: $24 billion.</p>
+        <p>Result: 2.712% high yield.</p>
+        <p>Bid-to-cover: 2.62.</p>
+      </div>
+    
+    </div>
+    <p class="note">Bills are sold at a discount, so Treasury reports a high discount rate for them, and the investment rate, which puts that discount on the same basis as a yield. Notes and bonds have a high yield. Floating rate notes have a high discount margin.</p>
+    
+    <p class="meta">Source: <a href="https://www.treasurydirect.gov/auctions/auction-query/">U.S. Department of the Treasury, TreasuryDirect</a>, auction results. US government work, public domain.</p>
+  </div>
+</section>
+
+
+
+<section class="week-markets" id="cot-positions" aria-labelledby="cot-title">
+  <h2 id="cot-title">Commitments of Traders</h2>
+  <div class="card">
+    <p class="meta">Report date Monday 28 December 2026 (positions held on that date). Legacy report, futures only.</p>
+    <p class="note">What this is: each week the CFTC publishes how many futures contracts were held open on the report date, usually a Tuesday, split by type of trader. Non-commercial traders are mostly funds and other large traders. Commercial traders mostly use futures to manage price risk in their business. Long means contracts bought, short means contracts sold. Net is long minus short, worked out by ScoutEye. The change is the difference from the previous weekly report, as published by the CFTC. Figures are numbers of contracts.</p>
+    <div class="table-scroll desktop-table">
+    <table class="plain-table cot-table">
+      <thead>
+        <tr><th>Market</th><th>Trader category</th><th>Long</th><th>Short</th><th>Net</th><th>Change in long</th><th>Change in short</th><th>Change in net</th></tr>
+      </thead>
+      <tbody>
+      
+        <tr>
+          <td rowspan="2">S&amp;P 500 E-mini (CME)<br><span class="meta">Open interest 1,874,501 (change +859)</span></td>
+          <td>Non-commercial</td>
+          <td>240,213</td>
+          <td>382,876</td>
+          <td>−142,663</td>
+          <td>−16,649</td>
+          <td>+13,863</td>
+          <td>−30,512</td>
+        </tr>
+        <tr>
+          <td>Commercial</td>
+          <td>1,356,255</td>
+          <td>1,335,480</td>
+          <td>+20,775</td>
+          <td>+8,142</td>
+          <td>−10,795</td>
+          <td>+18,937</td>
+        </tr>
+      
+        <tr>
+          <td rowspan="2">10-year Treasury note (CBOT)<br><span class="meta">Open interest 6,284,659 (change −16,049)</span></td>
+          <td>Non-commercial</td>
+          <td>857,581</td>
+          <td>1,662,064</td>
+          <td>−804,483</td>
+          <td>−96,204</td>
+          <td>−24,927</td>
+          <td>−71,277</td>
+        </tr>
+        <tr>
+          <td>Commercial</td>
+          <td>4,832,484</td>
+          <td>4,135,182</td>
+          <td>+697,302</td>
+          <td>+35,712</td>
+          <td>−36,599</td>
+          <td>+72,311</td>
+        </tr>
+      
+        <tr>
+          <td rowspan="2">Euro (CME)<br><span class="meta">Open interest 858,051 (change +8,200)</span></td>
+          <td>Non-commercial</td>
+          <td>223,148</td>
+          <td>308,827</td>
+          <td>−85,679</td>
+          <td>+3,706</td>
+          <td>+6,306</td>
+          <td>−2,600</td>
+        </tr>
+        <tr>
+          <td>Commercial</td>
+          <td>502,727</td>
+          <td>459,941</td>
+          <td>+42,786</td>
+          <td>+1,071</td>
+          <td>+631</td>
+          <td>+440</td>
+        </tr>
+      
+        <tr>
+          <td rowspan="2">British pound (CME)<br><span class="meta">Open interest 248,525 (change −5,199)</span></td>
+          <td>Non-commercial</td>
+          <td>92,428</td>
+          <td>100,865</td>
+          <td>−8,437</td>
+          <td>−271</td>
+          <td>−12,772</td>
+          <td>+12,501</td>
+        </tr>
+        <tr>
+          <td>Commercial</td>
+          <td>131,375</td>
+          <td>107,217</td>
+          <td>+24,158</td>
+          <td>−3,452</td>
+          <td>+8,153</td>
+          <td>−11,605</td>
+        </tr>
+      
+        <tr>
+          <td rowspan="2">Gold (COMEX)<br><span class="meta">Open interest 370,175 (change −543)</span></td>
+          <td>Non-commercial</td>
+          <td>211,767</td>
+          <td>45,708</td>
+          <td>+166,059</td>
+          <td>−7,749</td>
+          <td>−3,995</td>
+          <td>−3,754</td>
+        </tr>
+        <tr>
+          <td>Commercial</td>
+          <td>56,770</td>
+          <td>246,755</td>
+          <td>−189,985</td>
+          <td>+3,095</td>
+          <td>+883</td>
+          <td>+2,212</td>
+        </tr>
+      
+        <tr>
+          <td rowspan="2">WTI crude oil (NYMEX)<br><span class="meta">Open interest 192,575 (change +2,047)</span></td>
+          <td>Non-commercial</td>
+          <td>51,938</td>
+          <td>20,459</td>
+          <td>+31,479</td>
+          <td>+558</td>
+          <td>+88</td>
+          <td>+470</td>
+        </tr>
+        <tr>
+          <td>Commercial</td>
+          <td>104,905</td>
+          <td>120,400</td>
+          <td>−15,495</td>
+          <td>+1,346</td>
+          <td>+6,056</td>
+          <td>−4,710</td>
+        </tr>
+      
+      </tbody>
+    </table>
+    </div>
+    <div class="mobile-rows">
+    
+      <div class="mrow">
+        <p class="mrow-title">S&amp;P 500 E-mini (CME)</p>
+        <p class="meta">Open interest 1,874,501 (change +859)</p>
+        
+        <p><strong>Non-commercial:</strong> long 240,213, short 382,876, net −142,663.</p>
+        <p class="meta">Change from the previous report: long −16,649, short +13,863, net −30,512.</p>
+        
+        <p><strong>Commercial:</strong> long 1,356,255, short 1,335,480, net +20,775.</p>
+        <p class="meta">Change from the previous report: long +8,142, short −10,795, net +18,937.</p>
+        
+      </div>
+    
+      <div class="mrow">
+        <p class="mrow-title">10-year Treasury note (CBOT)</p>
+        <p class="meta">Open interest 6,284,659 (change −16,049)</p>
+        
+        <p><strong>Non-commercial:</strong> long 857,581, short 1,662,064, net −804,483.</p>
+        <p class="meta">Change from the previous report: long −96,204, short −24,927, net −71,277.</p>
+        
+        <p><strong>Commercial:</strong> long 4,832,484, short 4,135,182, net +697,302.</p>
+        <p class="meta">Change from the previous report: long +35,712, short −36,599, net +72,311.</p>
+        
+      </div>
+    
+      <div class="mrow">
+        <p class="mrow-title">Euro (CME)</p>
+        <p class="meta">Open interest 858,051 (change +8,200)</p>
+        
+        <p><strong>Non-commercial:</strong> long 223,148, short 308,827, net −85,679.</p>
+        <p class="meta">Change from the previous report: long +3,706, short +6,306, net −2,600.</p>
+        
+        <p><strong>Commercial:</strong> long 502,727, short 459,941, net +42,786.</p>
+        <p class="meta">Change from the previous report: long +1,071, short +631, net +440.</p>
+        
+      </div>
+    
+      <div class="mrow">
+        <p class="mrow-title">British pound (CME)</p>
+        <p class="meta">Open interest 248,525 (change −5,199)</p>
+        
+        <p><strong>Non-commercial:</strong> long 92,428, short 100,865, net −8,437.</p>
+        <p class="meta">Change from the previous report: long −271, short −12,772, net +12,501.</p>
+        
+        <p><strong>Commercial:</strong> long 131,375, short 107,217, net +24,158.</p>
+        <p class="meta">Change from the previous report: long −3,452, short +8,153, net −11,605.</p>
+        
+      </div>
+    
+      <div class="mrow">
+        <p class="mrow-title">Gold (COMEX)</p>
+        <p class="meta">Open interest 370,175 (change −543)</p>
+        
+        <p><strong>Non-commercial:</strong> long 211,767, short 45,708, net +166,059.</p>
+        <p class="meta">Change from the previous report: long −7,749, short −3,995, net −3,754.</p>
+        
+        <p><strong>Commercial:</strong> long 56,770, short 246,755, net −189,985.</p>
+        <p class="meta">Change from the previous report: long +3,095, short +883, net +2,212.</p>
+        
+      </div>
+    
+      <div class="mrow">
+        <p class="mrow-title">WTI crude oil (NYMEX)</p>
+        <p class="meta">Open interest 192,575 (change +2,047)</p>
+        
+        <p><strong>Non-commercial:</strong> long 51,938, short 20,459, net +31,479.</p>
+        <p class="meta">Change from the previous report: long +558, short +88, net +470.</p>
+        
+        <p><strong>Commercial:</strong> long 104,905, short 120,400, net −15,495.</p>
+        <p class="meta">Change from the previous report: long +1,346, short +6,056, net −4,710.</p>
+        
+      </div>
+    
+    </div>
+    <p class="meta">Source: <a href="https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm">U.S. Commodity Futures Trading Commission (CFTC)</a>. US government work, public domain.</p>
+  </div>
 </section>
 
 
@@ -2007,7 +2572,7 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2027/01_sched.
       <label for="website">Website</label>
       <input id="website" name="website" tabindex="-1" autocomplete="off">
     </div>
-    <input type="hidden" name="opened" value="1798810391">
+    <input type="hidden" name="opened" value="1798816061">
     <label for="message">Message</label>
     <textarea id="message" name="message" maxlength="2000" required></textarea>
     <button type="submit">Send</button>
@@ -2096,7 +2661,7 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2027/01_sched.
     <p class="fazier"><a href="https://fazier.com" target="_blank" rel="noopener"><img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light" width=120 alt="Fazier badge" /></a></p>
   </footer>
 </main>
-<script src="/Scouteye/static/widgets.js?v=1798810377" defer></script>
+<script src="/Scouteye/static/widgets.js?v=1798816045" defer></script>
 <script>
   function tick() {
     var uk = document.getElementById("uk-clock");
@@ -2123,6 +2688,24 @@ Bureau of Labor Statistics. <a href="https://www.bls.gov/schedule/2027/01_sched.
       try { localStorage.setItem("scouteye-theme", next); } catch (e) {}
       markTheme();
       window.location.reload();
+    });
+  })();
+  (function () {
+    var root = document.documentElement;
+    var button = document.getElementById("reading");
+    if (!button) return;
+    function markReading() {
+      var on = root.getAttribute("data-reading") === "easy";
+      button.setAttribute("aria-pressed", on ? "true" : "false");
+      button.textContent = on ? "Standard reading" : "Easy reading";
+    }
+    markReading();
+    button.addEventListener("click", function () {
+      var on = root.getAttribute("data-reading") === "easy";
+      if (on) root.removeAttribute("data-reading");
+      else root.setAttribute("data-reading", "easy");
+      try { localStorage.setItem("scouteye-reading", on ? "standard" : "easy"); } catch (e) {}
+      markReading();
     });
   })();
   document.querySelectorAll("[data-copy]").forEach(function (button) {
