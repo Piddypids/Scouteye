@@ -703,3 +703,22 @@ html[data-reading="easy"] .week-markets .mobile-rows { display: block; }
 /* Accessibility pass: tap targets at least 24px tall, and a larger checkbox. */
 .share-panel a, .share-panel .btn, #listen { display: flex; align-items: center; min-height: 32px; }
 .my-companies label.my-companies-first input { width: 24px; height: 24px; }
+
+/* Today at a glance, and folded detail sections */
+.glance { margin: 14px 0; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--amber); border-radius: 12px; }
+.glance h2 { margin: 0 0 8px; font-size: 1.25rem; }
+.glance ul { margin: 0; padding-left: 20px; }
+.glance li { margin: 5px 0; }
+.glance .note { margin: 8px 0 0; }
+details.group-fold { margin: 10px 0; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+details.group-fold > summary { cursor: pointer; padding: 12px 16px; min-height: 44px; display: flex; align-items: center; gap: 10px; list-style: none; }
+details.group-fold > summary::-webkit-details-marker { display: none; }
+details.group-fold > summary::before { content: ""; width: 0.55em; height: 0.55em; border-right: 2px solid var(--amber); border-bottom: 2px solid var(--amber); transform: rotate(-45deg); flex: none; margin-right: 4px; }
+details.group-fold[open] > summary::before { transform: rotate(45deg); }
+details.group-fold > summary .group-title { font-family: Georgia, "Iowan Old Style", Palatino, serif; font-size: 1.2rem; font-weight: 700; }
+details.group-fold > .group-body { padding: 0 16px 12px; }
+details.group-fold > .group-body > h2:first-child, details.group-fold > .group-body > section:first-child > h2:first-child { margin-top: 4px; }
+details.group-fold[data-region-hidden] { display: none; }
+
+/* Keep the All / US / UK filter's space while scripts reveal it, so the page does not jump. */
+.js .region-bar[hidden] { display: flex; visibility: hidden; }
